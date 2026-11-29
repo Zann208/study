@@ -1,0 +1,90 @@
+# SEC: Home, T0, course plan
+home.002	System တွေနဲ့ data ကို ဘယ်လို ဘေးကင်းအောင် ထားလဲ: security ပန်းတိုင်နဲ့ risk, user ဘယ်သူလဲ, ဘာလုပ်ခွင့်ရှိလဲ သက်သေပြခြင်း, network နဲ့ software ကာကွယ်ခြင်း, အားနည်းချက် စမ်းသပ်ရှာဖွေခြင်း, cryptography နဲ့ ဥပဒေ။
+home.003	T1–3 · အခြေခံ, AAA, risk
+home.004	T4–6 · Network, software, စမ်းသပ်ခြင်း
+home.005	T7 · Cryptography နဲ့ PKI
+home.006	T8 · ဥပဒေ, ကျင့်ဝတ် နဲ့ PDPA
+home.007	အခြေခံများ
+home.008	ခေါင်းစဉ် 1–3။ Security ပန်းတိုင်, threat နဲ့ risk; authentication, authorization နဲ့ accounting; risk management, policy, standard နဲ့ security awareness။
+home.009	ဒီမှာ: <a href="#/topics/t1">T1</a> · <a href="#/topics/t2">T2</a>
+home.010	Network နဲ့ system ကာကွယ်ခြင်း
+home.011	ခေါင်းစဉ် 4–6။ Network attack, wireless security, firewall နဲ့ Zero Trust, monitoring နဲ့ incident response; web နဲ့ software security; vulnerability scanning နဲ့ penetration testing။
+home.013	ခေါင်းစဉ် 7။ Classical နဲ့ symmetric cipher, asymmetric cryptography, hash, MAC နဲ့ digital signature, PKI, certificate နဲ့ TLS။
+home.014	ဥပဒေနဲ့ ကျင့်ဝတ်
+home.015	ခေါင်းစဉ် 8။ ကွန်ပျူတာ ရာဇဝတ်မှု ဥပဒေ, ပညာရှင် ကျင့်ဝတ် နဲ့ ထိုင်းရဲ့ Personal Data Protection Act။
+home.016	ခေါင်းစဉ်တစ်ခုစီကို ဘယ်မှာ လေ့ကျင့်လဲ
+home.017	ခေါင်းစဉ်
+home.018	လေ့ကျင့်ခန်း
+home.019	Flashcard, quiz
+home.020	<a href="#/cia">Which goal?</a>, <a href="#/ctl">Control types</a>, <a href="#/atk">Attack groups</a>, flashcard, quiz
+home.021	<a href="#/fac">Which factor?</a>, <a href="#/acm">Access models</a>, <a href="#/blp">Read or write?</a>, <a href="#/proto">Which protocol?</a>, <a href="#/calc">Calculators</a>, flashcard, quiz
+topics.001	ခေါင်းစဉ်များ
+t0.001	<span class="num n1">0</span> ဒီကစပါ: security က ဘာအတွက်လဲ
+t0.002	<b>တစ်ကြောင်းတည်းနဲ့</b>Security က တန်ဖိုးရှိတဲ့ အရာတွေရဲ့ risk ကို လက်ခံနိုင်တဲ့ အဆင့်မှာ ထားတယ်; သုည ဘယ်တော့မှ မရောက်လို့ ကာကွယ်မှုတိုင်းက အပေးအယူ (trade-off) တစ်ခု။
+t0.003	အဖွဲ့အစည်းတိုင်းမှာ ကာကွယ်ထိုက်တဲ့ အရာတွေ ရှိ: customer မှတ်တမ်း, server, ငွေ, ဂုဏ်သိက္ခာ။ Attacker တွေက အဲ့ data ကို ဖတ်ချင်, ပြောင်းချင်, ဒါမှမဟုတ် ကိုင်ထားတဲ့ system တွေကို ရပ်ချင်တယ်။ Security က အဲ့ဆုံးရှုံးမှုတွေကို ဖြစ်နိုင်ခြေနည်းပြီး သေးငယ်အောင် ထိန်းတဲ့ အလုပ်, <mark class="hl">risk နဲ့ ကိုက်တဲ့ ကုန်ကျစရိတ်နဲ့။</mark> ဘယ် system မှ 100% လုံခြုံတာ မရှိလို့ တကယ့်မေးခွန်းက "ကျန်တဲ့ risk ကို လက်ခံနိုင်လား?" အမြဲပဲ။
+t0.004	ဘာသာရပ်က အတွေးလမ်းကြောင်း တစ်ခုကို လိုက်တယ်။ အရင်ဆုံး ဝေါဟာရနဲ့ ပန်းတိုင်များ, ပြီးရင် system က ကိုယ်ဘယ်သူလဲ, ဘာလုပ်ခွင့်ရှိလဲ ဘယ်လိုသိလဲ, ပြီးရင် risk ကို ဘယ်လို စီမံလဲ။ အဲ့နောက် network, website နဲ့ software အတွက် ကာကွယ်မှု, အဲ့ဒါတွေကို ဘယ်လို စမ်းသပ်လဲ, ကာကွယ်မှု အများစုရဲ့ အောက်က cryptography, နောက်ဆုံး အားလုံးအပေါ် သက်ရောက်တဲ့ ဥပဒေ။
+t0.005	ဘာသာရပ်ကို ဘယ်လို စီထားလဲ
+t0.006	ခေါင်းစဉ်
+t0.007	ဖြေတဲ့ မေးခွန်း
+t0.008	ဒီမှာ
+t0.009	Security မိတ်ဆက်
+t0.010	ဘာကို ကာကွယ်နေလဲ, ဘယ်သူ့ဆီကလဲ, risk အကြောင်း ဘယ်လို ပြောကြလဲ?
+t0.011	Authentication, authorization နဲ့ accounting
+t0.012	ကိုယ်တကယ် ကိုယ်ဖြစ်လား, ဘာလုပ်ခွင့်ရှိလဲ, ဘာလုပ်ခဲ့လဲ?
+t0.013	Risk management နဲ့ security governance
+t0.014	အဖွဲ့အစည်းက ဘယ် risk တွေကို ကိုင်တွယ်မလဲ, ဘယ် policy နဲ့ standard တွေနဲ့လဲ ဘယ်လို ဆုံးဖြတ်လဲ?
+t0.015	Network security နဲ့ monitoring
+t0.016	Network တွေကို ဘယ်လို တိုက်ခိုက်လဲ, ပိတ်ဆို့လဲ, စောင့်ကြည့်လဲ, incident တွေကို ဘယ်လို တုံ့ပြန်လဲ?
+t0.017	Web, system နဲ့ software security
+t0.018	Website နဲ့ program တွေ ဘယ်လို ချိုးဖောက်ခံရလဲ, development ထဲ security ကို ဘယ်လို ထည့်လဲ?
+t0.019	Vulnerability assessment နဲ့ penetration testing
+t0.020	Attacker တွေ မရှာခင် အားနည်းချက်တွေကို ဘယ်လို ရှာလဲ?
+t0.021	Cryptography, PKI နဲ့ secure protocol များ
+t0.022	Cipher, hash, signature နဲ့ certificate တွေက data ကို ဘယ်လို ကာကွယ်လဲ?
+t0.023	ဥပဒေ, ကျင့်ဝတ် နဲ့ PDPA
+t0.024	ဥပဒေက ဘာကို ခွင့်ပြု, ဘာကို လိုအပ်စေလဲ?
+t0.025	<b>ခွင့်ပြုချက်နဲ့သာ</b>ကိုယ်မပိုင်တဲ့ system ကို စာနဲ့ရေးထားတဲ့ ခွင့်ပြုချက်မပါဘဲ စမ်းသပ် ဒါမှမဟုတ် scan လုပ်တာက ထိုင်းရဲ့ Computer Crime Act အရ ရာဇဝတ်မှု။ ကိုယ့်စက်တွေနဲ့ အဲ့အတွက် ပြင်ဆင်ထားတဲ့ lab တွေပေါ်မှာသာ လေ့ကျင့်ပါ။
+t0.026	သိထားရမယ့် စကားလုံးများ
+t0.031	မှတ်ထားပါ
+t0.032	Risk သုည ဖြစ်ဖို့ မဖြစ်နိုင်; ပန်းတိုင်က လက်ခံနိုင်တဲ့ risk။
+t0.033	Security ပိုများရင် ပုံမှန် ငွေ ဒါမှမဟုတ် အဆင်ပြေမှု ပိုကုန်တယ်။
+t0.034	ဒီခေါင်းစဉ်ကို လေ့ကျင့်ပါ
+t0.035	Flashcard များ
+t0.036	Quiz
+t0.037	နောက်တစ်ခု: T1 Security မိတ်ဆက်
+plan.001	သင်ခန်းစာ အစီအစဉ်
+plan.002	17 ပတ်, ခေါင်းစဉ် ရှစ်ခု, ၄၅ နာရီခန့်။ စာသင်နှစ်အတွင်း အစဉ် ပြောင်းနိုင်တယ်။
+plan.003	အပတ်
+plan.004	ခေါင်းစဉ်များ
+plan.005	ဒီမှာ
+plan.006	Security မိတ်ဆက်; AAA အပိုင်း 1: authentication
+plan.007	AAA အပိုင်း 2: authorization, accounting နဲ့ protocol များ; risk management
+plan.008	Policy, standard နဲ့ governance; social engineering နဲ့ security awareness
+plan.009	Network attack နဲ့ LAN security; wireless security
+plan.010	Firewall နဲ့ Zero Trust; security monitoring နဲ့ incident response
+plan.011	Web security အပိုင်း 1; web security အပိုင်း 2 (secure SDLC)
+plan.012	Lab: Linux hardening
+plan.013	Lab: NGINX နဲ့ HTTPS; ပြန်လိုက်နဲ့ ပြန်လှန်လေ့လာ
+plan.014	စာဖတ်ရက်သတ္တပတ်
+plan.015	<b>Midterm စာမေးပွဲ</b>
+plan.016	Vulnerability scanning နဲ့ management; penetration testing နဲ့ tool များ
+plan.017	Malware နဲ့ software security; cryptography အခြေခံနဲ့ classical cipher များ
+plan.018	Symmetric cryptography အပိုင်း 1 နဲ့ 2
+plan.019	Asymmetric cryptography; hash, MAC နဲ့ digital signature
+plan.020	Secure protocol များ; PKI, certificate နဲ့ TLS
+plan.021	ဥပဒေ, ကျင့်ဝတ် နဲ့ PDPA; ပြန်လိုက်နဲ့ ပြန်လှန်လေ့လာ
+plan.022	ပြန်လိုက်နဲ့ ပြန်လှန်လေ့လာ; final ပြန်လှန်လေ့လာ
+plan.023	ခေါင်းစဉ်နဲ့ နာရီ
+plan.024	1. Security မိတ်ဆက်
+plan.025	2. Authentication, authorization နဲ့ accounting
+plan.026	3. Risk management နဲ့ security governance
+plan.027	4. Network security နဲ့ monitoring
+plan.028	5. Web, system နဲ့ software security
+plan.029	6. Vulnerability assessment နဲ့ penetration testing
+plan.030	7. Cryptography, PKI နဲ့ secure protocol များ
+plan.031	8. ဥပဒေ, ကျင့်ဝတ် နဲ့ PDPA
+plan.032	အမှတ်ပေးပုံ
+plan.033	Assignment များ
+plan.034	Midterm စာမေးပွဲ
+plan.035	Final စာမေးပွဲ
+plan.036	Grade တွေက သတ်မှတ်ထားတဲ့ စံနှုန်းအတိုင်း အရင်လိုက်; ပြီးမှ အတန်းတစ်ခုလုံး စွမ်းဆောင်ပုံကို ထင်ဟပ်အောင် နယ်နိမိတ်တွေ အနည်းငယ် ရွှေ့နိုင်တယ်။

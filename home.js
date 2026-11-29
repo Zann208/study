@@ -66,7 +66,8 @@
       { label: 'This semester', views: [
         linkOut('db', 'Database Systems', 'DBS'),
         linkOut('spm', 'Project Management', 'SPM'),
-        linkOut('mis', 'Information Systems', 'MIS')
+        linkOut('mis', 'Information Systems', 'MIS'),
+        linkOut('sec', 'Network Security', 'SEC')
       ] },
       { label: 'Subjects', views: [
         linkOut('netdes', 'Network Design', 'NET'),

@@ -1,0 +1,183 @@
+# SEC: T2 AAA, part 1
+t2.001	<span class="num n1">2</span> Authentication, authorization နဲ့ accounting (AAA)
+t2.002	<b>တစ်ကြောင်းတည်းနဲ့</b>အရင် ကိုယ်ဘယ်သူလဲ ပြော, ပြီးရင် သက်သေပြ, ပြီးမှ system က ဘာလုပ်ခွင့်ရှိလဲ ဆုံးဖြတ်ပြီး ဘာလုပ်ခဲ့လဲ မှတ်တမ်းတင်တယ်။
+t2.003	Password တစ်ခုတည်း မလုံလောက်ခဲ့
+t2.004	2020 ကနေ 2023 အထိ malware က ကွန်ပျူတာတွေဆီက password တွေ ခိုးခဲ့တယ်။ 2024 မှာ attacker တွေက အဲ့ဒါတွေနဲ့ MFA မရှိတဲ့ <b>Snowflake</b> customer account တွေထဲ login ဝင်ခဲ့ပြီး အဖွဲ့အစည်း ၁၆၅ ခန့် ထိခိုက်နိုင်ခဲ့တယ်။ <mark class="hl">Password မှန်တာက မှန်တဲ့လူ ဖြစ်ကြောင်း မသက်သေပြဘူး။</mark>
+t2.005	Attacker တွေ password ကို နည်းအမျိုးမျိုးနဲ့ ရယူတယ်: <b>phishing</b> (အတု login စာမျက်နှာ), <b>infostealer</b> malware (သိမ်းထားတဲ့ password တွေ ကူး), <b>credential stuffing</b> (ပေါက်ကြားတဲ့ password ကို တခြား site မှာ စမ်း), <b>password spraying</b> (အသုံးများ password တစ်ခုကို account အများပေါ် စမ်း), <b>brute force</b> (ပေါင်းစပ်မှုတိုင်း), <b>dictionary</b> attack (အသုံးများ စကားလုံး), <b>probable password</b> ခန့်မှန်း (ကိုယ်ရေးအချက်အလက်ကနေ) နဲ့ <b>shoulder surfing</b> (ရိုက်တာ ကြည့်)။ တကယ့် login စာမျက်နှာပေါ် <b>online guessing</b> က နှေးပြီး ပိတ်ဆို့နိုင်; ခိုးထားတဲ့ password file ပေါ် <b>offline guessing</b> က တစ်စက္ကန့် ခန့်မှန်းမှု ဘီလီယံချီ run နိုင်တယ်။
+t2.006	AAA ဆိုတာ ဘာလဲ
+t2.007	အဆင့်
+t2.008	ဆိုလိုတာ
+t2.009	အတိုချုပ်
+t2.010	ဥပမာ: ကိုယ့် grade စစ်ခြင်း
+t2.012	ကိုယ်ဘယ်သူလဲ ပြော (claim)
+t2.013	"ကျွန်တော် Alice ပါ"
+t2.014	ကျောင်းသား ID ရိုက်
+t2.016	User ဒါမှမဟုတ် process က သူပြောတဲ့ သူ/အရာ ဟုတ်ကြောင်း သက်သေပြခြင်း
+t2.017	"တကယ် ကိုယ်ဖြစ်လား?"
+t2.018	Password နဲ့ MFA code ထည့်
+t2.020	Authenticate ပြီးသား user ဒါမှမဟုတ် process က ဘာလုပ်ခွင့်ရှိလဲ ဆုံးဖြတ်ခြင်း
+t2.021	"ဘာလုပ်ခွင့်ရှိလဲ?"
+t2.022	ကိုယ့် grade တွေကိုသာ မြင်
+t2.024	User နဲ့ process တွေ ဘာလုပ်လဲ ခြေရာခံပြီး မှတ်တမ်းတင်ခြင်း
+t2.025	"ဘာလုပ်ခဲ့လဲ?"
+t2.026	System က log line တစ်ကြောင်း ရေး
+t2.027	CISSP က <b>IAAA</b> လို့ ခေါ်: identification, authentication, authorization, accountability။ ကိုယ့် grade လို ကိုယ်ပိုင် permission တွေအတွက် authentication အရင်လာ; public စာမျက်နှာတွေ login လုံးဝ မလို။ RADIUS လို AAA server တွေက network device တွေအတွက် A သုံးခုလုံးကို ကိုင်တွယ်တယ်။
+t2.028	Authentication factor များ
+t2.029	Factor
+t2.030	တခြားနာမည်
+t2.031	ဥပမာ
+t2.033	Knowledge (အသိ)
+t2.034	Password, passphrase, PIN, security question
+t2.036	Ownership (ပိုင်ဆိုင်မှု)
+t2.037	Smart card, security key, ဖုန်း app
+t2.039	Inherence (မွေးရာပါ)
+t2.040	လက်ဗွေ, မျက်နှာ, iris; typing rhythm နဲ့ လမ်းလျှောက်ပုံလည်း ပါ
+t2.042	အပို signal, အဓိက factor မဟုတ်
+t2.043	GPS, IP address, Wi-Fi network, VLAN
+t2.044	စာအုပ်တချို့က "something you do" (အပြုအမူ) ထပ်ထည့်တယ်; Security+ က something you are အောက်မှာ ထားတယ်။
+t2.045	လေ့ကျင့်ခန်း: ဘယ် factor လဲ?
+t2.046	Login နည်းလမ်း
+t2.047	Factor
+t2.048	ATM PIN
+t2.050	ATM ကတ်
+t2.054	Authenticator app က ဂဏန်း ၆ လုံး code
+t2.056	"မိခင်ရဲ့ အပျိုနာမည်?"
+t2.058	ကုမ္ပဏီ network ကနေသာ login
+t2.060	ကိုယ့် typing rhythm
+t2.061	Are (အပြုအမူ)
+t2.062	ယနေ့ password: NIST SP 800-63B-4 (2025)
+t2.063	အကျင့်အဟောင်း
+t2.064	ယနေ့ NIST
+t2.065	အနည်းဆုံး စာလုံး 8 လုံး
+t2.066	Password က တစ်ခုတည်းသော factor ဆိုရင် အနည်းဆုံး 15 လုံး; MFA နဲ့ဆို အနည်းဆုံး 8 လုံး
+t2.067	အများဆုံး အရှည် နိမ့် (ဥပမာ 12)
+t2.068	အနည်းဆုံး 64 လုံး ခွင့်ပြု
+t2.069	A, a, 1, ! ရောရမယ်
+t2.070	ပေါင်းစပ်ပုံ စည်းမျဉ်း မရှိ
+t2.071	ရက် 90 တိုင်း ပြောင်း
+t2.072	ခိုးခံရတဲ့ လက္ခဏာ ရှိမှသာ ပြောင်း
+t2.073	Paste ပိတ်
+t2.074	Password manager နဲ့ paste ခွင့်ပြု
+t2.075	မစစ်
+t2.076	အသုံးများနဲ့ ပေါက်ကြားပြီး password blocklist နဲ့ စစ်
+t2.077	တင်းကျပ်တဲ့ စည်းမျဉ်းတွေ ပြန်ထိခိုက်: လူတွေက Password1! → Password2! လို လွယ်တဲ့ ပုံစံ လိုက်တယ်။
+t2.078	အရှည်က ရှုပ်ထွေးမှုထက် အရေးကြီး
+t2.079	Password အားကို <b>entropy</b> bit နဲ့ တိုင်းပြီး <mark class="hl">bit တစ်ခု ပိုတိုင်း attacker လိုတဲ့ ခန့်မှန်းမှု အရေအတွက် နှစ်ဆ ဖြစ်တယ်။</mark> Random password အတွက် အရှည်တစ်ခုတည်း လုံလောက်; symbol အမျိုးအစား ထည့်တာက အကူအညီ နည်းပြီး သုံးရ ခက်တယ်။ ခိုးထားတဲ့ file, fast hash နဲ့ တစ်စက္ကန့် ခန့်မှန်းမှု ဘီလီယံ 10 (ပျမ်းမျှ space တစ်ဝက်) နဲ့:
+t2.080	Random password
+t2.081	Crack လုပ်ဖို့ ကြာချိန်
+t2.082	စာလုံးအသေး 8 လုံး
+t2.083	~10 စက္ကန့်
+t2.084	Printable ASCII စာလုံး 95 လုံးထဲက 8 လုံး
+t2.085	~4 ရက်
+t2.086	စာလုံးအသေး 15 လုံး
+t2.087	~2,700 နှစ်
+t2.088	Random စကားလုံး 6 လုံး
+t2.089	~350,000 နှစ်
+t2.090	ဒါက random password တွေအတွက်သာ မှန်တယ်: Somchai1990 က အရှည်ထက် အများကြီး အားနည်းတယ်။ <a href="#/calc">Crack-time calculator</a> မှာ စမ်းကြည့်ပါ။
+t2.091	Random စကားလုံး အများပါ <b>passphrase</b> သုံးပါ (mango-river-quiet-lamp-seven-cloud က Tr0ub4dor&amp;3 ထက် ကောင်းတယ်)။
+t2.092	Password ကို ဘယ်တော့မှ ပြန်မသုံးပါနဲ့; အဲ့ဒါက credential stuffing ကို တားတယ်။
+t2.093	Password manager သုံးပြီး haveibeenpwned.com မှာ ပေါက်ကြားမှု စစ်ပါ။
+t2.094	Server တွေ password ကို ဘယ်လို သိမ်းလဲ
+t2.095	Plain text နဲ့ ဘယ်တော့မှ မသိမ်း။ Server က password ရဲ့ <b>hash</b> (တစ်လမ်းသွား လက်ဗွေ) နဲ့ random <b>salt</b> (password တူတွေ hash မတူအောင် password တစ်ခုစီ ထည့်တဲ့ random စာသား) သိမ်းတယ်။ <b>bcrypt</b> နဲ့ <b>Argon2</b> လို နည်းကောင်းတွေက ရည်ရွယ်ချက်ရှိရှိ နှေးလို့ offline guessing ကို အများကြီး နှေးစေတယ်။ Hash ကို password ပြန်မပြောင်းနိုင်။
+t2.097	ကိုယ်သယ်တဲ့ အရာတိုင်းအတွက် အဓိက မေးခွန်း: <mark class="hl">အတု website က ကိုယ့် login ကို ခိုးနိုင်လား?</mark> Device တွေကို ပုံသဏ္ဌာန်နဲ့ မဟုတ်ဘဲ ဘယ် attack ကို တားလဲ နဲ့ နှိုင်းယှဉ်ပါ။
+t2.098	Device
+t2.099	အလုပ်လုပ်ပုံ
+t2.100	Phishing ခံနိုင်လား?
+t2.102	Certificate ပါ chip; ထိပြီး PIN ထည့် (ဥပမာ အမျိုးသား မှတ်ပုံတင်ကတ်)
+t2.103	ခံနိုင်
+t2.105	USB, NFC ဒါမှမဟုတ် ဖုန်းကနေ FIDO2; ထိပြီး login
+t2.106	ခံနိုင်
+t2.108	စက္ကန့် 30–60 တိုင်း ဂဏန်း ၆ လုံး code အသစ် ပြ
+t2.111	Authenticator code ဒါမှမဟုတ် push အတည်ပြု
+t2.114	ကိုယ့်ဆီ ပို့တဲ့ code; အားအနည်းဆုံး ရွေးချယ်မှု, SIM swap က ခိုးနိုင်
+t2.116	One-time password: HOTP နဲ့ TOTP
+t2.117	<b>OTP</b> ကို တစ်ခါပဲ သုံးနိုင်တယ်။ ဖုန်းနဲ့ server က QR code scan တစ်ခါလုပ်ပြီး secret တစ်ခု မျှသုံးတယ်။ တစ်ဖက်စီက secret နဲ့ counter ဒါမှမဟုတ် အချိန်ကနေ code တူကို တွက်တယ်; <mark class="hl">code ကို သူတို့ကြား ဘယ်တော့မှ မပို့ဘူး</mark>, secret ကိုင်ထားကြောင်း သက်သေပြဖို့ ကိုယ်ရိုက်ရုံပဲ။
+t2.120	ပြောင်းချိန်
+t2.121	Counter တက်ရင်
+t2.122	အချိန်ရွေ့ရင် (30 စက္ကန့်တိုင်း)
+t2.123	Standard
+t2.126	ဂဏန်း ၆ လုံးက ခန့်မှန်းတစ်ခါ သန်းထဲက တစ်ခု အခွင့်အလမ်း ပေး, code က မြန်မြန် သက်တမ်းကုန်ပြီး မှားစမ်းခွင့် ကန့်သတ်တယ်။ HMAC က secret ကို hash ထဲ ရောတဲ့ keyed hash (နောက်မှ လေ့လာ)။
+t2.127	ဒုတိယ factor ပျက်တဲ့အခါ
+t2.128	Attack
+t2.129	ဘယ်လို
+t2.130	ပြင်နည်း
+t2.132	Attacker က ကိုယ့်နံပါတ်ကို သူ့ SIM ဆီ ရွှေ့
+t2.133	SMS မဟုတ်ဘဲ app ဒါမှမဟုတ် security key
+t2.134	<b>SS7 ကြားဖြတ်</b>
+t2.135	ဖုန်း network အားနည်းချက်က SMS ကို ဖတ်ခွင့်ပေး
+t2.136	SMS မဟုတ်ဘဲ app ဒါမှမဟုတ် security key
+t2.138	User က yes နှိပ်တဲ့အထိ "Approve?" push အများကြီး
+t2.139	Number matching
+t2.141	Adversary-in-the-middle: အတု site က ကိုယ့် OTP ကို တကယ့် site ဆီ လွှဲပေး
+t2.142	Passkey
+t2.143	<b>Uber (2022)</b>: contractor တစ်ယောက်ရဲ့ password ရထားတဲ့ attacker က contractor တစ်ခု approve လုပ်တဲ့အထိ push တစ်ခုပြီးတစ်ခု ပို့ခဲ့တယ်။ Push MFA ကို fatigue နဲ့ ကျော်နိုင်တယ်; number matching ဒါမှမဟုတ် passkey သုံးပါ။
+t2.144	Something you are: biometrics
+t2.145	တစ်ခါ scan လုပ်ပြီး <b>template</b> (ဓာတ်ပုံ မဟုတ်ဘဲ လက်ဗွေ ဒါမှမဟုတ် မျက်နှာရဲ့ သိမ်းထားတဲ့ ပုံစံ) သိမ်း, login တိုင်း အဲ့ဒါနဲ့ နှိုင်းယှဉ်တယ်။ <b>Physiological</b> biometrics က ခန္ဓာကိုယ် လက္ခဏာ (လက်ဗွေ, မျက်နှာ, iris, retina, လက်ဖဝါး သွေးကြော, အသံ); <b>behavioural</b> က အလေ့အထ (typing rhythm, လမ်းလျှောက်ပုံ, လက်မှတ်)။ ပြဿနာများ: biometrics က လျှို့ဝှက်ချက် မဟုတ်, ခိုးခံရရင် ပြောင်းမရ, အတိအကျ ဘယ်တော့မှ မကိုက်လို့ အမှား ဖြစ်, PDPA အောက်မှာ အထိခိုက်လွယ်တဲ့ personal data။
+t2.146	System ကို <b>တင်းကျပ်ရင် FAR လျော့ပြီး FRR တက်</b>; လျော့ရင် ပြောင်းပြန်။ စာမေးပွဲ ဝေါဟာရမှာ FRR က <b>Type I</b> error, FAR က <b>Type II</b> error။
+t2.147	<b>တွက်ပြထားတဲ့ ဥပမာ။</b> တကယ့် user ကြိုးစားမှု 1,000, ငြင်းခံရ 20: FRR = 20 / 1,000 = 2%။ Impostor ကြိုးစားမှု 10,000, လက်ခံခံရ 5: FAR = 5 / 10,000 = 0.05%။ Data-centre တံခါးအတွက် FAR ကို အရင် လျှော့ (impostor ကို ဝင်မခံ)။ CER 1% ရှိတဲ့ scanner A က 3% ရှိတဲ့ B ထက် ကောင်းတယ်။ ကိုယ့်ဂဏန်းတွေကို <a href="#/calc">FAR နဲ့ FRR calculator</a> မှာ စစ်ပါ။
+t2.149	System က login တစ်ခုစီရဲ့ <b>context</b> ကို စစ်တယ်: တည်နေရာ (နိုင်ငံ, IP), device (အသစ် ဒါမှမဟုတ် သိပြီးသား), အချိန်, <b>impossible travel</b> (အချိန်အတွင်း ခရီးမရောက်နိုင်လောက်အောင် ဝေးတဲ့ login နှစ်ခု)။ Risk နိမ့်ရင် ဝင်ခွင့်ပေး; မြင့်ရင် MFA တောင်း ဒါမှမဟုတ် ပိတ်။ အိမ်ကနေ လက်ဗွေနဲ့ ရတယ်; နိုင်ငံခြားမှာ ဖုန်းအသစ်ဆို code ထပ်တောင်း။ ဒီအတွေးက Zero Trust ဆီ ဦးတည် (နောက်မှ လေ့လာ)။
+t2.150	MFA, 2FA နဲ့ two-step verification
+t2.151	<b>MFA</b> က <i>မတူတဲ့</i> factor နှစ်ခု ဒါမှမဟုတ် ပို သုံး; <b>2FA</b> က factor နှစ်ခုတိတိ MFA; <b>two-step verification</b> က factor တူ သုံးနိုင်တဲ့ အဆင့်နှစ်ဆင့်။ <mark class="hl">တကယ့် MFA မှာ အဆင့်နှစ်ဆင့် မဟုတ်ဘဲ မတူတဲ့ factor နှစ်မျိုး လိုတယ်။</mark>
+t2.152	ပေါင်းစပ်မှု
+t2.153	MFA လား?
+t2.154	Password + security question
+t2.155	မဟုတ်: know + know
+t2.156	ATM ကတ် + PIN
+t2.157	ဟုတ်: have + know
+t2.158	Password + SMS code
+t2.159	ဟုတ်, ဒါပေမဲ့ အားနည်း
+t2.160	Password နှစ်ခု
+t2.162	Face ID နဲ့ ဖွင့်တဲ့ passkey
+t2.163	ဟုတ်: have + are
+t2.164	အားနည်းကနေ အားကောင်းဆီ: SMS ဒါမှမဟုတ် e-mail code → app code (TOTP) → push → number matching ပါ push → passkey ဒါမှမဟုတ် FIDO2 key။ နောက်ဆုံးတစ်ခုသာ <b>phishing-resistant</b>, authenticator က တကယ့် website address ကို စစ်လို့။ NIST က password, OTP code ဒါမှမဟုတ် SMS ကို phishing-resistant လို့ မသတ်မှတ်ဘူး, ဒါပေမဲ့ MFA ဘာမဆိုက မရှိတာထက် အများကြီး ကောင်းတယ်။
+t2.165	Passkey နဲ့ FIDO2
+t2.166	Passkey (FIDO2 / WebAuthn standard) က password မပါဘဲ login ဝင်စေတယ်။ <b>Registration</b> မှာ device က အဲ့ site တစ်ခုတည်းအတွက် key pair ဖန်တီး: <b>private key</b> က device ပေါ်မှာ လျှို့ဝှက်ထား (passkey တချို့ ကိုယ့် device တွေကြား sync လုပ်) ပြီး <b>public key</b> က site ဆီ သွားတယ်။ <b>Login</b> ဝင်ဖို့ site က random challenge ပို့, ကိုယ်က မျက်နှာ, လက်ဗွေ ဒါမှမဟုတ် PIN နဲ့ device ဖွင့်, device က challenge ကို sign လုပ်ပြီး site က public key နဲ့ signature စစ်တယ်။ လျှို့ဝှက်ချက် ဘာမှ မပို့, server မှာ public key ပဲ ရှိ, ဆင်တူ အတု site က address မှားလို့ ဘာမှ မရဘူး။
+t2.167	Attack → ကာကွယ်မှု မြေပုံ
+t2.168	Attack
+t2.169	အဓိက ကာကွယ်မှု
+t2.170	Brute force, spraying
+t2.171	မှားစမ်းခွင့် ကန့်သတ်; အသုံးများ password ပိတ်
+t2.173	Password ပြန်မသုံး; MFA
+t2.175	Password ရှည်; နှေးတဲ့ salted hashing
+t2.176	Phishing, phishing proxy
+t2.177	Passkey / FIDO2
+t2.178	SIM swap, SMS ကြားဖြတ်
+t2.179	SMS မဟုတ်ဘဲ app ဒါမှမဟုတ် security key
+t2.181	Number matching
+t2.182	Account recovery က login လောက် အားကောင်းရမယ်, မဟုတ်ရင် attacker တွေ recovery လမ်းကို သုံးရုံပဲ။
+t2.183	Authorization: subject, object, rule
+t2.184	<b>Subject</b> (user ဒါမှမဟုတ် process) က <b>object</b> (file, database, printer) ပေါ် action (read, write, execute, delete) လုပ်ဖို့ တောင်းပြီး <b>rule</b> က ခွင့်ပြုလား ပြောတယ်။ တောင်းဆိုမှုတိုင်း <b>reference monitor</b> ကို ဖြတ်ရတယ်, အဲ့ဒါက <b>အမြဲ ခေါ်ရမယ်</b> (ကျော်လမ်းမရှိ), <b>tamper-proof</b> (ပြင်ဆင်လို့မရ) နဲ့ <b>verifiable</b> (အပြည့်စမ်းနိုင်လောက်အောင် သေး) ဖြစ်ရမယ်။ Operating system ထဲက သူ့ code က <b>security kernel</b>။
+t2.185	Access control matrix, ACL နဲ့ capability list
+t2.189	<b>Alice</b> (ကျောင်းသား)
+t2.190	read (ကိုယ်ပိုင်)
+t2.192	<b>Bob</b> (ကထိက)
+t2.196	<b>Carol</b> (မှတ်ပုံတင်အရာရှိ)
+t2.199	<b>ACL</b> (access control list) က object နဲ့အတူ ထားတဲ့ <b>column</b> တစ်ခု: "ဒီ file ကို ဘယ်သူ ဝင်နိုင်လဲ?" <b>Capability list</b> က subject နဲ့အတူ ထားတဲ့ <b>row</b> တစ်ခု: "ဒီ user ဘာတွေ ဝင်နိုင်လဲ?", လက်မှတ် ဒါမှမဟုတ် token လို။
+t2.200	အခွင့်အရေး ပေးဖို့ နိယာမ သုံးခု
+t2.201	<b>Least privilege</b>: လိုတဲ့ အခွင့်အရေးသာ, လိုသလောက်ကြာသာ။
+t2.202	<b>Need to know</b>: clearance မြင့်ရင်တောင် ကိုယ့်အလုပ် လိုတဲ့ data ကိုသာ မြင်။
+t2.203	<b>Separation of duties</b>: အထိခိုက်လွယ်တဲ့ အလုပ်ကို ဘယ်သူမှ တစ်ယောက်တည်း မလုပ်နိုင်; ဝန်ထမ်း A က ဝယ်ယူမှု တင်, ဝန်ထမ်း B က ငွေပေးချေမှု အတည်ပြု။
+t2.204	လူထွက်သွားရင် access ကို မြန်မြန် ဖယ်ပါ (off-boarding)။
+t2.205	Access control model များ: ဘယ်သူ ဆုံးဖြတ်လဲ?
+t2.206	Model
+t2.207	ဘယ်သူ ဆုံးဖြတ်လဲ, ဘယ်လို
+t2.208	အားသာချက်နဲ့ အားနည်းချက်
+t2.210	<b>ပိုင်ရှင်</b>က ဆုံးဖြတ်, ပုံမှန် ACL နဲ့: Linux <code>chmod</code>, Windows NTFS permission, cloud drive ထဲ "Share"
+t2.211	ပြောင်းလွယ်ပြီး လွယ်ကူ; ဒါပေမဲ့ click တစ်ချက်က data ကို public ဖြစ်စေနိုင်, user run တဲ့ malware က user ရဲ့ အခွင့်အရေးအားလုံး ရတယ်
+t2.213	<b>System</b> က object label နဲ့ subject clearance ကို နှိုင်းယှဉ်; ပိုင်ရှင်တောင် စည်းမျဉ်း မပြောင်းနိုင်။ စစ်တပ်နဲ့ အစိုးရ; SELinux (file နဲ့ process တိုင်းပေါ် label) နဲ့ AppArmor (program တစ်ခုစီအတွက် path-based profile)
+t2.214	အလွန်အားကောင်း, user တွေ မတော်တဆ မမျှနိုင်; file နဲ့ user တိုင်း label လိုလို့ စီမံရခက်
+t2.216	User → role → permission။ ကထိကအသစ်က Lecturer role ရ; ထွက်သွားရင် ဖယ်။ ကုမ္ပဏီ, cloud IAM နဲ့ database တွေမှာ သုံး
+t2.217	စီမံရလွယ်ပြီး separation of duties ကို ထောက်ပံ့ (Developer နဲ့ Production Deployer နှစ်ခုလုံး ဘယ်သူမှ မကိုင်)
+t2.219	လူတိုင်းအတွက် စည်းမျဉ်းတစ်ခုတည်း: "port 23 ပိတ်", "00:00–05:00 login မရ"
+t2.220	ရိုးရှင်း, ဒါပေမဲ့ လူတစ်ယောက်ချင်းနဲ့ မကိုက်
+t2.222	Subject, object နဲ့ ပတ်ဝန်းကျင်ရဲ့ attribute များ; policy ကို XACML နဲ့ ရေးနိုင်
+t2.223	အလွန်တိကျပြီး context သုံး (Zero Trust, cloud); policy တွေ ရှုပ်ထွေးလာ
+t2.224	DAC က ပိုင်ရှင် ဆုံးဖြတ်တဲ့ တစ်ခုတည်းသော model; ကျန်တာတွေက <b>nondiscretionary</b> (system ဒါမှမဟုတ် အဖွဲ့အစည်း ဆုံးဖြတ်)။ ဒီဘာသာရပ်မှာ RBAC ဆိုတာ role-based အမြဲ; rule-based ကို အပြည့်ရေးတယ်။
+t2.225	ABAC policy ဥပမာ: <i>IF role = Lecturer AND course = own course AND date ≤ deadline AND network = university THEN allow write grade.</i>
+t2.226	Security အဆင့်များ
+t2.227	Data က <b>classification</b> ရ; လူက <b>clearance</b> ရ; MAC က နှစ်ခုကို နှိုင်းယှဉ်တယ်။ Secret clearance က Secret file တိုင်းကို မဖွင့်ပေး: need-to-know လည်း လိုတယ်။
+t2.228	အစိုးရ (US နဲ့ ထိုင်း)
+t2.229	ပေါက်ကြားရင်
+t2.230	ဥပမာ
+t2.232	အလွန်ပြင်းထန်တဲ့ ထိခိုက်မှု
+t2.233	စစ်ရေး အစီအစဉ်

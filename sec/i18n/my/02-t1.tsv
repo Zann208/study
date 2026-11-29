@@ -1,0 +1,216 @@
+# SEC: T1 Introduction to security
+t1.001	<span class="num n1">1</span> Security မိတ်ဆက်
+t1.002	<b>တစ်ကြောင်းတည်းနဲ့</b>Threat agent က vulnerability ကို သုံးပြီး asset ကို ထိခိုက်စေတယ်; security က အဲ့ risk ကို လက်ခံနိုင်တဲ့ အဆင့်မှာ ထားပြီး confidentiality, integrity နဲ့ availability ကို ကာကွယ်တယ်။
+t1.003	ဘာကြောင့် အရေးကြီးလဲ
+t1.004	တကယ့် attack တွေက ပျက်စီးမှု သုံးမျိုး လုပ်တယ်: data ကို <b>ပေါက်ကြား</b>စေ, data ကို <b>ပြောင်း</b>, ဒါမှမဟုတ် system ကို <b>ရပ်</b>စေ။ မကြာသေးခင်က ဖြစ်ရပ် သုံးခုက သုံးမျိုးလုံးကို ပြတယ်။
+t1.005	ဖြစ်ရပ်
+t1.006	ဘာဖြစ်ခဲ့လဲ
+t1.007	ချိုးဖောက်ခံရတဲ့ ပန်းတိုင်
+t1.009	Ransomware က ဂျပန်တစ်နိုင်ငံလုံး ဘီယာ order နဲ့ ပို့ဆောင်မှုကို ရပ်စေခဲ့; လူ ၁.၉ သန်းခန့်ရဲ့ data ပေါက်ကြားနိုင်တယ်။
+t1.012	Attacker တွေက final စာမေးပွဲအတွင်း ကျောင်းသား data ခိုးပြီး login စာမျက်နှာတွေ ပြောင်းခဲ့; platform ကို ပိတ်ခဲ့ရပြီး စာမေးပွဲ တချို့ နောက်ဆုတ်ခဲ့တယ်။
+t1.014	<b>ကျောင်း grade system, စပိန် (2025)</b>
+t1.015	ကျောင်းသားတစ်ယောက်က grade system ထဲ ဖောက်ဝင်ပြီး ကိုယ့်ရော အတန်းဖော်တွေရော စာမေးပွဲ အမှတ်တွေကို ပြောင်းခဲ့တယ်။
+t1.017	Security က ဘာတွေ အကျုံးဝင်လဲ
+t1.018	<b>Security</b> ဆိုတာ asset တွေကို threat တွေကနေ risk နဲ့ ကိုက်တဲ့ ကုန်ကျစရိတ်နဲ့ ကာကွယ်တာ။ အရေးကြီးမှု အတူတူရှိတဲ့ နယ်ပယ် လေးခု ပါတယ်: <b>physical</b> (အဆောက်အအုံ, device), <b>network</b> (link, Wi-Fi, internet), <b>information</b> (ပုံစံ ဘာမဆိုက data) နဲ့ <b>လူနဲ့ လုပ်ငန်းစဉ်</b> (user, policy, training)။
+t1.019	စကားလုံး
+t1.020	ကာကွယ်တာ
+t1.022	ကွန်ပျူတာ system: hardware, software နဲ့ data
+t1.024	သွားနေစဉ် data
+t1.026	ပုံစံ ဘာမဆိုက information, စာရွက်ပေါ်ကပါ
+t1.028	Cyberspace နဲ့ ချိတ်ထားတဲ့ အရာအားလုံး
+t1.030	Security ရဲ့ အလယ်ဗဟိုမှာ ပန်းတိုင် သုံးခု ရှိတယ် (AIC လို့လည်း ရေး)။
+t1.031	ပန်းတိုင်
+t1.032	အဓိပ္ပာယ်ဖွင့်ဆိုချက်
+t1.033	အတိုချုပ်
+t1.034	ကာကွယ်နည်း
+t1.035	ချိုးဖောက်တာ
+t1.037	ကာကွယ်ထားတဲ့ data ဒါမှမဟုတ် system ကို ခွင့်ပြုထားတဲ့ လူတွေကိုသာ ဝင်ခွင့်ပေးတာ။
+t1.038	မှန်တဲ့ လူတွေပဲ မြင်နိုင်
+t1.040	Sniffing, data ပေါက်ကြား, password ခိုးခံရ
+t1.042	သိမ်း, process လုပ်, ပို့ထားတဲ့ data ကို မသင့်တော်တဲ့နည်းနဲ့ ပြင်ဆင် ဒါမှမဟုတ် ဖျက်ဆီးမခံရ။
+t1.043	ဘယ်သူမှ မှားယွင်းတဲ့နည်းနဲ့ မပြောင်းနိုင်
+t1.045	Man-in-the-middle, defacement, wiper malware
+t1.047	ခွင့်ပြုထားတဲ့ user တွေက လိုတဲ့အချိန်, လိုတဲ့ပုံစံနဲ့ resource တွေကို ရနိုင်တာ။
+t1.048	လိုတဲ့အချိန် အလုပ်လုပ်
+t1.050	DoS/DDoS, ransomware, မီးပျက်
+t1.051	CIA ထက်ပို, နဲ့ အပေးအယူ
+t1.052	<b>Authenticity</b>: data က သူပြောတဲ့ ပို့သူဆီကပဲ တကယ်လာတာ။
+t1.053	<b>Non-repudiation</b>: ကိုယ်လုပ်ခဲ့တာကို နောက်မှ ငြင်းလို့ မရ။
+t1.054	<b>Accountability</b>: ဘယ်သူ ဘာလုပ်ခဲ့လဲ ခြေရာခံနိုင်တာ။
+t1.055	Security, အဆင်ပြေမှု နဲ့ ကုန်ကျစရိတ်က တစ်ခုနဲ့တစ်ခု ဆွဲငင်ကြတယ်: <mark class="hl">တစ်ခု ပိုများရင် ကျန်တာတွေ ပုံမှန် လျော့တယ်။</mark> ငွေလွှဲတိုင်း မျက်နှာ scan တောင်းတဲ့ bank app က ပိုလုံခြုံပေမဲ့ သုံးရ ပိုနှေးတယ်; မှန်မမှန်က risk ရှိနေတဲ့ ပမာဏပေါ် မူတည်တယ်။
+t1.057	NIST (US National Institute of Standards and Technology) က CSF 2.0 ကို 2024 ဖေဖော်ဝါရီမှာ ထုတ်ခဲ့တယ်။ ကမ္ဘာတစ်ဝှမ်းက ကုမ္ပဏီနဲ့ အစိုးရတွေက cyber risk ကို function ခြောက်ခုနဲ့ စီမံဖို့ သုံးကြတယ်။
+t1.058	Function
+t1.059	ဆိုလိုတာ
+t1.061	Strategy, role နဲ့ policy သတ်မှတ် (2.0 မှာ အသစ်; ကျန်ငါးခုရဲ့ အလယ်မှာ ရှိ)
+t1.063	ကိုယ့် asset နဲ့ risk တွေကို သိ
+t1.065	ကာကွယ်မှုတွေ ထား
+t1.067	Attack တွေကို မြန်မြန်ရှာ
+t1.069	Incident ဖြစ်ရင် လုပ်ဆောင်
+t1.071	ပုံမှန်ပြန်ဖြစ်အောင်
+t1.072	နာမည်နဲ့ မှတ်မိရမယ့် တခြား standard များ (နောက်မှ လေ့လာ): <b>ISO/IEC 27000</b> မိသားစု (27001 security management system အတွက် စည်းမျဉ်း, certify လုပ်နိုင်; 27002 control လမ်းညွှန်; 27005 information security risk management), <b>NIST SP 800-53</b> (control စာရင်းကြီး), <b>Common Criteria</b> (ISO/IEC 15408, product ကို EAL1–EAL7 အဆင့်နဲ့ အကဲဖြတ်), <b>PCI DSS</b> (card data ကိုင်တဲ့ ကုမ္ပဏီအတွက် စည်းမျဉ်း) နဲ့ <b>SOC 2</b> (service နဲ့ cloud ကုမ္ပဏီအတွက် audit report)။
+t1.073	အဓိက ဝေါဟာရ: ဘာကို ကာကွယ်လဲ, ဘာက ခြိမ်းခြောက်လဲ
+t1.074	ဝေါဟာရ
+t1.075	အဓိပ္ပာယ်
+t1.076	အိမ် ဥပမာ
+t1.078	တန်ဖိုးရှိတဲ့ အရာ ဘာမဆို: data, server, လူ, ဂုဏ်သိက္ခာ
+t1.079	အိမ်ထဲက ပစ္စည်းတွေ
+t1.081	အားနည်းချက်, ဒါမှမဟုတ် မရှိတဲ့ ကာကွယ်မှု
+t1.082	ဖွင့်ထားခဲ့တဲ့ ပြတင်းပေါက်
+t1.084	ဖြစ်လာနိုင်တဲ့ ဆိုးကျိုး
+t1.085	သူခိုး ဝင်လာနိုင်
+t1.087	Threat ကို ဖြစ်စေတဲ့ သူ ဒါမှမဟုတ် အရာ: လူ, malware, ရေကြီးမှုတောင်
+t1.088	သူခိုး, ဒါမှမဟုတ် ရေကြီးမှု
+t1.089	<b>Threat actor</b> ဆိုတာ လူ ဒါမှမဟုတ် အဖွဲ့ ဖြစ်တဲ့ threat agent, risk ခွဲခြမ်းစိတ်ဖြာတဲ့အခါ သုံး ("ဘယ်သူ ငါတို့ကို တိုက်နိုင်လဲ")။ <b>Attacker</b> က attack တစ်ခုကို တကယ်လုပ်တဲ့သူ။ စာအုပ်အများက နှစ်ခုကို အတူတူနီးပါး သဘောထား; ဒီဘာသာရပ်က attacker လို့ အများဆုံး ပြောတယ်။
+t1.090	Attack surface နဲ့ attack vector
+t1.091	<b>Attack surface</b> ဆိုတာ attacker ဝင်ဖို့ ကြိုးစားနိုင်တဲ့ နေရာတိုင်း: တံခါးနဲ့ ပြတင်းပေါက်တိုင်း။ <b>Attack vector</b> (threat vector) က attacker တကယ်သုံးတဲ့ လမ်းကြောင်း။ <mark class="hl">Attack surface ကို သေးအောင်ထားပါ</mark>: မသုံးတဲ့ port ပိတ်, software အဟောင်း ဖယ်, လူတွေကို training ပေး, supplier တွေကို စစ်။
+t1.092	နယ်ပယ်
+t1.093	Attack surface: ဘာဖွင့်ထားလဲ
+t1.094	Attack vector: ဘယ်လို သုံးလဲ
+t1.096	Internet ဆီ ဖွင့်ထားတဲ့ Remote Desktop server
+t1.097	Password ခန့်မှန်း (brute force)
+t1.099	Course စာရင်းသွင်း website
+t1.100	Login box ထဲ SQL injection
+t1.101	လူ
+t1.102	ကျောင်းသား e-mail account များ
+t1.103	Phishing e-mail
+t1.105	USB port ပါ lab PC များ
+t1.106	Virus ပါ USB stick တပ်
+t1.108	Public လုပ်ထားတဲ့ shared drive folder
+t1.109	Public link ကနေ file တွေ download
+t1.110	Supplier များ
+t1.111	ကိုယ့် system ကို update လုပ်ပေးတဲ့ ကုမ္ပဏီ
+t1.112	Hack ခံရတဲ့ software update
+t1.114	သိပြီးသား vulnerability တစ်ခုစီက <b>CVE</b> ID (Common Vulnerabilities and Exposures, CVE-year-number လို့ ရေး) နဲ့ 0.0 ကနေ 10.0 အထိ <b>CVSS</b> severity score (Common Vulnerability Scoring System) ရတယ်။
+t1.115	ပြင်းထန်မှု
+t1.121	ဥပမာ: XZ Utils backdoor <b>CVE-2024-3094</b> က attacker ကို SSH login ကျော်ပြီး Linux server တွေကို သိမ်းယူခွင့်ပေးခဲ့တယ်။ သူ့ CVSS 3.1 vector <code>AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code> က <b>10.0 Critical</b> ရခဲ့တယ်, ဖြစ်နိုင်သမျှ အမြင့်ဆုံး။
+t1.122	အဓိက ဝေါဟာရ: အခြေအနေ ဆိုးသွားတဲ့အခါ
+t1.123	ဝေါဟာရ
+t1.124	အဓိပ္ပာယ်
+t1.126	Vulnerability ကို သုံးတဲ့ နည်းလမ်း ဒါမှမဟုတ် code
+t1.128	Vulnerability ကို exploit လုပ်ဖို့ ကြိုးပမ်းမှု
+t1.130	Confidentiality, integrity ဒါမှမဟုတ် availability ကို ထိခိုက်စေတဲ့ (ဒါမှမဟုတ် ထိခိုက်စေနိုင်တဲ့) ဖြစ်ရပ်
+t1.132	Attacker ဖောက်ဝင်သွားပြီ: ကာကွယ်မှုကို ကျော်သွားပြီ
+t1.134	Threat ရှိလို့ ဆုံးရှုံးမှုနဲ့ ထိတွေ့နေတာ
+t1.136	ဆိုးကျိုး ဘယ်လောက် ဖြစ်နိုင်လဲ, ဖြစ်ရင် ဘယ်လောက်ဆိုးမလဲ ကို မြှောက်တာ
+t1.137	<b>Risk matrix</b> က ဝင်ရိုးတစ်ခုမှာ likelihood, နောက်တစ်ခုမှာ impact ထားတယ်: likelihood နိမ့်ပြီး impact နိမ့်ရင် risk နိမ့်, နှစ်ခုလုံးမြင့်ရင် critical, အကြားက ကွက်တွေက medium ဒါမှမဟုတ် high။
+t1.138	Control များ
+t1.139	<b>Control</b> (safeguard, countermeasure) က risk ကို လျော့စေတယ်။
+t1.140	အမျိုးအစား
+t1.141	ဘာလုပ်လဲ
+t1.142	ဥပမာ
+t1.144	တားဆီး
+t1.145	Firewall, သော့, MFA
+t1.147	ရှာဖွေ
+t1.148	Intrusion detection, CCTV, log စစ်ဆေး
+t1.150	ပြင်ဆင်
+t1.151	Backup, patch
+t1.153	စိတ်ပျက်စေ
+t1.154	သတိပေး ဆိုင်းဘုတ်
+t1.156	လူတွေကို ဘာလုပ်ရမလဲ ပြော
+t1.158	<b>Compensating (အစားထိုး)</b>
+t1.159	အဓိက control မဖြစ်နိုင်ရင် အရန် control
+t1.160	Patch မလုပ်နိုင်တဲ့ system ပေါ် monitoring ပိုလုပ်
+t1.161	Control တွေကို category အလိုက်လည်း ခွဲတယ်: <b>managerial</b>, <b>operational</b>, <b>technical</b> နဲ့ <b>physical</b>။
+t1.162	<b>Risk cycle</b> က စကားလုံးတွေကို ချိတ်ဆက်ပေးတယ်။ Threat agent (attacker) က threat (data ခိုးယူမှု) ဖန်တီး, အဲ့ဒါက vulnerability (patch မလုပ်ထားတဲ့ server) ကို exploit လုပ်, asset (customer database) ကို risk မြင့်စေပြီး exposure (data ပေါက်ကြား) ဆီ ဦးတည်တယ်။ Safeguard (patch လုပ်ပြီး intrusion detection ထည့်) က cycle ကို ဖြတ်တယ်။
+t1.164	<b>Privacy</b> ဆိုတာ လူတစ်ယောက်က ကိုယ့် personal data ကို ထိန်းချုပ်ခွင့်: ဘာစုဆောင်းလဲ, ဘာကြောင့်, ဘယ်သူ မြင်နိုင်လဲ, ဘယ်လောက်ကြာ သိမ်းလဲ။ <b>Personal data</b> ဆိုတာ လူတစ်ယောက်ကို ခွဲခြားသိနိုင်တဲ့ data ဘာမဆို, ဥပမာ နာမည်, မှတ်ပုံတင်နံပါတ်, ဓာတ်ပုံ ဒါမှမဟုတ် တည်နေရာ။
+t1.165	ဘယ်မှာ
+t1.166	ဥပဒေ
+t1.167	ထိုင်း
+t1.168	<b>PDPA</b> (Personal Data Protection Act, B.E. 2562), 2022 ဇွန်လကစပြီး အပြည့်အဝ ကျင့်သုံး
+t1.169	ဥရောပသမဂ္ဂ
+t1.170	<b>GDPR</b> (General Data Protection Regulation, 2018), ထိုင်းရဲ့ PDPA အပါအဝင် နိုင်ငံအများအတွက် နမူနာ
+t1.171	အမေရိကန်
+t1.172	နိုင်ငံအဆင့် ဥပဒေ တစ်ခုတည်း မရှိ: ကဏ္ဍအလိုက် ဥပဒေ (ကျန်းမာရေးအတွက် HIPAA, ကလေးအတွက် COPPA) နဲ့ ပြည်နယ်အလိုက် (California မှာ CCPA/CPRA)
+t1.173	တရုတ်
+t1.177	ဘာလဲ
+t1.178	Data ဒါမှမဟုတ် system ရဲ့ ဂုဏ်သတ္တိ
+t1.179	လူတစ်ယောက်ရဲ့ အခွင့်အရေး
+t1.180	မေးခွန်း
+t1.181	ခွင့်မပြုထားသူတွေ မြင်နိုင်လား?
+t1.182	Data ကို ပိုင်ရှင် သဘောတူတဲ့အတိုင်း သုံးလား?
+t1.183	အကြောင်းအရာ
+t1.184	Data ဘာမဆို: လျှို့ဝှက်ချက်, source code, စာမေးပွဲ မေးခွန်းလွှာ
+t1.185	Personal data သာ
+t1.186	အဓိက tool များ
+t1.187	Encryption, access control
+t1.188	သဘောတူညီချက်, ရည်ရွယ်ချက် ကန့်သတ်ချက်, ဥပဒေ (PDPA, GDPR)
+t1.189	<mark class="hl">Data ကို လျှို့ဝှက်ထားပြီး privacy ကို ချိုးဖောက်နေဆဲ ဖြစ်နိုင်တယ်။</mark> Customer data ကို လုံခြုံစွာ သိမ်းထားပေမဲ့ မမေးဘဲ ကြော်ငြာကုမ္ပဏီကို ရောင်းတဲ့ ဆိုင်က confidential ထားပြီး privacy ကို ချိုးဖောက်တယ်။
+t1.190	လေ့ကျင့်ခန်း: ဘယ်ပန်းတိုင် ချိုးဖောက်ခံရလဲ?
+t1.191	ဖြစ်ရပ်
+t1.192	အဖြေ
+t1.193	Hacker တစ်ယောက်က ဆေးရုံရဲ့ လူနာမှတ်တမ်းတွေ ဖတ်တယ်။
+t1.194	Confidentiality (နဲ့ privacy): ခွင့်ပြုချက်မရှိသူ data ကို မြင်သွားတယ်။
+t1.195	ဆေးရုံက လူနာ ဖုန်းနံပါတ်တွေကို မမေးဘဲ အာမခံကုမ္ပဏီဆီ ပို့တယ်။
+t1.196	Privacy: hacker မရှိ; ဆေးရုံမှာ data ရှိပေမဲ့ သဘောတူညီချက်မရှိဘဲ သုံးတယ်။
+t1.197	တစ်ယောက်ယောက်က တက္ကသိုလ် system ထဲမှာ ကျောင်းသားရဲ့ grade ကို ပြောင်းတယ်။
+t1.198	Integrity: ခွင့်ပြုချက်မရှိဘဲ data ပြောင်းခံရတယ်။
+t1.199	Online စာမေးပွဲ system က စာမေးပွဲနေ့မှာ down နေတယ်။
+t1.200	Availability: user တွေ လိုတဲ့အချိန် မသုံးနိုင်ခဲ့ဘူး။
+t1.201	တက္ကသိုလ်က ကျောင်းသား ID နံပါတ်နဲ့ grade တွေကို Facebook ပေါ် တင်တယ်။
+t1.202	Confidentiality နဲ့ privacy: grade တွေက လျှို့ဝှက်ရမယ်, personal data ကို သဘောတူညီချက်မရှိဘဲ မျှဝေခဲ့တယ်။
+t1.203	Attack တွေကို ဘယ်လို အုပ်စုခွဲလဲ
+t1.204	ရိုးရာ ခွဲနည်းက နားထောင်ရုံပဲ လုပ်ပြီး ရှာရခက်တဲ့ <b>passive</b> attack (sniffing, traffic analysis) နဲ့ တစ်ခုခုကို ပြောင်း ဒါမှမဟုတ် ရပ်တဲ့ <b>active</b> attack (ပြင်, အတု, service ငြင်း)။ ENISA (EU cybersecurity agency) လို threat report တွေက အဲ့အစား threat အမျိုးအစားအလိုက် ခွဲတယ်။ ENISA ရဲ့ 2025 အဓိက threat တွေက ransomware, DDoS, hacktivism, နိုင်ငံနဲ့ ဆက်စပ်တဲ့ သူလျှိုလုပ်ငန်း, supply chain, AI နဲ့ မြှင့်ထားတဲ့ attack နဲ့ mobile attack; <mark class="hl">EU မှာ attack တွေရဲ့ 60% ခန့်မှာ phishing က ပထမအဆင့်ဖြစ်ခဲ့တယ်။</mark> ဒီဘာသာရပ်က ရိုးရှင်းတဲ့ အုပ်စု ခြောက်ခု သုံးတယ်။
+t1.205	အုပ်စု
+t1.206	ဘာတွေ ပါလဲ
+t1.208	ပျံ့ပွားပုံအလိုက်: <b>virus</b> (file မှာ တွယ်, user ဖွင့်ဖို့ လို), <b>worm</b> (network ပေါ် ကိုယ့်ဘာသာ ပျံ့), <b>trojan</b> (အသုံးဝင်ပုံပေါ်ပေမဲ့ code ဆိုး ဖုံးထား)။ လုပ်ဆောင်ပုံအလိုက်: <b>ransomware</b> (file တွေ lock ဒါမှမဟုတ် ခိုးပြီး ငွေတောင်း), <b>spyware</b> (user ကို စောင့်ကြည့်), <b>rootkit</b> (system ထဲ နက်နက် ပုန်း), <b>bot</b> (attacker ကို ကွန်ပျူတာ ထိန်းချုပ်ခွင့်ပေး; bot အများက <b>botnet</b> ဖွဲ့)။ တကယ့် malware တွေက အမျိုးအစား ရောနှော: WannaCry (2017) က worm လို ပျံ့ပြီး ransomware လို လုပ်ဆောင်ခဲ့တယ်။
+t1.209	<b>2. Social engineering နဲ့ credential attack</b>
+t1.210	ကွန်ပျူတာ မဟုတ်ဘဲ လူကို လှည့်စား: <b>phishing</b> (e-mail), <b>smishing</b> (SMS), <b>vishing</b> (ဖုန်း), <b>quishing</b> (QR code), <b>pretexting</b> (အတုဇာတ်လမ်း, "IT ကပါ"), <b>BEC</b> (ငွေတောင်းတဲ့ အတု boss e-mail), <b>typosquatting</b> (rnicrosoft.com လို ဆင်တူနာမည်)။ ထိုင်းမှာ call-centre ဂိုဏ်းတွေနဲ့ အတု bank ဒါမှမဟုတ် အစိုးရ app တွေ; အခု deepfake အသံနဲ့ video လည်း ပါ။ Password ရယူခြင်း: <b>brute force</b> (ပေါင်းစပ်မှုတိုင်း စမ်း), <b>dictionary attack</b> (အသုံးများ password စမ်း), <b>credential stuffing</b> (တခြား site ကနေ ပေါက်ကြားတဲ့ password ပြန်သုံး)။
+t1.212	သွားနေစဉ် data ကို ဖတ်, အတုလုပ် ဒါမှမဟုတ် ပြောင်း: <b>sniffing</b> (traffic ဖမ်း, passive), <b>spoofing</b> (တခြားသူ ဟန်ဆောင်), <b>man-in-the-middle</b> (နှစ်ဖက်ကြားမှာ ထိုင်, ဥပမာ ကော်ဖီဆိုင်က အတု Wi-Fi), <b>session hijacking</b> (login ဝင်ထားတဲ့ session ကို သိမ်း), <b>replay</b> (ဖမ်းထားတဲ့ message ကို နောက်မှ ပြန်ပို့)။ အဓိက ကာကွယ်မှု: encryption နဲ့ authentication, ဥပမာ TLS ဒါမှမဟုတ် VPN။
+t1.214	<b>DoS</b> (denial of service) က တကယ့် user တွေအတွက် service ကို မရနိုင်အောင် လုပ်; <b>DDoS</b> မှာ hack ခံထားရတဲ့ device အများ (botnet) က အတူတိုက်တယ်။ 2025 EU မှာ report တင်ထားတဲ့ incident တွေရဲ့ 77% က DDoS, အများစု hacktivist တွေက။ ရိုးရာ အမျိုးအစား: SYN flood, ping of death, smurf။
+t1.215	<b>5. Web နဲ့ application attack</b>
+t1.216	<b>SQL injection</b> က input box ထဲ database command ထည့် (ဥပမာ login form ထဲ <code>' OR 1=1 --</code>); <b>cross-site scripting (XSS)</b> က တခြား user တွေရဲ့ browser ထဲ run မယ့် script ကို စာမျက်နှာထဲ ထည့်။ OWASP Top 10 မှာ ပိုရှိ။
+t1.217	<b>6. Supply chain နဲ့ insider threat</b>
+t1.218	<b>Supply chain attack</b> က vendor ဒါမှမဟုတ် software library ကို တိုက်ပြီး victim အများကို တစ်ပြိုင်နက် ရောက်: XZ Utils (2024) မှာ "ယုံကြည်ရတဲ့" volunteer တစ်ယောက်က Linux server တွေ သုံးတဲ့ library ထဲ backdoor ဖုံးခဲ့; 2026 မှာ hack ခံရတဲ့ open-source tool တွေ (Trivy, npm package တစ်ခု) က သူတို့ user တွေဆီက token ခိုးခဲ့တယ်။ <b>Insider threat</b> က အဖွဲ့အစည်းအတွင်းက လူ, <b>malicious</b> (ရည်ရွယ်ချက်ရှိရှိ ခိုး ဒါမှမဟုတ် ဖျက်) ဒါမှမဟုတ် <b>careless</b> (setting မှား, laptop ပျောက်, <b>shadow IT</b>: IT ခွင့်ပြုချက်မပါဘဲ သုံးတဲ့ app ဒါမှမဟုတ် cloud service)။
+t1.219	AI helper ကိုလည်း လူလိုပဲ လှည့်စားနိုင်တယ်: 2026 မှာ attacker တွေက Meta ရဲ့ AI chatbot ကို လှည့်စားပြီး Instagram password-reset code တွေ ယူခဲ့တယ်။
+t1.220	Attack တွေက အဆင့်လိုက် ဖြစ်
+t1.221	Lockheed Martin ရဲ့ <b>Cyber Kill Chain</b> က attack ကို အဆင့် ခုနစ်ဆင့် ခွဲတယ်။ <mark class="hl">အဆင့်တစ်ခုခုကို ဖြတ်ရင် attack ရပ်တယ်။</mark>
+t1.222	အဆင့်
+t1.223	Attacker ဘာလုပ်လဲ
+t1.225	ပစ်မှတ်အကြောင်း လေ့လာ
+t1.227	Attack tool ပြင်ဆင်
+t1.229	ပို့, ဥပမာ phishing e-mail
+t1.231	Vulnerability ကို သုံး
+t1.233	Malware install
+t1.235	Victim ကို အဝေးကနေ ထိန်းချုပ်
+t1.237	Data ခိုး, encrypt ဒါမှမဟုတ် ဖျက်ဆီး
+t1.238	<b>MITRE ATT&amp;CK</b> က security team တွေ attack ရှာဖို့ သုံးတဲ့ တကယ့် attacker <b>tactic</b> (ပန်းတိုင်) နဲ့ <b>technique</b> (နည်းလမ်း) တွေရဲ့ အခမဲ့, အသေးစိတ် database။
+t1.239	ဘယ်သူ ဘယ်သူလဲ
+t1.240	<b>Attacker</b> (threat actor) တွေထဲ cybercriminal (ငွေအတွက်), နိုင်ငံအဆင့် အဖွဲ့ (APT, advanced persistent threat), hacktivist, insider နဲ့ script kiddie ပါတယ်။ သူတို့ရဲ့ ရည်ရွယ်ချက်က ငွေ, သူလျှို, အယူဝါဒ, လက်စားချေ ဒါမှမဟုတ် အနှောင့်အယှက်။ <b>Hacker</b> ဆိုတာ မူလက နည်းပညာ ဝါသနာရှင်ပဲ; <b>cracker</b> က ရည်ရွယ်ချက်ဆိုးနဲ့ ဖောက်ဝင်တယ်။ <b>White hat</b> က ခွင့်ပြုချက်နဲ့ လုပ်, <b>black hat</b> က ရည်ရွယ်ချက်ဆိုးနဲ့ တိုက်, <b>grey hat</b> က ခွင့်ပြုချက်မပါ ရည်ရွယ်ချက်ဆိုးလည်းမပါဘဲ လုပ်, တရားမဝင်ဆဲ။
+t1.241	<b>Defender</b>: <b>blue team</b> ဒါမှမဟုတ် SOC analyst (security operations centre) က စောင့်ကြည့်ပြီး ကာကွယ်; <b>red team</b> ဒါမှမဟုတ် pentester က အားနည်းချက်ရှာဖို့ ခွင့်ပြုချက်နဲ့ တိုက်; <b>purple team</b> က red နဲ့ blue အတူ; <b>CSIRT/CERT</b> က incident တုံ့ပြန် (ဥပမာ ThaiCERT); <b>CISO</b> က security ကို ဦးဆောင်; DevSecOps engineer နဲ့ bug bounty hunter တွေလည်း ပါ။
+t1.242	သိထားရမယ့် စကားလုံးများ
+t1.263	မှတ်ထားပါ
+t1.264	CIA: confidentiality (မှန်တဲ့သူတွေပဲ မြင်), integrity (ဘယ်သူမှ မှားမပြောင်း), availability (လိုတဲ့အချိန် အလုပ်လုပ်)။
+t1.265	Risk = likelihood × impact; control တွေက တား, ရှာ ဒါမှမဟုတ် ပြင်။
+t1.266	NIST CSF 2.0: Govern, Identify, Protect, Detect, Respond, Recover။
+t1.267	Privacy က လူတစ်ယောက်ရဲ့ အခွင့်အရေး; confidentiality က data ရဲ့ ဂုဏ်သတ္တိ။
+t1.268	Attack တွေက အုပ်စုလိုက်လာပြီး အဆင့်လိုက်ဖြစ်; ဥပဒေနဲ့အညီ, ခွင့်ပြုချက်နဲ့ အမြဲ လုပ်ပါ။
+t1.269	အသေးစိတ်
+t1.270	<span class="fig-n">1</span>ခေါင်းစဉ်မြေပုံ: CIA, risk, privacy နဲ့ attack အခင်းအကျင်း
+t1.271	<span class="fig-n">2</span>Security က ဘာတွေ အကျုံးဝင်လဲ, ဆက်စပ် စကားလုံးများ
+t1.272	<span class="fig-n">3</span>CIA triad
+t1.273	<span class="fig-n">4</span>CIA ထက်ပို: authenticity, non-repudiation, accountability နဲ့ security–အဆင်ပြေမှု–ကုန်ကျစရိတ် အပေးအယူ
+t1.274	<span class="fig-n">5</span>NIST CSF 2.0 ရဲ့ function ခြောက်ခု
+t1.275	<span class="fig-n">6</span>Asset, vulnerability, threat နဲ့ threat agent
+t1.276	<span class="fig-n">7</span>တကယ့် CVE နဲ့ CVSS severity scale
+t1.277	<span class="fig-n">8</span>Exploit, attack, incident, breach နဲ့ risk matrix
+t1.278	<span class="fig-n">9</span>Control အမျိုးအစားများနဲ့ risk cycle
+t1.279	<span class="fig-n">10</span>Confidentiality vs privacy
+t1.280	<span class="fig-n">11</span>ဒီဘာသာရပ်မှာ သုံးတဲ့ attack အုပ်စု ခြောက်ခု
+t1.281	<span class="fig-n">12</span>Network attack များနဲ့ man-in-the-middle
+t1.282	<span class="fig-n">13</span>Cyber Kill Chain ရဲ့ အဆင့် ခုနစ်ဆင့်
+t1.283	<span class="fig-n">14</span>Attacker များနဲ့ defender များ
+t1.284	ပြန်လှန်မေးခွန်းများ
+t1.285	<b>ဘာကြောင့် ဘယ် system မှ 100% မလုံခြုံနိုင်လဲ, အဲ့အစား ပန်းတိုင်က ဘာလဲ?</b>
+t1.286	Vulnerability အသစ်, လူ နဲ့ supplier တွေက risk ကို အမြဲပြောင်းနေပြီး control တိုင်း ငွေ ဒါမှမဟုတ် အဆင်ပြေမှု ကုန်တယ်။ ပန်းတိုင်က risk ကို အဖွဲ့အစည်း လက်ခံနိုင်တဲ့ အဆင့်မှာ, risk နဲ့ ကိုက်တဲ့ ကုန်ကျစရိတ်နဲ့ ထားတာ။
+t1.287	<b>Canvas attack က ဘယ် CIA ပန်းတိုင်တွေကို ချိုးဖောက်ခဲ့လဲ?</b>
+t1.288	သုံးခုလုံး: ကျောင်းသား data ခိုးခံရ (confidentiality), login စာမျက်နှာ ပြောင်းခံရ (integrity), platform ပိတ်ခဲ့ရ (availability)။
+t1.289	<b>Attack surface နဲ့ attack vector ဘာကွာလဲ?</b>
+t1.290	Surface က ဖွင့်ထားတဲ့ အရာအားလုံး (တံခါးနဲ့ ပြတင်းပေါက်တိုင်း); vector က attacker တကယ်သုံးတဲ့ လမ်းကြောင်း, ဥပမာ phishing e-mail။
+t1.291	<b>Data က confidential ဖြစ်ပြီး privacy ကို ဘယ်လို ချိုးဖောက်နိုင်လဲ?</b>
+t1.292	လုံခြုံစွာ သိမ်းထားပေမဲ့ ပိုင်ရှင် သဘောမတူတဲ့ ရည်ရွယ်ချက်အတွက် သုံးရင်, ဥပမာ customer data ကို ကြော်ငြာသူတွေဆီ ရောင်းတာ။
+t1.293	<b>Kill Chain က defender တွေကို ဘာကြောင့် အထောက်အကူဖြစ်လဲ?</b>
+t1.294	Attack အောင်မြင်ဖို့ အဆင့်တိုင်း အောင်မြင်ရမှာမို့ အဆင့်တစ်ခုခုကို ရပ်ရင် (ဥပမာ e-mail filtering နဲ့ delivery ကို ပိတ်, ဒါမှမဟုတ် command and control ကို ဖြတ်) attack ရပ်တယ်။
+t1.295	ဒီခေါင်းစဉ်ကို လေ့ကျင့်ပါ
+t1.296	Flashcard များ
+t1.297	Quiz
+t1.298	နောက်တစ်ခု: T2 AAA

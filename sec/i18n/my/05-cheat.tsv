@@ -1,0 +1,50 @@
+# SEC: cheat sheet
+cheat.001	အနှစ်ချုပ်
+cheat.002	<span class="badge b1">T1</span> ပန်းတိုင်များ
+cheat.004	Confidentiality: မှန်တဲ့သူတွေပဲ မြင် · Integrity: ဘယ်သူမှ မှားမပြောင်း · Availability: လိုတဲ့အချိန် အလုပ်လုပ်
+cheat.005	<b>CIA ထက်ပို</b>
+cheat.007	<b>အပေးအယူ</b>
+cheat.008	Security ↔ အဆင်ပြေမှု ↔ ကုန်ကျစရိတ်
+cheat.010	Govern (အသစ်) · Identify · Protect · Detect · Respond · Recover
+cheat.012	Personal data ပေါ် လူတစ်ယောက်ရဲ့ အခွင့်အရေး; confidentiality က data ရဲ့ ဂုဏ်သတ္တိ · PDPA (ထိုင်း), GDPR (EU), PIPL (တရုတ်)
+cheat.013	<span class="badge b1">T1</span> Risk ဝေါဟာရ
+cheat.015	နည်းလမ်း ဒါမှမဟုတ် code · ကြိုးပမ်းမှု · ထိခိုက်စေတဲ့ ဖြစ်ရပ် · ကာကွယ်မှု ကျော်ခံရ
+cheat.017	ဖွင့်ထားတဲ့ အရာအားလုံး · တကယ်သုံးတဲ့ လမ်းကြောင်း
+cheat.021	Preventive · detective · corrective · deterrent · directive · compensating · managerial, operational, technical, physical
+cheat.022	<span class="badge b1">T1</span> Attack များ
+cheat.023	<b>အုပ်စု ခြောက်ခု</b>
+cheat.024	Malware · social engineering နဲ့ credential · network · DoS/DDoS · web နဲ့ application · supply chain နဲ့ insider
+cheat.026	Virus (user လို), worm (ကိုယ့်ဘာသာ), trojan (ဟန်ဆောင်) အဖြစ် ပျံ့ · ransomware, spyware, rootkit, bot/botnet အဖြစ် လုပ်ဆောင်
+cheat.028	Recon → weaponize → deliver → exploit → install → C2 → act; အဆင့်တစ်ခုခု ဖြတ်ပါ
+cheat.030	White: ခွင့်ပြုချက်ရှိ · black: ရည်ရွယ်ချက်ဆိုး · grey: ခွင့်ပြုချက်မရှိ, တရားမဝင်ဆဲ
+cheat.031	<b>Team များ</b>
+cheat.032	Blue/SOC ကာကွယ် · red/pentest ခွင့်ပြုချက်နဲ့ တိုက် · purple နှစ်ခုလုံး · CSIRT/CERT တုံ့ပြန်
+cheat.033	<span class="badge b2">T2</span> Authentication
+cheat.035	Identification (ပြော) → authentication (သက်သေပြ) → authorization (ဆုံးဖြတ်) → accounting (မှတ်တမ်း)
+cheat.037	Know · have · are · (somewhere you are = အပို signal)
+cheat.039	တစ်ခုတည်းဆို ≥15 လုံး, MFA နဲ့ ≥8 · ≥64 ခွင့်ပြု · composition rule မရှိ · အတင်းပြောင်းခိုင်းမှု မရှိ · paste ခွင့်ပြု · blocklist
+cheat.040	<b>သိမ်းပုံ</b>
+cheat.041	နှေးတဲ့ salted hash: bcrypt, Argon2
+cheat.043	HOTP counter (RFC 4226) · TOTP 30 စက္ကန့် (RFC 6238)
+cheat.044	<b>MFA အား</b>
+cheat.046	<b>ပြင်နည်းများ</b>
+cheat.047	Fatigue → number matching · phishing proxy → passkey · SIM swap → SMS မသုံး · stuffing → ပြန်မသုံး + MFA
+cheat.049	<span class="badge b2">T2</span> Authorization
+cheat.051	အမြဲခေါ် · tamper-proof · verifiable · သူ့ code = security kernel
+cheat.053	ACL = column, object နဲ့ထား · capability list = row, subject နဲ့ထား
+cheat.054	<b>နိယာမများ</b>
+cheat.057	DAC ပိုင်ရှင် ဆုံးဖြတ် · MAC label နဲ့ clearance · RBAC role · rule-based တစ်ညီတည်း rule · ABAC attribute (XACML)
+cheat.058	<b>အဆင့်များ</b>
+cheat.064	<span class="badge b2">T2</span> Security model များ
+cheat.066	Confidentiality · အပေါ်မဖတ် (simple) · အောက်မရေး (*) · strong star: ကိုယ့်အဆင့်သာ
+cheat.068	Integrity · အောက်မဖတ် (simple) · အပေါ်မရေး (*) · invocation property
+cheat.070	User → TP → CDI · UDI မစစ်ရသေးတဲ့ input · IVP စစ် · well-formed transaction + SoD
+cheat.072	Brewer–Nash · conflict-of-interest class များ
+cheat.073	<b>တခြား</b>
+cheat.075	<span class="badge b2">T2</span> Protocol များ
+cheat.077	UDP 1812/1813 · auth + authz အတူ · password ပဲ ဖုံး · network access · Blast-RADIUS CVE-2024-3596 → Message-Authenticator, RadSec
+cheat.079	TCP 49 · A သုံးခု သီးခြား · body တစ်ခုလုံး obfuscate · command တစ်ခုချင်း · device admin · RFC 8907, TLS 1.3 RFC 9887
+cheat.081	KDC = AS + TGS · TGT → service ticket · password ဘယ်တော့မှ မပို့ · နာရီကွာ ~5 မိနစ်
+cheat.083	XML assertion, လုပ်ငန်းသုံး web · JSON ID token (JWT), OAuth 2.0 ပေါ်
+cheat.085	Delegated authorization · authorization code + PKCE · implicit ဒါမှမဟုတ် password grant မသုံး (RFC 9700)
+cheat.087	ဘယ်သူ · ဘာ · ဘယ်တော့ · ဘယ်မှာ · ရလဒ် · ထိုင်း CCA: traffic log ≥ ရက် 90 · SIEM

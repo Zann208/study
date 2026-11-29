@@ -1,0 +1,167 @@
+# SEC: T2 AAA, part 2
+t2.235	ပြင်းထန်တဲ့ ထိခိုက်မှု
+t2.236	တပ်တွေ ဘယ်ကို ရွှေ့နေလဲ
+t2.238	ထိခိုက်မှု
+t2.239	အမျိုးသား လုံခြုံရေး အစည်းအဝေး မှတ်တမ်း
+t2.240	<b>CUI</b> (classified မဟုတ်)
+t2.241	ထိခိုက်မှု ရှိလို့ ကာကွယ်ဆဲ
+t2.242	ဝန်ထမ်း personal data, ပို့ကုန်ထိန်းချုပ်ထားတဲ့ နည်းပညာ data
+t2.244	ထိခိုက်မှု မရှိ
+t2.245	အများပြည်သူ report, သတင်းထုတ်ပြန်ချက်
+t2.246	US ဥပဒေ (EO 13526) မှာ classified အဆင့် သုံးခုပဲ ရှိ, ထိုင်းနဲ့ အတူတူ။ CUI (controlled unclassified information, အရင်က SBU) က classified မဟုတ်ပေမဲ့ ကာကွယ်ရဆဲ။ လုပ်ငန်း အဆင့်များ (CISSP), အမြင့်ဆုံးကစ: <b>Confidential</b> (ပေါင်းစည်းမှု အစီအစဉ်, ထုတ်ကုန် ဖော်မြူလာ), <b>Private</b> (လစာ, ဝန်ထမ်း ကျန်းမာရေး မှတ်တမ်း), <b>Sensitive</b> (အတွင်း ငွေကြေး report), <b>Public</b> (သတင်းထုတ်ပြန်ချက်)။ Security+ က Public → Confidential → Critical သုံးတယ်။
+t2.247	MAC မှာ ပုံစံ သုံးမျိုး: <b>hierarchical</b> (အဆင့်များ), <b>compartmentalized</b> (category များ) နဲ့ <b>hybrid</b> (အဆင့် နဲ့ category, lattice ဖွဲ့)။
+t2.248	လေ့ကျင့်ခန်း: တက္ကသိုလ် access ဇယား
+t2.249	Role
+t2.250	Grade database
+t2.251	စာမေးပွဲ မေးခွန်းလွှာ
+t2.252	ကိုယ်ရေး profile
+t2.253	<b>ကျောင်းသား</b>
+t2.254	R (ကိုယ်ပိုင်)
+t2.255	R, W (ကိုယ်ပိုင်)
+t2.256	<b>ကထိက</b>
+t2.257	R, W (ကိုယ့် course, deadline မတိုင်ခင်)
+t2.258	R, W (ကိုယ့် course)
+t2.259	R (ကိုယ့် ကျောင်းသား)
+t2.260	<b>မှတ်ပုံတင်အရာရှိ</b>
+t2.261	R, W (အားလုံး)
+t2.263	ကထိကက စာသင်နှစ်ပြီးနောက် grade ကို မပြောင်းနိုင်; အဲ့ဒါ မှတ်ပုံတင်အရာရှိဆီ သွား (separation of duties နဲ့ ABAC အချိန် rule)။ IT admin တွေ least privilege ကြောင့် grade မဖတ်နိုင်; သူတို့ admin access က PAM ကနေ ဖြတ်တယ်။
+t2.264	Account စီမံခြင်း: PAM နဲ့ directory များ
+t2.265	<b>PAM</b> (privileged access management) က admin account တွေကို ထိန်းချုပ်: password တွေကို <b>vault</b> ထဲ သော့ခတ်, အတည်ပြုပြီးမှ <b>check-out</b>, သုံးပြီးတိုင်း password အသစ်ဆီ <b>rotation</b>, admin ဘာလုပ်လဲ <b>recording</b>, လိုမှသာ <b>just-in-time</b> အခွင့်အရေး။
+t2.266	<b>Directory service</b> တွေက identity, group နဲ့ role တွေကို နေရာတစ်ခုတည်းမှာ သိမ်းတယ်။ <b>LDAP</b> (Lightweight Directory Access Protocol) က port 389, LDAPS 636 သုံးတယ်။ <b>Active Directory</b> က LDAP နဲ့ Kerberos သုံးပြီး object တွေကို domain → OU (organizational unit) → group → user အဖြစ် စီတယ်။
+t2.267	Security model များ
+t2.270	ကာကွယ်တာ
+t2.271	Confidentiality: လျှို့ဝှက်ချက်တွေ အောက်ကို မပေါက်ကြားရ
+t2.272	Integrity: ယုံကြည်မှုနိမ့် data အပေါ်ကို မစီးဆင်းရ
+t2.273	Read စည်းမျဉ်း
+t2.274	<b>Simple Security Property</b>: အပေါ်ကို မဖတ်ရ (no read up)
+t2.275	<b>Simple Integrity Axiom</b>: အောက်ကို မဖတ်ရ (no read down)
+t2.276	Write စည်းမျဉ်း
+t2.277	<b>* (Star) Property</b>: အောက်ကို မရေးရ (no write down)
+t2.278	<b>* Integrity Axiom</b>: အပေါ်ကို မရေးရ (no write up)
+t2.279	အပို
+t2.280	<b>Strong Star</b>: ကိုယ့်အဆင့်မှာသာ ဖတ်ရေး
+t2.281	<b>Invocation Property</b>: အောက်အဆင့် subject က အပေါ်အဆင့် subject ကို သူ့အတွက် အလုပ်လုပ်ခိုင်းလို့ မရ
+t2.282	မှတ်နည်း: <mark class="hl">simple = read, star = write</mark>; Biba က Bell-LaPadula ကို ဇောက်ထိုးလှန်ထားတာ။ Bell-LaPadula က MAC ပေါ် တည်ဆောက်ပြီး <b>state machine</b> model: ပြောင်းလဲမှုတိုင်းက system ကို လုံခြုံတဲ့ state တစ်ခုကနေ နောက်တစ်ခုဆီ ရွှေ့ရမယ်။ Biba မှာ web form က bank ledger ထဲ တိုက်ရိုက် မရေးသင့်။ <a href="#/blp">Read or write?</a> မှာ လေ့ကျင့်ပါ။
+t2.283	<b>Clark-Wilson</b> (1987) က လုပ်ငန်း integrity ကို ကာကွယ်: user တွေ data ကို အတည်ပြုထားတဲ့ program ကနေသာ ပြောင်းတယ်။ ငွေကိုင်က balance ကို တိုက်ရိုက် မပြင်နိုင်; transfer program ကပဲ ပြင်နိုင်တယ်။ အစိတ်အပိုင်းတွေက <b>CDI</b> (constrained data item, ဥပမာ account balance), <b>UDI</b> (unconstrained data item, ဥပမာ ငွေသွင်းစာရွက်), <b>TP</b> (transformation procedure, ဥပမာ transfer program) နဲ့ <b>IVP</b> (integrity verification procedure, ဥပမာ ညတိုင်း balance စစ်ဆေးမှု)။ <b>Access triple</b> user → program → data ကို well-formed transaction နဲ့ separation of duties နဲ့အတူ ကျင့်သုံးတယ်။
+t2.284	<b>Chinese Wall</b> (Brewer နဲ့ Nash, 1989) က အကျိုးစီးပွား ပဋိပက္ခကို တား: consultant တစ်ယောက် Bank A ရဲ့ file တွေ ဖွင့်ပြီးတာနဲ့ conflict-of-interest class တူထဲမှာ ရှိလို့ Bank B ပိတ်သွားတယ်, ရေနံကုမ္ပဏီကတော့ ဖွင့်ရဆဲ။
+t2.285	တခြား model
+t2.286	ဖြေတဲ့ မေးခွန်း
+t2.288	Label နှစ်ခုကို (အဆင့် နဲ့ category) ဘယ်လို နှိုင်းယှဉ်လဲ? Secret {Finance} က Confidential {Finance} ကို ဖတ်နိုင်ပေမဲ့ Confidential {HR} ကို မဖတ်နိုင်; Secret {Finance} နဲ့ Secret {HR} ကို နှိုင်းယှဉ်လို့ မရ
+t2.290	Data ဘယ်ဘက်ကို စီးဆင်းခွင့်ရှိလဲ? (Bell-LaPadula, Biba)
+t2.292	အောက်အဆင့် user က အပေါ်အဆင့် user လုပ်တာ တစ်ခုခုကို သတိထားမိနိုင်လား? အဖြေက မဖြစ်ရ။ ဖတ်ရေး မပါဘဲ ပေါက်ကြားမှုတွေ, ဥပမာ system နှေးသွားတာ ဆိုတဲ့ <b>covert channel</b> တွေကိုလည်း ဖမ်းတယ်
+t2.294	အခွင့်အရေးကို ဘယ်သူက ဘယ်သူ့ဆီ လွှဲနိုင်လဲ? (take, grant, create, remove)
+t2.296	Subject, object နဲ့ အခွင့်အရေးတွေကို စီမံဖို့ အခြေခံ command ရှစ်ခု
+t2.298	ယေဘုယျအားဖြင့် အခွင့်အရေး ပေါက်ကြားမလား ဆိုတာ ဘယ် program ကမှ အမြဲ မပြောနိုင်: safety problem က undecidable
+t2.299	Accounting: ဘယ်သူ ဘာကို ဘယ်တော့ လုပ်ခဲ့လဲ?
+t2.300	Accounting (auditing) က user လုပ်ဆောင်ချက်တွေကို မှတ်တမ်းတင်တယ်။ Log line ကောင်းမှာ <b>ဘယ်သူ</b> (bob), <b>ဘာ</b> (grade ပြောင်း), <b>ဘယ်တော့</b> (2026-12-15 14:02:11), <b>ဘယ်မှာ</b> (10.1.2.3) နဲ့ <b>ရလဒ်</b> (success) ပါတယ်။
+t2.301	Login နဲ့ မအောင်မြင်မှု, admin လုပ်ဆောင်ချက်, permission ပြောင်းလဲမှု နဲ့ အထိခိုက်လွယ်တဲ့ data ဝင်ရောက်မှုကို log လုပ်ပါ။
+t2.302	Log တွေက လူတစ်ယောက်စီကို တာဝန်ယူစေ (ဒါကြောင့် shared account မရှိရ), စုံစမ်းမှုကို ထောက်ပံ့ပြီး ဥပဒေအရ လိုအပ်တယ်။
+t2.303	<mark class="hl">Log တစ်ခုတည်းက non-repudiation ကို မသက်သေပြ</mark>; အဲ့ဒါ digital signature လို (နောက်မှ လေ့လာ)။
+t2.304	Log တွေကို ကာကွယ်ပါ: သီးခြား server ဆီ ပို့, NTP နဲ့ နာရီ sync, read-only လုပ်။
+t2.305	ထိုင်းရဲ့ Computer Crime Act က service provider တွေကို traffic log အနည်းဆုံး ရက် 90 သိမ်းဖို့ လိုအပ်စေတယ်။
+t2.306	Log အများကို အတူ ခွဲခြမ်းစိတ်ဖြာတာက <b>SIEM</b> (security information and event management) ရဲ့ အလုပ်။
+t2.307	ဗဟို AAA: RADIUS နဲ့ TACACS+
+t2.308	ဗဟို AAA မရှိရင် Wi-Fi access point, VPN, switch, router နဲ့ firewall တိုင်း ကိုယ်ပိုင် user စာရင်း ထားရတယ်။ ရှိရင် user ချိတ်ဆက်တဲ့ device က <b>AAA client</b> (network access server) ဖြစ်ပြီး <b>AAA server</b> တစ်ခု (AD ဒါမှမဟုတ် LDAP နောက်ခံ) ကို ဆုံးဖြတ်ချက် မေးတယ်: user ထည့်/ဖယ်ဖို့ နေရာတစ်ခု, rule အစုတစ်ခု, log အစုတစ်ခု။
+t2.311	Transport
+t2.312	UDP 1812 (auth) နဲ့ 1813 (accounting)
+t2.314	ကာကွယ်မှု
+t2.315	Password field ပဲ (shared secret + MD5); ကျန် field တွေ ဖွင့်လျက်
+t2.316	Body တစ်ခုလုံး obfuscate (MD5-based, အဟောင်း; strong encryption မဟုတ်)
+t2.318	Authentication နဲ့ authorization အတူ
+t2.319	A သုံးခုလုံး သီးခြား
+t2.320	Command တစ်ခုချင်း ထိန်းချုပ်မှု
+t2.321	မရှိ
+t2.322	ရှိ
+t2.323	ပုံမှန် အသုံးပြုမှု
+t2.324	Network access: Wi-Fi (WPA2/3-Enterprise), VPN, ISP
+t2.325	Router, switch, firewall စီမံတဲ့ admin များ
+t2.326	Standard
+t2.327	RFC 2865 (accounting RFC 2866)
+t2.328	Cisco, နောက်မှ RFC 8907
+t2.329	လက်တွေ့စည်းမျဉ်း: <mark class="hl">network ထဲ ဝင်တဲ့ user → RADIUS; device စီမံတဲ့ admin → TACACS+။</mark> TLS 1.3 ပေါ် TACACS+ (RFC 9887, 2025 ဒီဇင်ဘာ) က တကယ့် encryption ထည့်တယ်။ Wi-Fi အတွက် EAP လို login နည်းတွေက RADIUS အပေါ်မှာ ကိုယ်ပိုင် ကာကွယ်မှု ထည့်တယ်။
+t2.330	<b>RADIUS message များ။</b> Client က <b>Access-Request</b> ပို့; server က <b>Access-Accept</b>, <b>Access-Reject</b> ဒါမှမဟုတ် <b>Access-Challenge</b> နဲ့ ဖြေ။ ပြီးရင် accounting က <b>Accounting-Request Start</b>, <b>Interim-Update</b> နဲ့ <b>Accounting-Request Stop</b> run တယ်။
+t2.331	<b>Blast-RADIUS</b> (CVE-2024-3596, 2024 ဇူလိုင်): ကြားထဲက attacker က <b>MD5 collision</b> (hash တူတဲ့ မတူညီတဲ့ message နှစ်ခု) နဲ့ အဖြေကို အတုလုပ်ပြီး Access-Reject ကို Access-Accept ပြောင်းခဲ့တယ်။ ယခု ပြင်နည်း: Message-Authenticator attribute ကို မဖြစ်မနေ လိုအပ်စေပြီး patch လုပ်။ နောက်ပိုင်း ပြင်နည်း: TLS ပေါ် RADIUS (RadSec)။
+t2.333	Kerberos က အဖွဲ့အစည်းအတွင်း authentication နဲ့ single sign-on ပေးပြီး Active Directory က သုံးတယ်။ <b>KDC</b> (key distribution centre) မှာ service နှစ်ခု: <b>AS</b> (authentication server) နဲ့ <b>TGS</b> (ticket-granting server)။
+t2.334	1. "ကျွန်တော် Alice ပါ" → AS က <b>TGT</b> (ticket-granting ticket) ပြန်ပေး။
+t2.335	2. TGT → TGS က <b>service ticket</b> ပြန်ပေး။
+t2.336	3. Service ticket → service ကို access (ဥပမာ file server)။
+t2.337	TGT က ticket တွေ ရယူဖို့ pass, service ကိုယ်တိုင်အတွက် ticket မဟုတ်, ပွဲတော်မှာ ဆော့စရာ လက်မှတ်တစ်ခုစီ ယူဖို့ ပြရတဲ့ လက်ပတ်လို။ <mark class="hl">Password ကို ဘယ်တော့မှ မပို့</mark>, ticket တွေ သက်တမ်းကုန်, နာရီတွေ sync ဖြစ်ရ (၅ မိနစ်ခန့်), KDC က single point of failure, AES သုံး (DES ခွင့်မပြုတော့)။
+t2.338	SSO နဲ့ federation
+t2.339	<b>SSO</b> (single sign-on) ဆိုတာ တစ်ခါ login ဝင်ပြီး app အများ သုံး။ <b>Federation</b> ဆိုတာ အဖွဲ့အစည်းတွေ တစ်ခုနဲ့တစ်ခုရဲ့ login ကို ယုံကြည်ဖို့ သဘောတူလို့ identity တစ်ခုက အားလုံးမှာ အလုပ်လုပ်တာ။ "Sign in with Google" မှာ <b>IdP</b> (identity provider: Google, Microsoft, ကိုယ့်တက္ကသိုလ်) က ကိုယ်ဘယ်သူလဲ စစ်ပြီး sign ထားတဲ့ <b>assertion</b> ("ဒါ Alice ပါ") ကို <b>SP</b> (service provider, app) ဆီ ပို့တယ်။ Password က app ကို ဘယ်တော့မှ မဖြတ်။ Risk: IdP account ခိုးခံရရင် app တိုင်း ပွင့်, ဒါကြောင့် အားကောင်းတဲ့ MFA နဲ့ ကာကွယ်ပါ။
+t2.342	ပုံစံ
+t2.343	XML assertion
+t2.344	JSON ID token (JWT, sign ထားတဲ့ JSON message)
+t2.345	အသုံးပြုမှု
+t2.346	လုပ်ငန်းသုံး web app များ
+t2.347	Web နဲ့ mobile app များ
+t2.348	အခြေခံ
+t2.351	OAuth 2.0: password မပါဘဲ ကန့်သတ် access
+t2.352	OAuth က <b>delegation ဖြင့် authorization</b> အကြောင်း: app တစ်ခုကို ကိုယ့် password မပေးဘဲ ကိုယ့် data တချို့ သုံးခွင့်ပေးတာ, ကားရပ်လို့ရပေမဲ့ နောက်ဖုံး မဖွင့်နိုင်တဲ့ valet key လို။ Role တွေက <b>resource owner</b> (ကိုယ်), <b>client</b> (app), <b>authorization server</b> (token ပေး) နဲ့ <b>resource server</b> (ကိုယ့် data ကိုင်)။
+t2.353	1. App က ကိုယ့်ကို authorization server ဆီ ပို့။
+t2.354	2. ကိုယ် login ဝင်ပြီး scope တစ်ခု ခွင့်ပြု ("ကိုယ့်ဓာတ်ပုံတွေ ကြည့်")။
+t2.355	3. App က သက်တမ်းတို authorization code ရ။
+t2.356	4. App က code ကို သူ့ PKCE code verifier နဲ့အတူ access token နဲ့ လဲ။
+t2.357	5. App က token ကိုသုံးပြီး ကိုယ့်ဓာတ်ပုံတွေ ယူ။
+t2.358	<b>PKCE</b> (proof key for code exchange): အဆင့် 1 မှာ app က random code verifier ဖန်တီးပြီး သူ့ hash (code challenge) ကိုသာ ပို့; အဆင့် 4 မှာ verifier ကို ပို့ပြီး server က ကိုက်လား စစ်တယ်, ဒါကြောင့် code ကိုပဲ ခိုးတဲ့ သူခိုးက မသုံးနိုင်။ RFC 9700 (2025) က Implicit flow အဟောင်း ဒါမှမဟုတ် password grant ကို မသုံးဖို့ ပြောတယ်။
+t2.361	ရည်ရွယ်ချက်
+t2.362	Resource (API) ကို access ရယူ: authorization
+t2.363	User ကို login ဝင်စေ: authentication
+t2.364	အဓိက token
+t2.366	ID token (access token ပါ)
+t2.367	မေးခွန်း
+t2.368	"ဒီ app က ကျွန်တော့် ဓာတ်ပုံတွေ ဖတ်ခွင့်ရှိလား?"
+t2.369	"ဒီ user က ဘယ်သူလဲ?"
+t2.370	OIDC က OAuth အပေါ်မှာ run: scope <code>openid</code> ပါ flow တူက ID token လည်း ပြန်ပေးပြီး flow တစ်ခုက နှစ်ခုလုံး လုပ်နိုင် (<code>openid calendar</code> က ID token နဲ့ access token ပြန်ပေး)။ "Sign in with Google" မှာ Google က IdP, OIDC က "ကိုယ်ဘယ်သူလဲ?" ကို ဖြေ, OAuth 2.0 က "ကိုယ့် calendar ကို access ခွင့်ပြု" ကို ကိုင်, site က ကိုယ့် password ကို ဘယ်တော့မှ မမြင်။
+t2.371	သိထားရမယ့် စကားလုံးများ
+t2.397	မှတ်ထားပါ
+t2.398	ပြော (identification) → သက်သေပြ (authentication) → ဆုံးဖြတ် (authorization) → မှတ်တမ်းတင် (accounting)။
+t2.399	Password: ရှည်ပြီး random က တိုပြီး ရှုပ်ထွေးတာထက် ကောင်း; ဘယ်တော့မှ ပြန်မသုံး; NIST: တစ်ခုတည်းဆို အနည်းဆုံး 15, အတင်းပြောင်းခိုင်းမှု မရှိ, blocklist သုံး။
+t2.400	MFA မှာ မတူတဲ့ factor လို; phishing-resistant passkey နဲ့ FIDO2 key ကို ဦးစားပေး။
+t2.401	DAC: ပိုင်ရှင် ဆုံးဖြတ်။ MAC, RBAC, rule-based နဲ့ ABAC: system ဆုံးဖြတ်။
+t2.402	Bell-LaPadula: အပေါ်မဖတ်, အောက်မရေး (လျှို့ဝှက်ချက်)။ Biba: အောက်မဖတ်, အပေါ်မရေး (integrity)။
+t2.403	Network access အတွက် RADIUS, device admin အတွက် TACACS+, ticket အတွက် Kerberos, ကိုယ်ဘယ်သူလဲ အတွက် OIDC, ကန့်သတ် access အတွက် OAuth။
+t2.404	အသေးစိတ်
+t2.405	<span class="fig-n">1</span>Attacker တွေ password ရယူတဲ့ အဖြစ်များ နည်းလမ်းများ
+t2.406	<span class="fig-n">2</span>Identification အရင်, ပြီးမှ A သုံးခု
+t2.407	<span class="fig-n">3</span>Authentication factor သုံးခုနဲ့ အပို signal တစ်ခု
+t2.408	<span class="fig-n">4</span>Password အကျင့်အဟောင်း vs NIST SP 800-63B-4
+t2.409	<span class="fig-n">5</span>Random password ကို crack လုပ်ဖို့ ကြာချိန်
+t2.410	<span class="fig-n">6</span>Phishing ခံနိုင်ရည်အလိုက် အုပ်စုခွဲထားတဲ့ ကိုင်ဆောင်ရတဲ့ အရာများ
+t2.411	<span class="fig-n">7</span>HOTP နဲ့ TOTP: ဖုန်းနဲ့ server က code တူ တွက်
+t2.412	<span class="fig-n">8</span>FAR, FRR နဲ့ crossover error rate
+t2.413	<span class="fig-n">9</span>အားနည်းကနေ phishing-resistant အထိ MFA နည်းလမ်းများ
+t2.414	<span class="fig-n">10</span>Passkey: တစ်ခါ register, ပြီးရင် challenge ကို sign
+t2.415	<span class="fig-n">11</span>Access control matrix, ACL နဲ့ capability list
+t2.416	<span class="fig-n">12</span>Access control model များ: ပိုင်ရှင် ဒါမှမဟုတ် system ဆုံးဖြတ်
+t2.417	<span class="fig-n">13</span>MAC: Secret clearance ကို label သုံးခုနဲ့ နှိုင်းယှဉ်
+t2.418	<span class="fig-n">14</span>RBAC: user တွေ role ရ, role တွေ permission ရ
+t2.419	<span class="fig-n">15</span>Subject, object နဲ့ ပတ်ဝန်းကျင် သုံးတဲ့ ABAC policy
+t2.420	<span class="fig-n">16</span>အဆင့်လှေကားပေါ်က Bell-LaPadula စည်းမျဉ်းများ
+t2.421	<span class="fig-n">17</span>Biba ကို Bell-LaPadula နဲ့ နှိုင်းယှဉ်
+t2.422	<span class="fig-n">18</span>Clark-Wilson နဲ့ Chinese Wall
+t2.423	<span class="fig-n">19</span>Log line ကောင်းရဲ့ အစိတ်အပိုင်းများ
+t2.424	<span class="fig-n">20</span>ဗဟို AAA မပါ နဲ့ ပါ
+t2.425	<span class="fig-n">21</span>RADIUS login နဲ့ accounting message များ
+t2.426	<span class="fig-n">22</span>RADIUS vs TACACS+
+t2.427	<span class="fig-n">23</span>အဆင့်သုံးဆင့်နဲ့ Kerberos
+t2.428	<span class="fig-n">24</span>SSO နဲ့ federation: IdP က ကိုယ့်အတွက် အာမခံ
+t2.429	<span class="fig-n">25</span>PKCE ပါ OAuth 2.0 authorization code flow
+t2.430	ပြန်လှန်မေးခွန်းများ
+t2.431	<b>Password နဲ့ security question ဘာကြောင့် MFA မဟုတ်လဲ?</b>
+t2.432	နှစ်ခုလုံး something you know။ MFA မှာ know နဲ့ have လို မတူတဲ့ အမျိုးအစား factor တွေ လိုတယ်။
+t2.433	<b>NIST က composition rule နဲ့ ရက် 90 အတင်းပြောင်းခိုင်းမှုကို ဘာကြောင့် အခု ဖယ်လဲ?</b>
+t2.434	လူတွေကို ခန့်မှန်းရလွယ်တဲ့ ပုံစံ (Password1! → Password2!) ဆီ တွန်းပို့တယ်။ အရှည်, အသုံးများနဲ့ ပေါက်ကြားပြီး password blocklist, ခိုးခံရတယ် သံသယရှိမှ ပြောင်းတာက တကယ့် အားကို ပိုပေးတယ်။
+t2.435	<b>TOTP code မဟုတ်ဘဲ passkey က ဘာကြောင့် phishing-resistant ဖြစ်လဲ?</b>
+t2.436	User က TOTP code ကို အတု site ထဲ ရိုက်နိုင်ပြီး site က လွှဲပေးတယ်။ Passkey က တကယ့် site address အတွက်သာ challenge ကို sign လုပ်လို့ ဆင်တူ site က အသုံးဝင်တာ ဘာမှ မရ။
+t2.437	<b>Bank က လက်ဗွေ scanner ကို တင်းကျပ်လိုက်တယ်။ FAR နဲ့ FRR ဘာဖြစ်လဲ?</b>
+t2.438	FAR ကျ (impostor လက်ခံခံရမှု နည်း) ပြီး FRR တက် (တကယ့် user ငြင်းခံရမှု များ)။
+t2.439	<b>Bell-LaPadula အောက်မှာ Secret user က Confidential folder ထဲ report ရေးခွင့်ရှိလား?</b>
+t2.440	မရှိ။ Star property က အောက်ကို ရေးတာ တားတယ်, secret အကြောင်းအရာ အောက်အဆင့်ကို ပေါက်ကြားနိုင်လို့။
+t2.441	<b>RADIUS အစား TACACS+ ကို ဘယ်အခါ ရွေးမလဲ?</b>
+t2.442	Router, switch နဲ့ firewall တွေထဲ login ဝင်တဲ့ admin တွေအတွက်: TACACS+ က TCP ပေါ် run, A သုံးခု ခွဲ, body တစ်ခုလုံး obfuscate ပြီး command တစ်ခုချင်း authorize လုပ်နိုင်တယ်။
+t2.443	<b>OAuth 2.0 က login protocol လား?</b>
+t2.444	မဟုတ်။ OAuth က app တစ်ခုကို resource ဆီ ကန့်သတ် access ပေး (authorization)။ OpenID Connect က user ဘယ်သူလဲ ပြောဖို့ OAuth အပေါ် ID token ထည့် (authentication)။
+t2.445	ဒီခေါင်းစဉ်ကို လေ့ကျင့်ပါ
+t2.446	Flashcard များ
+t2.447	Quiz
+t2.448	တွက်စက်များ

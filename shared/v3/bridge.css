@@ -42,6 +42,9 @@ html.sc-v3[data-sc-console="spm"][data-theme="dark"] { --vi: #d3a3c9; --vi2: col
 html.sc-v3[data-sc-console="mis"] { --vi: #3f4c8a; --vi2: color-mix(in srgb, #3f4c8a 72%, var(--sc-text)); }
 @media (prefers-color-scheme: dark) { html.sc-v3[data-sc-console="mis"]:not([data-theme="light"]) { --vi: #a7b2e3; --vi2: color-mix(in srgb, #a7b2e3 72%, var(--sc-text)); } }
 html.sc-v3[data-sc-console="mis"][data-theme="dark"] { --vi: #a7b2e3; --vi2: color-mix(in srgb, #a7b2e3 72%, var(--sc-text)); }
+html.sc-v3[data-sc-console="sec"] { --vi: #2a6f4e; --vi2: color-mix(in srgb, #2a6f4e 72%, var(--sc-text)); }
+@media (prefers-color-scheme: dark) { html.sc-v3[data-sc-console="sec"]:not([data-theme="light"]) { --vi: #93cdb0; --vi2: color-mix(in srgb, #93cdb0 72%, var(--sc-text)); } }
+html.sc-v3[data-sc-console="sec"][data-theme="dark"] { --vi: #93cdb0; --vi2: color-mix(in srgb, #93cdb0 72%, var(--sc-text)); }
 
 /* long unbroken strings (OIDs, file names, URLs) wrap instead of widening the page */
 html.sc-v3 body main { overflow-wrap: break-word; }
