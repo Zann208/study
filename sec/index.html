@@ -325,6 +325,15 @@ html[data-theme="light"] mark.hl{background:color-mix(in srgb,#ffd84d 45%,transp
 .calc-f{display:flex;flex-direction:column;gap:6px}
 .calc-f .fld{width:100%}
 #calc .formula{margin-top:14px;line-height:1.8}
+/* ---------- assignments ---------- */
+.asg-opts{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:5px}
+.asg-opts li{display:flex;gap:10px;align-items:baseline}
+.asg-l{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--faint);min-width:14px}
+details.asg-ans{margin-top:10px}
+#asg .qactions{margin:14px 0 4px}
+#asg .qa{margin-top:20px;padding-top:16px;border-top:1px dashed var(--line2)}
+details.asg-ans>summary{cursor:pointer;font-family:var(--mono);font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--vi);font-weight:700;width:max-content}
+details.asg-ans>p{margin-top:8px;padding:10px 14px;border-left:2px solid var(--gr);background:color-mix(in srgb,var(--gr) 8%,transparent);border-radius:0 8px 8px 0}
 </style></head>
 <body data-study-console="sec" data-console-id="sec" data-console-name="Network &amp; Information Security">
 <main id="main">
@@ -369,7 +378,7 @@ html[data-theme="light"] mark.hl{background:color-mix(in srgb,#ffd84d 45%,transp
       <tr><th data-i18n="home.017">Topic</th><th data-i18n="home.018">Drill</th></tr>
       <tr><td class="mono">T0</td><td data-i18n="home.019">Flashcards, quiz</td></tr>
       <tr><td class="mono">T1</td><td data-i18n="home.020"><a href="#/cia">Which goal?</a>, <a href="#/ctl">Control types</a>, <a href="#/atk">Attack groups</a>, flashcards, quiz</td></tr>
-      <tr><td class="mono">T2</td><td data-i18n="home.021"><a href="#/fac">Which factor?</a>, <a href="#/acm">Access models</a>, <a href="#/blp">Read or write?</a>, <a href="#/proto">Which protocol?</a>, <a href="#/calc">Calculators</a>, flashcards, quiz</td></tr>
+      <tr><td class="mono">T2</td><td data-i18n="home.021"><a href="#/asg">Assignment A1</a>, <a href="#/fac">Which factor?</a>, <a href="#/acm">Access models</a>, <a href="#/blp">Read or write?</a>, <a href="#/proto">Which protocol?</a>, <a href="#/calc">Calculators</a>, flashcards, quiz</td></tr>
     </table></div>
   </div>
 </div></section>
@@ -990,6 +999,77 @@ html[data-theme="light"] mark.hl{background:color-mix(in srgb,#ffd84d 45%,transp
       <tr><td data-i18n="cheat.084"><b>OAuth 2.0</b></td><td data-i18n="cheat.085">Delegated authorization · authorization code + PKCE · no implicit or password grant (RFC 9700)</td></tr>
       <tr><td data-i18n="cheat.086"><b>Accounting</b></td><td data-i18n="cheat.087">Who · what · when · where · result · Thai CCA: traffic logs ≥ 90 days · SIEM</td></tr>
     </table></div></div>
+  </div>
+</div></section>
+
+<!-- ============ ASSIGNMENTS ============ -->
+<section class="tab" id="asg"><div class="wrap">
+  <h1 data-i18n="asg.001">Assignments</h1>
+  <p data-i18n="asg.002" class="lede">Graded question sets with the answers and the reasoning. Try each question first, then open the answer.</p>
+  <div class="panel" id="a1">
+    <h3 data-i18n="a1.001"><span class="badge b1">A1 · 20</span> AAA</h3>
+    <p data-i18n="a1.002" class="sub2">20 multiple-choice questions, 1 point each. Covers <a href="#/topics/t2">T2 Authentication, authorization and accounting</a>.</p>
+    <div class="qactions"><button class="btn" type="button" data-asg-toggle="a1">Show all answers</button></div>
+    <div class="qa"><span class="qn">Q1</span><p data-i18n="a1.003"><b>Which part of AAA decides what an authenticated user is allowed to do?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.004"><span class="asg-l">A</span>Accounting</li><li data-i18n="a1.005"><span class="asg-l">B</span>Authorization</li><li data-i18n="a1.006"><span class="asg-l">C</span>Authentication</li><li data-i18n="a1.007"><span class="asg-l">D</span>Identification</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.008">Answer</summary><p data-i18n="a1.009"><b>B. Authorization</b> Authorization decides what you may do. Authentication proves who you are, identification is the claim, and accounting records what you did.</p></details></div>
+    <div class="qa"><span class="qn">Q2</span><p data-i18n="a1.010"><b>A student types their student ID on the login page. Which step is this?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.011"><span class="asg-l">A</span>Authorization</li><li data-i18n="a1.012"><span class="asg-l">B</span>Authentication</li><li data-i18n="a1.013"><span class="asg-l">C</span>Identification</li><li data-i18n="a1.014"><span class="asg-l">D</span>Accounting</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.015">Answer</summary><p data-i18n="a1.016"><b>C. Identification</b> Typing an ID only claims who you are. Proving it with a password or MFA code is authentication.</p></details></div>
+    <div class="qa"><span class="qn">Q3</span><p data-i18n="a1.017"><b>Which pair is real multi-factor authentication (MFA)?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.018"><span class="asg-l">A</span>ATM card + PIN</li><li data-i18n="a1.019"><span class="asg-l">B</span>PIN + passphrase</li><li data-i18n="a1.020"><span class="asg-l">C</span>Two different passwords</li><li data-i18n="a1.021"><span class="asg-l">D</span>Password + security question</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.022">Answer</summary><p data-i18n="a1.023"><b>A. ATM card + PIN</b> The card is something you have and the PIN is something you know: two different factors. The other three pairs are know + know.</p></details></div>
+    <div class="qa"><span class="qn">Q4</span><p data-i18n="a1.024"><b>Which rule is in NIST SP 800-63B-4 for passwords?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.025"><span class="asg-l">A</span>Require at least one symbol, one number and one uppercase letter</li><li data-i18n="a1.026"><span class="asg-l">B</span>Check new passwords against a list of common and leaked passwords</li><li data-i18n="a1.027"><span class="asg-l">C</span>Limit passwords to a maximum length of 12 characters</li><li data-i18n="a1.028"><span class="asg-l">D</span>Force every user to change their password every 90 days</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.029">Answer</summary><p data-i18n="a1.030"><b>B. Check new passwords against a list of common and leaked passwords</b> NIST requires a blocklist check. It drops composition rules and forced periodic changes, and asks systems to allow at least 64 characters.</p></details></div>
+    <div class="qa"><span class="qn">Q5</span><p data-i18n="a1.031"><b>Which login method is phishing-resistant?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.032"><span class="asg-l">A</span>Six-digit code from an authenticator app (TOTP)</li><li data-i18n="a1.033"><span class="asg-l">B</span>Passkey or FIDO2 security key</li><li data-i18n="a1.034"><span class="asg-l">C</span>SMS code</li><li data-i18n="a1.035"><span class="asg-l">D</span>Push notification without number matching</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.036">Answer</summary><p data-i18n="a1.037"><b>B. Passkey or FIDO2 security key</b> A passkey signs the challenge only for the real website's address, so a fake site gets nothing. Codes and pushes can be typed or approved on a fake site.</p></details></div>
+    <div class="qa"><span class="qn">Q6</span><p data-i18n="a1.038"><b>In the Uber (2022) attack, the attacker sent many "Approve sign-in?" pushes until the contractor tapped yes. What is this attack called?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.039"><span class="asg-l">A</span>MFA fatigue</li><li data-i18n="a1.040"><span class="asg-l">B</span>Brute force</li><li data-i18n="a1.041"><span class="asg-l">C</span>SS7 interception</li><li data-i18n="a1.042"><span class="asg-l">D</span>SIM swap</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.043">Answer</summary><p data-i18n="a1.044"><b>A. MFA fatigue</b> Repeated push requests until the user gives in is MFA fatigue. The fix is number matching or passkeys.</p></details></div>
+    <div class="qa"><span class="qn">Q7</span><p data-i18n="a1.045"><b>In 2024, attackers logged in to many Snowflake customer accounts with passwords stolen years before. Why did the stolen passwords still work?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.046"><span class="asg-l">A</span>Snowflake stored all passwords in plain text on its website</li><li data-i18n="a1.047"><span class="asg-l">B</span>The attackers broke the encryption between users and Snowflake</li><li data-i18n="a1.048"><span class="asg-l">C</span>The accounts had no MFA, and the passwords were never changed</li><li data-i18n="a1.049"><span class="asg-l">D</span>The passwords were guessed by a fast brute-force attack</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.050">Answer</summary><p data-i18n="a1.051"><b>C. The accounts had no MFA, and the passwords were never changed</b> Infostealer malware took the passwords in 2020–2023. Without MFA, and with the passwords never changed, one stolen password was enough to log in.</p></details></div>
+    <div class="qa"><span class="qn">Q8</span><p data-i18n="a1.052"><b>A fingerprint scanner lets an impostor log in. Which error rate measures this?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.053"><span class="asg-l">A</span>False Rejection Rate (FRR)</li><li data-i18n="a1.054"><span class="asg-l">B</span>Enrollment rate</li><li data-i18n="a1.055"><span class="asg-l">C</span>False Acceptance Rate (FAR)</li><li data-i18n="a1.056"><span class="asg-l">D</span>Crossover Error Rate (CER)</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.057">Answer</summary><p data-i18n="a1.058"><b>C. False Acceptance Rate (FAR)</b> FAR = impostors accepted ÷ impostor tries (a Type II error). FRR counts real users rejected; CER is where FAR and FRR are equal.</p></details></div>
+    <div class="qa"><span class="qn">Q9</span><p data-i18n="a1.059"><b>Which sentence describes least privilege?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.060"><span class="asg-l">A</span>No one person can do a sensitive task alone</li><li data-i18n="a1.061"><span class="asg-l">B</span>The owner of a file decides who can use it</li><li data-i18n="a1.062"><span class="asg-l">C</span>Every action is written to a log with who, what and when</li><li data-i18n="a1.063"><span class="asg-l">D</span>Give only the rights you need, only for as long as you need them</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.064">Answer</summary><p data-i18n="a1.065"><b>D. Give only the rights you need, only for as long as you need them</b> The other options describe separation of duties, DAC and accounting.</p></details></div>
+    <div class="qa"><span class="qn">Q10</span><p data-i18n="a1.066"><b>In which access control model does the owner of a file decide who can use it (for example, Google Drive "Share")?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.067"><span class="asg-l">A</span>MAC</li><li data-i18n="a1.068"><span class="asg-l">B</span>RBAC</li><li data-i18n="a1.069"><span class="asg-l">C</span>DAC</li><li data-i18n="a1.070"><span class="asg-l">D</span>ABAC</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.071">Answer</summary><p data-i18n="a1.072"><b>C. DAC</b> Discretionary access control: the owner decides. In MAC, RBAC and ABAC the system or organisation decides.</p></details></div>
+    <div class="qa"><span class="qn">Q11</span><p data-i18n="a1.073"><b>A new lecturer joins the department. The admin adds the "Lecturer" role to the new account, and the account gets all lecturer permissions. Which access control model is this?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.074"><span class="asg-l">A</span>MAC</li><li data-i18n="a1.075"><span class="asg-l">B</span>RBAC</li><li data-i18n="a1.076"><span class="asg-l">C</span>DAC</li><li data-i18n="a1.077"><span class="asg-l">D</span>Rule-based access control</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.078">Answer</summary><p data-i18n="a1.079"><b>B. RBAC</b> Role-based access control: user → role → permission.</p></details></div>
+    <div class="qa"><span class="qn">Q12</span><p data-i18n="a1.080"><b>Which three levels are the classified levels of the US government as used in Thailand?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.081"><span class="asg-l">A</span>Secret, CUI, Unclassified</li><li data-i18n="a1.082"><span class="asg-l">B</span>Top Secret, Secret, Confidential</li><li data-i18n="a1.083"><span class="asg-l">C</span>Public, Confidential, Critical</li><li data-i18n="a1.084"><span class="asg-l">D</span>Confidential, Private, Sensitive</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.085">Answer</summary><p data-i18n="a1.086"><b>B. Top Secret, Secret, Confidential</b> Top Secret (ลับที่สุด), Secret (ลับมาก), Confidential (ลับ). CUI and Unclassified are not classified; Public/Confidential/Critical is the Security+ scheme and Confidential/Private/Sensitive is the CISSP business scheme.</p></details></div>
+    <div class="qa"><span class="qn">Q13</span><p data-i18n="a1.087"><b>In a Bell-LaPadula system, a user with Secret clearance wants to save a report into a Confidential folder. Is this allowed?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.088"><span class="asg-l">A</span>No, because it is writing down, which could leak secret data to a lower level</li><li data-i18n="a1.089"><span class="asg-l">B</span>Yes, because Bell-LaPadula only protects integrity</li><li data-i18n="a1.090"><span class="asg-l">C</span>No, because it is reading up, which could leak secret data</li><li data-i18n="a1.091"><span class="asg-l">D</span>Yes, because a Secret user may write to any lower level</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.092">Answer</summary><p data-i18n="a1.093"><b>A. No, because it is writing down, which could leak secret data to a lower level</b> The star property forbids writing down. Bell-LaPadula protects confidentiality, and saving is a write, not a read.</p></details></div>
+    <div class="qa"><span class="qn">Q14</span><p data-i18n="a1.094"><b>A bank uses Biba with three integrity levels: High = the account ledger, checked every night; Mid = data typed in by bank staff; Low = data from an unchecked public web form. A program at the Mid level wants to read data from the web form. Is this allowed?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.095"><span class="asg-l">A</span>No, because it is writing up to a higher level</li><li data-i18n="a1.096"><span class="asg-l">B</span>Yes, because Biba only protects confidentiality</li><li data-i18n="a1.097"><span class="asg-l">C</span>No, because it is reading down, which could bring bad data into more trusted data</li><li data-i18n="a1.098"><span class="asg-l">D</span>Yes, because a subject may always read data at a lower level</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.099">Answer</summary><p data-i18n="a1.100"><b>C. No, because it is reading down, which could bring bad data into more trusted data</b> Biba's Simple Integrity Axiom forbids reading down: Mid reading Low could pull untrusted data into trusted work.</p></details></div>
+    <div class="qa"><span class="qn">Q15</span><p data-i18n="a1.101"><b>A bank teller cannot change account balances directly; only the approved transfer program can. Which model does this describe?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.102"><span class="asg-l">A</span>Chinese Wall</li><li data-i18n="a1.103"><span class="asg-l">B</span>DAC</li><li data-i18n="a1.104"><span class="asg-l">C</span>Bell-LaPadula</li><li data-i18n="a1.105"><span class="asg-l">D</span>Clark-Wilson</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.106">Answer</summary><p data-i18n="a1.107"><b>D. Clark-Wilson</b> Clark-Wilson: users change protected data (CDIs) only through approved programs (TPs).</p></details></div>
+    <div class="qa"><span class="qn">Q16</span><p data-i18n="a1.108"><b>Why should each staff member have their own account instead of sharing one admin account?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.109"><span class="asg-l">A</span>So that passwords can be shorter</li><li data-i18n="a1.110"><span class="asg-l">B</span>So that the system does not need to keep logs</li><li data-i18n="a1.111"><span class="asg-l">C</span>So that each action in the log can be traced to one person</li><li data-i18n="a1.112"><span class="asg-l">D</span>So that users do not need MFA</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.113">Answer</summary><p data-i18n="a1.114"><b>C. So that each action in the log can be traced to one person</b> Accountability: a shared account makes every log line point to a group, not a person.</p></details></div>
+    <div class="qa"><span class="qn">Q17</span><p data-i18n="a1.115"><b>A network team wants admins who log in to routers to be checked for each command they type, and wants the whole connection encrypted. Which protocol fits best?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.116"><span class="asg-l">A</span>Kerberos</li><li data-i18n="a1.117"><span class="asg-l">B</span>OAuth 2.0</li><li data-i18n="a1.118"><span class="asg-l">C</span>RADIUS over TLS (RadSec)</li><li data-i18n="a1.119"><span class="asg-l">D</span>TACACS+ over TLS 1.3</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.120">Answer</summary><p data-i18n="a1.121"><b>D. TACACS+ over TLS 1.3</b> TACACS+ gives per-command authorization for device admins, and TACACS+ over TLS 1.3 (RFC 9887) adds real encryption. RADIUS has no per-command control.</p></details></div>
+    <div class="qa"><span class="qn">Q18</span><p data-i18n="a1.122"><b>In Kerberos, what is a TGT (Ticket-Granting Ticket)?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.123"><span class="asg-l">A</span>A public key stored on the user's phone</li><li data-i18n="a1.124"><span class="asg-l">B</span>A token that lets an app read your photos</li><li data-i18n="a1.125"><span class="asg-l">C</span>A pass used to get service tickets from the Ticket-Granting Server</li><li data-i18n="a1.126"><span class="asg-l">D</span>The user's password, sent to the file server</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.127">Answer</summary><p data-i18n="a1.128"><b>C. A pass used to get service tickets from the Ticket-Granting Server</b> The AS issues the TGT; the TGS swaps it for service tickets. The password is never sent.</p></details></div>
+    <div class="qa"><span class="qn">Q19</span><p data-i18n="a1.129"><b>A photo-printing app asks: "Allow this app to view your Google Photos?" You click Allow, and the app gets a token to read your photos without your password. Which protocol does this?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.130"><span class="asg-l">A</span>Kerberos</li><li data-i18n="a1.131"><span class="asg-l">B</span>RADIUS</li><li data-i18n="a1.132"><span class="asg-l">C</span>OAuth 2.0</li><li data-i18n="a1.133"><span class="asg-l">D</span>OIDC with only an ID token</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.134">Answer</summary><p data-i18n="a1.135"><b>C. OAuth 2.0</b> OAuth 2.0 is delegated authorization: the app gets an access token, not your password. An ID token alone only says who you are.</p></details></div>
+    <div class="qa"><span class="qn">Q20</span><p data-i18n="a1.136"><b>A website shows "Sign in with Google" so that it can learn who the user is. It receives an ID token that says "This is Alice". Which protocol does this?</b></p>
+      <ul class="asg-opts"><li data-i18n="a1.137"><span class="asg-l">A</span>OIDC</li><li data-i18n="a1.138"><span class="asg-l">B</span>RADIUS</li><li data-i18n="a1.139"><span class="asg-l">C</span>OAuth 2.0 with only an access token</li><li data-i18n="a1.140"><span class="asg-l">D</span>TACACS+</li></ul>
+      <details class="asg-ans"><summary data-i18n="a1.141">Answer</summary><p data-i18n="a1.142"><b>A. OIDC</b> OpenID Connect adds an ID token (a JWT) on top of OAuth 2.0 to authenticate the user.</p></details></div>
   </div>
 </div></section>
 
@@ -1694,7 +1774,7 @@ function code(t){return TOPIC_CODE[t]}
 function topicLabel(t){return code(t)+' '+TOPIC_NAMES[t]}
 
 /* ================= TABS ================= */
-var TABS=['home','topics','terms','flash','quiz','cia','ctl','atk','fac','acm','blp','proto','calc','plan','cheat','resources','author'];
+var TABS=['home','topics','terms','asg','flash','quiz','cia','ctl','atk','fac','acm','blp','proto','calc','plan','cheat','resources','author'];
 var ALIAS={drills:'flash'};
 var scrollMem={};
 function go(tab,noPush){
@@ -1721,6 +1801,11 @@ function anchorsFor(tab){
       var s=d.querySelector('summary'); var n=s&&s.querySelector('.num');
       var k=tab==='topics'?'T '+(n?n.textContent.trim():i):(n?n.textContent.trim():'C'+(i+1));
       out.push({id:d.id,k:k,t:d.dataset.short||(s?s.textContent.replace(/^\s*C?\d+\s*/,'').trim():'section')});
+    });
+  } else if(tab==='asg'){
+    document.querySelectorAll('#asg .panel').forEach(function(p){
+      var h=p.querySelector('h3'), b=h&&h.querySelector('.badge');
+      out.push({id:p.id,k:b?b.textContent.split('·')[0].trim():'A',t:h?h.textContent.replace(/^A\d+\s*·\s*\d+\s*/,'').trim():p.id});
     });
   } else if(tab==='cheat'){
     document.querySelectorAll('#cheat .cheat h3').forEach(function(h,i){
@@ -2008,6 +2093,15 @@ $('cvS').addEventListener('input',cvCalc); cvCalc();
   $('abPractice').textContent=(CARDS.length+TERMS.length)+' flashcards ('+CARDS.length+' concepts and '+TERMS.length+' terms), '+QUIZ.length+' quiz questions, '+SORTERS.length+' sorting drills and three calculators';
 })();
 
+/* ================= ASSIGNMENTS ================= */
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-asg-toggle]'); if(!b) return;
+  var ds=document.querySelectorAll('#'+b.dataset.asgToggle+' details.asg-ans');
+  var open=!Array.prototype.every.call(ds,function(d){return d.open});
+  ds.forEach(function(d){d.open=open});
+  b.textContent=open?'Hide all answers':'Show all answers';
+});
+
 /* ================= TOPIC → PRACTICE LINKS ================= */
 document.addEventListener('click',function(e){
   var f=e.target.closest('[data-goflash]'), q=e.target.closest('[data-goquiz]');
@@ -2054,7 +2148,7 @@ go(LSget('secTab','home'),true);
 
 
 </script>
-<script src="../shared/v3/lang.js?v=20261127-1" data-store="secLang" data-bundle="./i18n/my.js?v=20261129-1"></script>
+<script src="../shared/v3/lang.js?v=20261127-1" data-store="secLang" data-bundle="./i18n/my.js?v=20261129-2"></script>
 <script>
 (function () {
   function sections(tab) {
@@ -2074,6 +2168,7 @@ go(LSget('secTab','home'),true);
         d.querySelectorAll('h4').forEach(function (h) { var t = h.textContent.trim(); if (t.length > 2 && t.length < 80 && t !== 'Words to know' && t !== 'Questions') out.push({ title: t, meta: tag, view: view, anchor: d.id }); });
       });
     });
+    document.querySelectorAll('#asg .qa').forEach(function (q) { var p = q.querySelector('p b'); if (p) out.push({ title: p.textContent.trim(), meta: 'Assignment · ' + q.closest('.panel').querySelector('h3').textContent.trim(), view: 'asg', anchor: q.closest('.panel').id }); });
     document.querySelectorAll('#cheat .cheat h3').forEach(function (h) { out.push({ title: h.textContent.trim(), meta: 'Cheat sheet', view: 'cheat', anchor: h.id || null }); });
     document.querySelectorAll('#resources .files a').forEach(function (a) { out.push({ title: a.textContent.trim(), meta: 'Download', view: 'resources' }); });
     [['Which goal?','cia'],['Control types','ctl'],['Attack groups','atk'],['Which factor?','fac'],['Access models','acm'],['Read or write?','blp'],['Which protocol?','proto'],['Calculators','calc'],['Quiz','quiz'],['Flashcards','flash'],['Course plan','plan']].forEach(function (d) { out.push({ title: d[0], meta: d[1] === 'plan' ? 'Course' : 'Drill', view: d[1] }); });
@@ -2108,6 +2203,9 @@ go(LSget('secTab','home'),true);
         { id: 'blp', title: 'Read or write?', titles: { my: 'ဖတ်မလား ရေးမလား?' } },
         { id: 'proto', title: 'Which protocol?', titles: { my: 'ဘယ် protocol လဲ?' } },
         { id: 'calc', title: 'Calculators', titles: { my: 'တွက်စက်များ' } }
+      ] },
+      { label: 'Course work', views: [
+        { id: 'asg', title: 'Assignments', titles: { my: 'Assignment များ' }, badge: String(document.querySelectorAll('#asg .panel').length), children: sections('asg') }
       ] },
       { label: 'Reference', views: [
         { id: 'plan', title: 'Course plan', titles: { my: 'သင်ခန်းစာ အစီအစဉ်' }, badge: '17' },

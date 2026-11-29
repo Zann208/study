@@ -1,0 +1,99 @@
+# SEC: Assignments
+asg.001	Assignment များ
+asg.002	အဖြေနဲ့ အကြောင်းပြချက်ပါ အမှတ်ပေး မေးခွန်းအစုများ။ မေးခွန်းတစ်ခုစီကို အရင်ဖြေကြည့်ပြီးမှ အဖြေကို ဖွင့်ပါ။
+a1.002	ရွေးချယ်ရတဲ့ မေးခွန်း 20, တစ်ခုစီ 1 မှတ်။ <a href="#/topics/t2">T2 Authentication, authorization နဲ့ accounting</a> ကို အကျုံးဝင်တယ်။
+a1.003	<b>AAA ရဲ့ ဘယ်အပိုင်းက authenticate ပြီးသား user ဘာလုပ်ခွင့်ရှိလဲ ဆုံးဖြတ်လဲ?</b>
+a1.008	အဖြေ
+a1.009	<b>B. Authorization</b> Authorization က ဘာလုပ်ခွင့်ရှိလဲ ဆုံးဖြတ်တယ်။ Authentication က ကိုယ်ဘယ်သူလဲ သက်သေပြ, identification က ပြောဆိုချက်, accounting က ဘာလုပ်ခဲ့လဲ မှတ်တမ်းတင်တယ်။
+a1.010	<b>ကျောင်းသားတစ်ယောက်က login စာမျက်နှာမှာ ကျောင်းသား ID ရိုက်တယ်။ ဒါ ဘယ်အဆင့်လဲ?</b>
+a1.015	အဖြေ
+a1.016	<b>C. Identification</b> ID ရိုက်တာက ကိုယ်ဘယ်သူလဲ ပြောရုံပဲ။ Password ဒါမှမဟုတ် MFA code နဲ့ သက်သေပြတာက authentication။
+a1.017	<b>ဘယ်အတွဲက တကယ့် multi-factor authentication (MFA) လဲ?</b>
+a1.018	<span class="asg-l">A</span>ATM ကတ် + PIN
+a1.020	<span class="asg-l">C</span>မတူတဲ့ password နှစ်ခု
+a1.022	အဖြေ
+a1.023	<b>A. ATM ကတ် + PIN</b> ကတ်က something you have, PIN က something you know: မတူတဲ့ factor နှစ်ခု။ ကျန်သုံးတွဲက know + know။
+a1.024	<b>NIST SP 800-63B-4 မှာ password အတွက် ဘယ်စည်းမျဉ်း ပါလဲ?</b>
+a1.025	<span class="asg-l">A</span>သင်္ကေတ တစ်ခု, ဂဏန်း တစ်ခု နဲ့ စာလုံးကြီး တစ်ခု အနည်းဆုံး လိုအပ်စေ
+a1.026	<span class="asg-l">B</span>Password အသစ်တွေကို အသုံးများနဲ့ ပေါက်ကြားပြီး password စာရင်းနဲ့ စစ်
+a1.027	<span class="asg-l">C</span>Password အရှည်ကို အများဆုံး စာလုံး 12 လုံး ကန့်သတ်
+a1.028	<span class="asg-l">D</span>User တိုင်းကို ရက် 90 တိုင်း password အတင်းပြောင်းခိုင်း
+a1.029	အဖြေ
+a1.030	<b>B. Password အသစ်တွေကို အသုံးများနဲ့ ပေါက်ကြားပြီး password စာရင်းနဲ့ စစ်</b> NIST က blocklist စစ်ဆေးမှု လိုအပ်စေတယ်။ Composition rule နဲ့ ပုံမှန် အတင်းပြောင်းခိုင်းမှုကို ဖယ်ပြီး system တွေကို အနည်းဆုံး စာလုံး 64 လုံး ခွင့်ပြုဖို့ တောင်းတယ်။
+a1.031	<b>ဘယ် login နည်းလမ်းက phishing-resistant လဲ?</b>
+a1.032	<span class="asg-l">A</span>Authenticator app က ဂဏန်း ၆ လုံး code (TOTP)
+a1.033	<span class="asg-l">B</span>Passkey ဒါမှမဟုတ် FIDO2 security key
+a1.035	<span class="asg-l">D</span>Number matching မပါတဲ့ push notification
+a1.036	အဖြေ
+a1.037	<b>B. Passkey ဒါမှမဟုတ် FIDO2 security key</b> Passkey က တကယ့် website address အတွက်သာ challenge ကို sign လုပ်လို့ အတု site က ဘာမှ မရ။ Code နဲ့ push တွေကို အတု site မှာ ရိုက် ဒါမှမဟုတ် approve လုပ်မိနိုင်တယ်။
+a1.038	<b>Uber (2022) attack မှာ attacker က contractor yes နှိပ်တဲ့အထိ "Approve sign-in?" push အများကြီး ပို့ခဲ့တယ်။ ဒီ attack ကို ဘာခေါ်လဲ?</b>
+a1.043	အဖြေ
+a1.044	<b>A. MFA fatigue</b> User လက်လျှော့တဲ့အထိ push တောင်းဆိုမှု ထပ်ခါထပ်ခါ ပို့တာက MFA fatigue။ ပြင်နည်းက number matching ဒါမှမဟုတ် passkey။
+a1.045	<b>2024 မှာ attacker တွေက လွန်ခဲ့တဲ့ နှစ်တွေက ခိုးထားတဲ့ password တွေနဲ့ Snowflake customer account အများထဲ login ဝင်ခဲ့တယ်။ ခိုးထားတဲ့ password တွေ ဘာကြောင့် အလုပ်လုပ်ဆဲလဲ?</b>
+a1.046	<span class="asg-l">A</span>Snowflake က password အားလုံးကို သူ့ website ပေါ် plain text နဲ့ သိမ်းခဲ့
+a1.047	<span class="asg-l">B</span>Attacker တွေက user နဲ့ Snowflake ကြား encryption ကို ဖောက်ခဲ့
+a1.048	<span class="asg-l">C</span>Account တွေမှာ MFA မရှိ, password တွေကိုလည်း ဘယ်တော့မှ မပြောင်းခဲ့
+a1.049	<span class="asg-l">D</span>Password တွေကို မြန်တဲ့ brute-force attack နဲ့ ခန့်မှန်းခဲ့
+a1.050	အဖြေ
+a1.051	<b>C. Account တွေမှာ MFA မရှိ, password တွေကိုလည်း ဘယ်တော့မှ မပြောင်းခဲ့</b> Infostealer malware က 2020–2023 မှာ password တွေ ယူခဲ့တယ်။ MFA မရှိ, password တွေ မပြောင်းခဲ့လို့ ခိုးထားတဲ့ password တစ်ခုနဲ့ login ဝင်ဖို့ လုံလောက်ခဲ့တယ်။
+a1.052	<b>လက်ဗွေ scanner က impostor တစ်ယောက်ကို login ဝင်ခွင့်ပေးတယ်။ ဘယ် error rate က ဒါကို တိုင်းလဲ?</b>
+a1.057	အဖြေ
+a1.058	<b>C. False Acceptance Rate (FAR)</b> FAR = လက်ခံခံရတဲ့ impostor ÷ impostor ကြိုးစားမှု (Type II error)။ FRR က ငြင်းခံရတဲ့ တကယ့် user ကို ရေတွက်; CER က FAR နဲ့ FRR တူတဲ့ နေရာ။
+a1.059	<b>ဘယ်စာကြောင်းက least privilege ကို ဖော်ပြလဲ?</b>
+a1.060	<span class="asg-l">A</span>အထိခိုက်လွယ်တဲ့ အလုပ်ကို ဘယ်သူမှ တစ်ယောက်တည်း မလုပ်နိုင်
+a1.061	<span class="asg-l">B</span>File ပိုင်ရှင်က ဘယ်သူ သုံးနိုင်လဲ ဆုံးဖြတ်
+a1.062	<span class="asg-l">C</span>လုပ်ဆောင်ချက်တိုင်းကို ဘယ်သူ, ဘာ, ဘယ်တော့ ပါ log ထဲ ရေး
+a1.063	<span class="asg-l">D</span>လိုတဲ့ အခွင့်အရေးကိုသာ, လိုသလောက်ကြာသာ ပေး
+a1.064	အဖြေ
+a1.065	<b>D. လိုတဲ့ အခွင့်အရေးကိုသာ, လိုသလောက်ကြာသာ ပေး</b> ကျန်ရွေးချယ်မှုတွေက separation of duties, DAC နဲ့ accounting ကို ဖော်ပြတယ်။
+a1.066	<b>File ပိုင်ရှင်က ဘယ်သူ သုံးနိုင်လဲ ဆုံးဖြတ်တဲ့ access control model က ဘာလဲ (ဥပမာ Google Drive "Share")?</b>
+a1.071	အဖြေ
+a1.072	<b>C. DAC</b> Discretionary access control: ပိုင်ရှင် ဆုံးဖြတ်တယ်။ MAC, RBAC နဲ့ ABAC မှာ system ဒါမှမဟုတ် အဖွဲ့အစည်း ဆုံးဖြတ်တယ်။
+a1.073	<b>ကထိကအသစ်တစ်ယောက် ဌာနထဲ ဝင်လာတယ်။ Admin က account အသစ်ကို "Lecturer" role ထည့်ပေးပြီး account က ကထိက permission အားလုံး ရတယ်။ ဒါ ဘယ် access control model လဲ?</b>
+a1.078	အဖြေ
+a1.079	<b>B. RBAC</b> Role-based access control: user → role → permission။
+a1.080	<b>ထိုင်းမှာ သုံးတဲ့အတိုင်း US အစိုးရရဲ့ classified အဆင့် သုံးခုက ဘာတွေလဲ?</b>
+a1.085	အဖြေ
+a1.086	<b>B. Top Secret, Secret, Confidential</b> Top Secret (ลับที่สุด), Secret (ลับมาก), Confidential (ลับ)။ CUI နဲ့ Unclassified က classified မဟုတ်; Public/Confidential/Critical က Security+ အစီအစဉ်, Confidential/Private/Sensitive က CISSP လုပ်ငန်း အစီအစဉ်။
+a1.087	<b>Bell-LaPadula system မှာ Secret clearance ရှိတဲ့ user က report ကို Confidential folder ထဲ သိမ်းချင်တယ်။ ခွင့်ပြုလား?</b>
+a1.088	<span class="asg-l">A</span>မပြု, အောက်ကို ရေးတာမို့ secret data အောက်အဆင့်ကို ပေါက်ကြားနိုင်လို့
+a1.089	<span class="asg-l">B</span>ပြု, Bell-LaPadula က integrity ကိုသာ ကာကွယ်လို့
+a1.090	<span class="asg-l">C</span>မပြု, အပေါ်ကို ဖတ်တာမို့ secret data ပေါက်ကြားနိုင်လို့
+a1.091	<span class="asg-l">D</span>ပြု, Secret user က အောက်အဆင့် ဘာကိုမဆို ရေးနိုင်လို့
+a1.092	အဖြေ
+a1.093	<b>A. မပြု, အောက်ကို ရေးတာမို့ secret data အောက်အဆင့်ကို ပေါက်ကြားနိုင်လို့</b> Star property က အောက်ကို ရေးတာ တားတယ်။ Bell-LaPadula က confidentiality ကို ကာကွယ်ပြီး သိမ်းတာက ရေးတာ, ဖတ်တာ မဟုတ်။
+a1.094	<b>Bank တစ်ခုက integrity အဆင့် သုံးခုနဲ့ Biba သုံးတယ်: High = ညတိုင်း စစ်တဲ့ account ledger; Mid = bank ဝန်ထမ်း ရိုက်ထည့်တဲ့ data; Low = မစစ်ရသေးတဲ့ public web form က data။ Mid အဆင့်က program တစ်ခုက web form က data ကို ဖတ်ချင်တယ်။ ခွင့်ပြုလား?</b>
+a1.095	<span class="asg-l">A</span>မပြု, အပေါ်အဆင့်ကို ရေးတာမို့
+a1.096	<span class="asg-l">B</span>ပြု, Biba က confidentiality ကိုသာ ကာကွယ်လို့
+a1.097	<span class="asg-l">C</span>မပြု, အောက်ကို ဖတ်တာမို့ data ဆိုးကို ပိုယုံကြည်ရတဲ့ data ထဲ ယူလာနိုင်လို့
+a1.098	<span class="asg-l">D</span>ပြု, subject က အောက်အဆင့် data ကို အမြဲ ဖတ်နိုင်လို့
+a1.099	အဖြေ
+a1.100	<b>C. မပြု, အောက်ကို ဖတ်တာမို့ data ဆိုးကို ပိုယုံကြည်ရတဲ့ data ထဲ ယူလာနိုင်လို့</b> Biba ရဲ့ Simple Integrity Axiom က အောက်ကို ဖတ်တာ တားတယ်: Mid က Low ကို ဖတ်ရင် မယုံကြည်ရတဲ့ data ကို ယုံကြည်ရတဲ့ အလုပ်ထဲ ဆွဲသွင်းနိုင်တယ်။
+a1.101	<b>Bank ငွေကိုင်က account balance ကို တိုက်ရိုက် မပြောင်းနိုင်; အတည်ပြုထားတဲ့ transfer program ကပဲ ပြောင်းနိုင်တယ်။ ဒါ ဘယ် model ကို ဖော်ပြလဲ?</b>
+a1.106	အဖြေ
+a1.107	<b>D. Clark-Wilson</b> Clark-Wilson: user တွေက ကာကွယ်ထားတဲ့ data (CDI) ကို အတည်ပြုထားတဲ့ program (TP) ကနေသာ ပြောင်းတယ်။
+a1.108	<b>Admin account တစ်ခုကို မျှသုံးမယ့်အစား ဝန်ထမ်းတိုင်း ကိုယ်ပိုင် account ဘာကြောင့် ရှိသင့်လဲ?</b>
+a1.109	<span class="asg-l">A</span>Password တွေ တိုနိုင်အောင်
+a1.110	<span class="asg-l">B</span>System က log မသိမ်းရအောင်
+a1.111	<span class="asg-l">C</span>Log ထဲက လုပ်ဆောင်ချက်တိုင်းကို လူတစ်ယောက်ဆီ ခြေရာခံနိုင်အောင်
+a1.112	<span class="asg-l">D</span>User တွေ MFA မလိုအောင်
+a1.113	အဖြေ
+a1.114	<b>C. Log ထဲက လုပ်ဆောင်ချက်တိုင်းကို လူတစ်ယောက်ဆီ ခြေရာခံနိုင်အောင်</b> Accountability: မျှသုံး account က log line တိုင်းကို လူတစ်ယောက် မဟုတ်ဘဲ အုပ်စုတစ်ခုဆီ ညွှန်စေတယ်။
+a1.115	<b>Network team က router ထဲ login ဝင်တဲ့ admin တွေကို ရိုက်တဲ့ command တစ်ခုစီအတွက် စစ်ချင်ပြီး connection တစ်ခုလုံးကို encrypt လုပ်ချင်တယ်။ ဘယ် protocol အကိုက်ဆုံးလဲ?</b>
+a1.120	အဖြေ
+a1.121	<b>D. TACACS+ over TLS 1.3</b> TACACS+ က device admin တွေအတွက် command တစ်ခုချင်း authorization ပေးပြီး TLS 1.3 ပေါ် TACACS+ (RFC 9887) က တကယ့် encryption ထည့်တယ်။ RADIUS မှာ command တစ်ခုချင်း ထိန်းချုပ်မှု မရှိ။
+a1.122	<b>Kerberos မှာ TGT (Ticket-Granting Ticket) ဆိုတာ ဘာလဲ?</b>
+a1.123	<span class="asg-l">A</span>User ဖုန်းပေါ် သိမ်းထားတဲ့ public key
+a1.124	<span class="asg-l">B</span>App ကို ကိုယ့်ဓာတ်ပုံ ဖတ်ခွင့်ပေးတဲ့ token
+a1.125	<span class="asg-l">C</span>Ticket-Granting Server ဆီက service ticket ရယူဖို့ သုံးတဲ့ pass
+a1.126	<span class="asg-l">D</span>File server ဆီ ပို့တဲ့ user ရဲ့ password
+a1.127	အဖြေ
+a1.128	<b>C. Ticket-Granting Server ဆီက service ticket ရယူဖို့ သုံးတဲ့ pass</b> AS က TGT ထုတ်ပေး; TGS က အဲ့ဒါကို service ticket နဲ့ လဲပေးတယ်။ Password ကို ဘယ်တော့မှ မပို့။
+a1.129	<b>ဓာတ်ပုံ print app တစ်ခုက "ဒီ app ကို ကိုယ့် Google Photos ကြည့်ခွင့်ပြုမလား?" မေးတယ်။ Allow နှိပ်လိုက်ရင် app က ကိုယ့် password မပါဘဲ ဓာတ်ပုံ ဖတ်ဖို့ token ရတယ်။ ဘယ် protocol က ဒါကို လုပ်လဲ?</b>
+a1.133	<span class="asg-l">D</span>ID token ပဲပါ OIDC
+a1.134	အဖြေ
+a1.135	<b>C. OAuth 2.0</b> OAuth 2.0 က delegated authorization: app က ကိုယ့် password မဟုတ်ဘဲ access token ရတယ်။ ID token တစ်ခုတည်းက ကိုယ်ဘယ်သူလဲ ပြောရုံပဲ။
+a1.136	<b>Website တစ်ခုက user ဘယ်သူလဲ သိဖို့ "Sign in with Google" ပြတယ်။ "ဒါ Alice ပါ" ဆိုတဲ့ ID token ရတယ်။ ဘယ် protocol က ဒါကို လုပ်လဲ?</b>
+a1.139	<span class="asg-l">C</span>Access token ပဲပါ OAuth 2.0
+a1.141	အဖြေ
+a1.142	<b>A. OIDC</b> OpenID Connect က user ကို authenticate လုပ်ဖို့ OAuth 2.0 အပေါ်မှာ ID token (JWT) ထည့်တယ်။
