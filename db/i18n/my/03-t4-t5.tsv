@@ -41,8 +41,8 @@ t4.067	ဥပမာ
 t4.068	ဒီခေါင်းစဉ်ကို လေ့ကျင့်ပါ
 t4.069	Flashcard များ
 t4.070	Quiz
-t4.071	နောက်တစ်ခု: T5 Intermediate SQL
-t5.001	<span class="num n1">5</span> Intermediate SQL
+t4.071	နောက်တစ်ခု: T5 SQL query များ
+t5.001	<span class="num n1">5</span> SQL query များ: retrieval, join, grouping နဲ့ subquery
 t5.002	<b>တစ်ကြောင်းတည်းနဲ့</b>SQL က မေးခွန်းမေးဖို့ တကယ်ရိုက်တဲ့ ဘာသာစကား; <code class="kw">SELECT</code> တိုင်းက clause အနည်းငယ်နဲ့ ဖွဲ့ထားတဲ့ ချက်နည်း။
 t5.003	မေးခွန်းရဲ့ ပုံသဏ္ဌာန်
 t5.004	Clause တွေကို <code class="kw">SELECT</code>, <code class="kw">FROM</code>, <code class="kw">WHERE</code>, <code class="kw">GROUP BY</code>, <code class="kw">HAVING</code>, <code class="kw">ORDER BY</code>, <code class="kw">LIMIT</code> အစဉ်နဲ့ <b>ရေး</b>တယ်။ DBMS က နံပါတ်ပြထားတဲ့ အစဉ်နဲ့ <b>စဉ်းစား</b>တယ်: <mark class="hl">table တွေ အရင်လို, ပြီးရင် row filter, group ဖွဲ့, group filter, အဲ့နောက်မှသာ ပြမယ့် column ရွေး။</mark>
