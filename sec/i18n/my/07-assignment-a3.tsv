@@ -1,0 +1,59 @@
+# SEC: Assignment A3, information theory
+a3.001	<span class="badge b1">A3 · 12</span> Information theory မိတ်ဆက်
+a3.002	ရွေးချယ်ရတဲ့ မေးခွန်း 12, တစ်ခုစီ 1 မှတ်။ Information content, Shannon entropy, အရှည်ပုံသေ code, key space နဲ့ brute force, redundancy, birthday paradox တို့ကို အကျုံးဝင်တယ်။
+a3.003	<b>Source X ရဲ့ Shannon entropy H(X) က ဘာကို ပြောလဲ?</b>
+a3.004	<span class="asg-l">A</span>အဖြစ်ရှားဆုံး outcome ရဲ့ information content တစ်ခုတည်း
+a3.005	<span class="asg-l">B</span>Source ရဲ့ ဖြစ်နိုင်တဲ့ outcome အရေအတွက်
+a3.006	<span class="asg-l">C</span>Outcome တစ်ခုထဲက ပျမ်းမျှ information, bit နဲ့
+a3.007	<span class="asg-l">D</span>Outcome တစ်ခု သိမ်းဖို့ ကွန်ပျူတာ သုံးတဲ့ bit အရေအတွက် (ကိန်းပြည့်)
+a3.008	အဖြေ
+a3.009	<b>C. Outcome တစ်ခုထဲက ပျမ်းမျှ information, bit နဲ့</b> Entropy က outcome တစ်ခုစီရဲ့ information content ကို probability နဲ့ အလေးချိန်ပေးထားတဲ့ ပျမ်းမျှ: H(X) = Σ p · log<sub>2</sub>(1/p)။
+a3.010	<b>Event တစ်ခုက probability p = 1/8 နဲ့ ဖြစ်တယ်။ Information ဘယ်လောက် ပါလဲ?</b>
+a3.015	အဖြေ
+a3.016	<b>A. 3 bits</b> I = log<sub>2</sub>(1/p) = log<sub>2</sub> 8 = 3 bit, အကြွေစေ့ fair သုံးခါ လှန်တာနဲ့ အတူတူ။
+a3.017	<b>ဘယ် event မှာ information content အမြင့်ဆုံးလဲ?</b>
+a3.018	<span class="asg-l">A</span>Fair အန်စာတုံးက 6 ကျ (probability 1/6)
+a3.019	<span class="asg-l">B</span>Probability 1/1024 နဲ့ ကံစမ်းမဲ ပေါက်
+a3.020	<span class="asg-l">C</span>Fair အကြွေစေ့ ခေါင်းကျ (probability 1/2)
+a3.021	<span class="asg-l">D</span>မနက်ဖြန် နေထွက် (probability 1)
+a3.022	အဖြေ
+a3.023	<b>B. Probability 1/1024 နဲ့ ကံစမ်းမဲ ပေါက်</b> ရှားလေ information များလေ: log<sub>2</sub> 1024 = 10 bit, အန်စာတုံး 2.58 bit ခန့်, အကြွေစေ့ 1 bit, သေချာတဲ့ event 0 bit။
+a3.024	<b>Fair အန်စာတုံး ၆ မျက်နှာ တစ်ခါလှိမ့်တာရဲ့ entropy က ဘယ်လောက်လဲ?</b>
+a3.029	အဖြေ
+a3.030	<b>A. 2.58 bits</b> ဖြစ်နိုင်ခြေတူ outcome n ခုဆို H = log<sub>2</sub> n, log<sub>2</sub> 6 ≈ 2.58။ (1.79 က ln 6, bit မဟုတ်ဘဲ nat နဲ့ အဖြေ။)
+a3.031	<b>ရက်သတ္တပတ်ထဲက နေ့မှာ ဖြစ်နိုင်ခြေတူ တန်ဖိုး 7 ခု ရှိလို့ entropy က log<sub>2</sub> 7 ≈ 2.81 bit။ ကွန်ပျူတာက နေ့တစ်ခုစီကို အရှည်ပုံသေ code နဲ့ သိမ်းတယ် (နေ့တိုင်း bit အရေအတွက်တူ သုံး)။ နေ့တစ်ခုစီ storage bit ဘယ်နှစ်ခု လိုလဲ?</b>
+a3.036	အဖြေ
+a3.037	<b>D. 3 bits</b> သိမ်းတဲ့ code တွေက bit အပြည့် သုံးရတယ်: 2<sup>2</sup> = 4 code က နေ့ 7 ရက်အတွက် မလုံလောက်, 2<sup>3</sup> = 8 က လုံလောက်။ Entropy က ပျမ်းမျှ အောက်ခြေ ကန့်သတ်ချက်, သိမ်းတဲ့ အရွယ် မဟုတ်။
+a3.038	<b>မနက်ဖြန် ရာသီဥတု: နေသာ probability 1/2, မိုးရွာ 1/4, တိမ်ထူ 1/4။ Entropy က ဘယ်လောက်လဲ?</b>
+a3.043	အဖြေ
+a3.044	<b>D. 1.5 bits</b> H = ½·1 + ¼·2 + ¼·2 = 1.5 bit။ Outcome တွေ ဖြစ်နိုင်ခြေ မတူလို့ log<sub>2</sub> 3 ≈ 1.58 အောက်မှာ ရှိတယ်။
+a3.045	<b>PIN တစ်ခုကို random ဂဏန်း 10 လုံး (0-9) နဲ့ ဖွဲ့ထားတယ်။ Entropy က ဘယ်လောက်လဲ?</b>
+a3.050	အဖြေ
+a3.051	<b>B. 33.22 bits</b> ဂဏန်းတစ်လုံးစီ log<sub>2</sub> 10 ≈ 3.32 bit ပေးပြီး လွတ်လပ်တဲ့ symbol တွေအတွက် entropy ပေါင်းလို့ရတယ်: 10 × 3.32 = 33.22 bit။
+a3.052	<b>Key X မှာ entropy 42 bit, key Y မှာ 43 bit ရှိတယ်။ နှစ်ခုလုံး random။ Key X နဲ့ နှိုင်းယှဉ်ရင် key Y ပေါ် brute-force attack (exhaustive search) က အလုပ် ဘယ်လောက် ပိုလဲ?</b>
+a3.053	<span class="asg-l">A</span>ခန့်မှန်းမှု တစ်ခုပဲ ပို
+a3.054	<span class="asg-l">B</span>ခန့်မှန်းမှု 43/42 ဆ
+a3.055	<span class="asg-l">C</span>ခန့်မှန်းမှု နှစ်ဆ
+a3.056	<span class="asg-l">D</span>ခန့်မှန်းမှု 43 ဆ
+a3.057	အဖြေ
+a3.058	<b>C. ခန့်မှန်းမှု နှစ်ဆ</b> Bit တစ်ခု ပိုတိုင်း ဖြစ်နိုင်တဲ့ key အရေအတွက် နှစ်ဆ ဖြစ်တယ်: 2<sup>43</sup> = 2 × 2<sup>42</sup>။
+a3.059	<b>Random key မှာ H = 20 bit ရှိလို့ ဖြစ်နိုင်တဲ့ key 2<sup>20</sup> ခု ရှိတယ်။ Exhaustive search နဲ့ attacker က ပျမ်းမျှ ခန့်မှန်းမှု ဘယ်လောက် လိုလဲ?</b>
+a3.060	အဖြေ
+a3.061	<b>B. 2<sup>19</sup></b> ပျမ်းမျှ key space တစ်ဝက် စမ်းပြီးရင် key ကို တွေ့တယ်: 2<sup>20</sup> / 2 = 2<sup>19</sup>။ အဆိုးဆုံးက 2<sup>20</sup>။
+a3.062	<b>အင်္ဂလိပ်အတွက် absolute rate က R = log<sub>2</sub> 26 ≈ စာလုံးတစ်လုံး 4.7 bit, real rate က r ≈ စာလုံးတစ်လုံး 1.3 bit။ Redundancy D က ဘယ်လောက်လဲ?</b>
+a3.063	<span class="asg-l">A</span>စာလုံးတစ်လုံး 3.4 bit
+a3.064	<span class="asg-l">B</span>စာလုံးတစ်လုံး 1.3 bit
+a3.065	<span class="asg-l">C</span>စာလုံးတစ်လုံး 4.7 bit
+a3.066	<span class="asg-l">D</span>စာလုံးတစ်လုံး 6.0 bit
+a3.067	အဖြေ
+a3.068	<b>A. စာလုံးတစ်လုံး 3.4 bit</b> D = R − r = 4.7 − 1.3 = စာလုံးတစ်လုံး 3.4 bit။ အဲ့ redundancy (ခန့်မှန်းနိုင်တဲ့ ပုံစံ) ကြောင့် attacker တွေ ရိုးရှင်းတဲ့ cipher တွေကို ဖောက်နိုင်တယ်။
+a3.069	<b>လူတစ်ယောက်စီက 1 ကနေ 20 အထိ random ကိန်းပြည့် တစ်ခု ရွေးတယ် (ဂဏန်းတိုင်း ဖြစ်နိုင်ခြေတူ)။ နှစ်ယောက်က ဂဏန်းတူ ရွေးဖို့ အနည်းဆုံး 50% အခွင့်အလမ်း ပေးတဲ့ လူအရေအတွက် အနည်းဆုံးက ဘယ်လောက်လဲ?</b>
+a3.070	<span class="asg-l">A</span>10 ယောက်
+a3.071	<span class="asg-l">B</span>6 ယောက်
+a3.072	<span class="asg-l">C</span>21 ယောက်
+a3.073	<span class="asg-l">D</span>5 ယောက်
+a3.074	အဖြေ
+a3.075	<b>B. 6 ယောက်</b> ဘယ်သူမှ မတူတဲ့ အခွင့်အလမ်းကို တွက်ပြီး 1 ကနေ နုတ်ပါ။ ငါးယောက်: 1 − (20·19·18·17·16)/20<sup>5</sup> ≈ 1 − 0.58 = 42%။ ခြောက်ယောက်: 1 − 0.58 × 15/20 ≈ 1 − 0.44 = 56%။ ခန့်မှန်း စည်းမျဉ်းက 1.18 × √20 ≈ 5.3 ခန့်, ဒါကြောင့် 6။
+a3.076	<b>Hash function တစ်ခုက 64-bit output ပေးတယ်။ Birthday paradox ကြောင့် input နှစ်ခုက hash တူ (collision) မပေးခင် attacker က random input ဘယ်လောက်ခန့် စမ်းရမလဲ?</b>
+a3.077	အဖြေ
+a3.078	<b>C. 2<sup>32</sup></b> √(2<sup>n</sup>) = 2<sup>n/2</sup> ခန့် စမ်းပြီးရင် collision မျှော်လင့်ရတယ်, ဒါကြောင့် 2<sup>64/2</sup> = 2<sup>32</sup>။ Hash မှာ လိုချင်တဲ့ collision resistance ရဲ့ နှစ်ဆ output bit လိုတယ်။

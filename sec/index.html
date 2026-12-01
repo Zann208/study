@@ -1071,6 +1071,48 @@ details.asg-ans>p{margin-top:8px;padding:10px 14px;border-left:2px solid var(--g
       <ul class="asg-opts"><li data-i18n="a1.137"><span class="asg-l">A</span>OIDC</li><li data-i18n="a1.138"><span class="asg-l">B</span>RADIUS</li><li data-i18n="a1.139"><span class="asg-l">C</span>OAuth 2.0 with only an access token</li><li data-i18n="a1.140"><span class="asg-l">D</span>TACACS+</li></ul>
       <details class="asg-ans"><summary data-i18n="a1.141">Answer</summary><p data-i18n="a1.142"><b>A. OIDC</b> OpenID Connect adds an ID token (a JWT) on top of OAuth 2.0 to authenticate the user.</p></details></div>
   </div>
+  <div class="panel" id="a3">
+    <h3 data-i18n="a3.001"><span class="badge b1">A3 · 12</span> Introduction to information theory</h3>
+    <p data-i18n="a3.002" class="sub2">12 multiple-choice questions, 1 point each. Covers information content, Shannon entropy, fixed-length codes, key space and brute force, redundancy, and the birthday paradox.</p>
+    <div class="formula">I(x) = log<sub>2</sub>(1/p) &nbsp;·&nbsp; H(X) = Σ p · log<sub>2</sub>(1/p) &nbsp;·&nbsp; n equally likely outcomes: H = log<sub>2</sub> n<br>D = R − r &nbsp;·&nbsp; average brute force = 2<sup>H</sup> / 2 &nbsp;·&nbsp; birthday collision ≈ 2<sup>n/2</sup></div>
+    <div class="qactions"><button class="btn" type="button" data-asg-toggle="a3">Show all answers</button></div>
+    <div class="qa"><span class="qn">Q1</span><p data-i18n="a3.003"><b>What does the Shannon entropy H(X) of a source X tell you?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.004"><span class="asg-l">A</span>The information content of the rarest outcome only</li><li data-i18n="a3.005"><span class="asg-l">B</span>The number of possible outcomes of the source</li><li data-i18n="a3.006"><span class="asg-l">C</span>The average information in one outcome, in bits</li><li data-i18n="a3.007"><span class="asg-l">D</span>The whole number of bits a computer uses to store one outcome</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.008">Answer</summary><p data-i18n="a3.009"><b>C. The average information in one outcome, in bits</b> Entropy is the probability-weighted average of the information content of each outcome: H(X) = Σ p · log<sub>2</sub>(1/p).</p></details></div>
+    <div class="qa"><span class="qn">Q2</span><p data-i18n="a3.010"><b>An event happens with probability p = 1/8. How much information does it carry?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.011"><span class="asg-l">A</span>3 bits</li><li data-i18n="a3.012"><span class="asg-l">B</span>0.125 bits</li><li data-i18n="a3.013"><span class="asg-l">C</span>1/3 bits</li><li data-i18n="a3.014"><span class="asg-l">D</span>8 bits</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.015">Answer</summary><p data-i18n="a3.016"><b>A. 3 bits</b> I = log<sub>2</sub>(1/p) = log<sub>2</sub> 8 = 3 bits, the same as three fair coin flips.</p></details></div>
+    <div class="qa"><span class="qn">Q3</span><p data-i18n="a3.017"><b>Which event has the highest information content?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.018"><span class="asg-l">A</span>A fair die showing 6 (probability 1/6)</li><li data-i18n="a3.019"><span class="asg-l">B</span>Winning a lucky draw with probability 1/1024</li><li data-i18n="a3.020"><span class="asg-l">C</span>A fair coin landing heads (probability 1/2)</li><li data-i18n="a3.021"><span class="asg-l">D</span>The sun rising tomorrow (probability 1)</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.022">Answer</summary><p data-i18n="a3.023"><b>B. Winning a lucky draw with probability 1/1024</b> Rarer means more information: log<sub>2</sub> 1024 = 10 bits, against about 2.58 bits for the die, 1 bit for the coin and 0 bits for a certain event.</p></details></div>
+    <div class="qa"><span class="qn">Q4</span><p data-i18n="a3.024"><b>What is the entropy of one roll of a fair 6-sided die?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.025"><span class="asg-l">A</span>2.58 bits</li><li data-i18n="a3.026"><span class="asg-l">B</span>2 bits</li><li data-i18n="a3.027"><span class="asg-l">C</span>1.79 bits</li><li data-i18n="a3.028"><span class="asg-l">D</span>3 bits</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.029">Answer</summary><p data-i18n="a3.030"><b>A. 2.58 bits</b> With n equally likely outcomes, H = log<sub>2</sub> n, and log<sub>2</sub> 6 ≈ 2.58. (1.79 is ln 6, the answer in nats, not bits.)</p></details></div>
+    <div class="qa"><span class="qn">Q5</span><p data-i18n="a3.031"><b>The day of the week has 7 equally likely values, so its entropy is log<sub>2</sub> 7 ≈ 2.81 bits. A computer stores each day with a fixed-length code (every day uses the same number of bits). How many storage bits does it need per day?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.032"><span class="asg-l">A</span>7 bits</li><li data-i18n="a3.033"><span class="asg-l">B</span>2.81 bits</li><li data-i18n="a3.034"><span class="asg-l">C</span>2 bits</li><li data-i18n="a3.035"><span class="asg-l">D</span>3 bits</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.036">Answer</summary><p data-i18n="a3.037"><b>D. 3 bits</b> Stored codes use whole bits: 2<sup>2</sup> = 4 codes are too few for 7 days, 2<sup>3</sup> = 8 are enough. Entropy is the average lower limit, not the stored size.</p></details></div>
+    <div class="qa"><span class="qn">Q6</span><p data-i18n="a3.038"><b>Tomorrow's weather: Sun with probability 1/2, Rain 1/4, Cloud 1/4. What is the entropy?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.039"><span class="asg-l">A</span>2 bits</li><li data-i18n="a3.040"><span class="asg-l">B</span>1.58 bits</li><li data-i18n="a3.041"><span class="asg-l">C</span>1 bit</li><li data-i18n="a3.042"><span class="asg-l">D</span>1.5 bits</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.043">Answer</summary><p data-i18n="a3.044"><b>D. 1.5 bits</b> H = ½·1 + ¼·2 + ¼·2 = 1.5 bits. It is below log<sub>2</sub> 3 ≈ 1.58 because the outcomes are not equally likely.</p></details></div>
+    <div class="qa"><span class="qn">Q7</span><p data-i18n="a3.045"><b>A PIN is made of 10 random digits (0-9). What is its entropy?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.046"><span class="asg-l">A</span>47 bits</li><li data-i18n="a3.047"><span class="asg-l">B</span>33.22 bits</li><li data-i18n="a3.048"><span class="asg-l">C</span>3.32 bits</li><li data-i18n="a3.049"><span class="asg-l">D</span>10 bits</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.050">Answer</summary><p data-i18n="a3.051"><b>B. 33.22 bits</b> Each digit gives log<sub>2</sub> 10 ≈ 3.32 bits, and entropy adds up for independent symbols: 10 × 3.32 = 33.22 bits.</p></details></div>
+    <div class="qa"><span class="qn">Q8</span><p data-i18n="a3.052"><b>Key X has 42 bits of entropy and key Y has 43 bits. Both are random. Compared with key X, how much more work is a brute-force attack (exhaustive search) on key Y?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.053"><span class="asg-l">A</span>Only one more guess</li><li data-i18n="a3.054"><span class="asg-l">B</span>43/42 times as many guesses</li><li data-i18n="a3.055"><span class="asg-l">C</span>Twice as many guesses</li><li data-i18n="a3.056"><span class="asg-l">D</span>43 times as many guesses</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.057">Answer</summary><p data-i18n="a3.058"><b>C. Twice as many guesses</b> Each extra bit doubles the number of possible keys: 2<sup>43</sup> = 2 × 2<sup>42</sup>.</p></details></div>
+    <div class="qa"><span class="qn">Q9</span><p data-i18n="a3.059"><b>A random key has H = 20 bits, so there are 2<sup>20</sup> possible keys. With exhaustive search, about how many guesses does an attacker need on average?</b></p>
+      <ul class="asg-opts"><li><span class="asg-l">A</span>2<sup>10</sup></li><li><span class="asg-l">B</span>2<sup>19</sup></li><li><span class="asg-l">C</span>20</li><li><span class="asg-l">D</span>2<sup>20</sup></li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.060">Answer</summary><p data-i18n="a3.061"><b>B. 2<sup>19</sup></b> On average the key is found after trying half the key space: 2<sup>20</sup> / 2 = 2<sup>19</sup>. The worst case is 2<sup>20</sup>.</p></details></div>
+    <div class="qa"><span class="qn">Q10</span><p data-i18n="a3.062"><b>For English, the absolute rate is R = log<sub>2</sub> 26 ≈ 4.7 bits per letter and the real rate is r ≈ 1.3 bits per letter. What is the redundancy D?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.063"><span class="asg-l">A</span>3.4 bits per letter</li><li data-i18n="a3.064"><span class="asg-l">B</span>1.3 bits per letter</li><li data-i18n="a3.065"><span class="asg-l">C</span>4.7 bits per letter</li><li data-i18n="a3.066"><span class="asg-l">D</span>6.0 bits per letter</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.067">Answer</summary><p data-i18n="a3.068"><b>A. 3.4 bits per letter</b> D = R − r = 4.7 − 1.3 = 3.4 bits per letter. That redundancy (predictable patterns) is what lets attackers break simple ciphers.</p></details></div>
+    <div class="qa"><span class="qn">Q11</span><p data-i18n="a3.069"><b>People each pick a random whole number from 1 to 20 (every number equally likely). What is the smallest number of people that gives at least a 50% chance that two of them pick the same number?</b></p>
+      <ul class="asg-opts"><li data-i18n="a3.070"><span class="asg-l">A</span>10 people</li><li data-i18n="a3.071"><span class="asg-l">B</span>6 people</li><li data-i18n="a3.072"><span class="asg-l">C</span>21 people</li><li data-i18n="a3.073"><span class="asg-l">D</span>5 people</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.074">Answer</summary><p data-i18n="a3.075"><b>B. 6 people</b> Work out the chance that nobody matches, then subtract from 1. Five people: 1 − (20·19·18·17·16)/20<sup>5</sup> ≈ 1 − 0.58 = 42%. Six people: 1 − 0.58 × 15/20 ≈ 1 − 0.44 = 56%. A rough rule is about 1.18 × √20 ≈ 5.3, so 6.</p></details></div>
+    <div class="qa"><span class="qn">Q12</span><p data-i18n="a3.076"><b>A hash function gives 64-bit outputs. Because of the birthday paradox, about how many random inputs must an attacker try before two of them give the same hash (a collision)?</b></p>
+      <ul class="asg-opts"><li><span class="asg-l">A</span>2<sup>63</sup></li><li><span class="asg-l">B</span>2<sup>64</sup></li><li><span class="asg-l">C</span>2<sup>32</sup></li><li><span class="asg-l">D</span>64</li></ul>
+      <details class="asg-ans"><summary data-i18n="a3.077">Answer</summary><p data-i18n="a3.078"><b>C. 2<sup>32</sup></b> A collision is expected after about √(2<sup>n</sup>) = 2<sup>n/2</sup> tries, so 2<sup>64/2</sup> = 2<sup>32</sup>. A hash needs twice as many output bits as the collision resistance you want.</p></details></div>
+  </div>
 </div></section>
 
 <!-- ============ DOWNLOADS ============ -->
@@ -2148,7 +2190,7 @@ go(LSget('secTab','home'),true);
 
 
 </script>
-<script src="../shared/v3/lang.js?v=20261127-1" data-store="secLang" data-bundle="./i18n/my.js?v=20261129-2"></script>
+<script src="../shared/v3/lang.js?v=20261127-1" data-store="secLang" data-bundle="./i18n/my.js?v=20261201-1"></script>
 <script>
 (function () {
   function sections(tab) {
