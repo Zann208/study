@@ -344,6 +344,23 @@ mark.hl{background:color-mix(in srgb,var(--vi) 20%,transparent);color:var(--ink)
 html[data-theme="light"] mark.hl{background:color-mix(in srgb,#ffd84d 45%,transparent);border-bottom-color:color-mix(in srgb,var(--vi) 55%,transparent)}
 @media print{mark.hl{background:#fff3a0}}
 
+.lab-index{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:14px;margin:20px 0 8px;align-items:start}
+.lab-index .li-grp{border:1px solid var(--line2);border-radius:12px;background:var(--panel2);padding:12px 12px 8px}
+.lab-index .li-h{display:flex;justify-content:space-between;align-items:center;margin:0 4px 8px;font:700 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.lab-index .li-h a{color:var(--ink);text-decoration:none}
+.lab-index .li-h span{color:var(--muted);font-weight:600}
+.lab-index ul{list-style:none;margin:0;padding:0}
+.lab-index .li-lab ul{columns:2;column-gap:10px}
+.lab-index li{break-inside:avoid;margin:0}
+.lab-index li a{display:flex;align-items:baseline;gap:8px;padding:6px;border-radius:7px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.35}
+.lab-index li a:hover,.lab-index li a:focus-visible{background:color-mix(in srgb,var(--vi) 12%,transparent)}
+.lab-index .li-k{flex:none;min-width:52px;font:600 11px/1.6 var(--mono);color:var(--vi)}
+.lab-index .li-t{flex:1;min-width:0}
+.lab-index .li-tag{flex:none;font:600 10px/1.6 var(--mono);padding:0 6px;border-radius:4px;border:1px solid color-mix(in srgb,var(--vi) 45%,transparent);color:var(--vi)}
+h2.lab-group{display:flex;align-items:center;gap:10px;margin:38px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line2);font-size:1.25rem;letter-spacing:-.01em}
+h2.lab-group .lg-n{font:600 12px/1.6 var(--mono);padding:0 8px;border-radius:999px;border:1px solid var(--line2);color:var(--muted)}
+.lab-group-sub{margin:0 0 14px;color:var(--muted);font-size:14.5px}
+@media (max-width:900px){.lab-index{grid-template-columns:1fr}.lab-index .li-lab ul{columns:1}}
 .brief{margin:14px 0;padding:14px 18px;border:1px solid var(--line2);border-left:3px solid var(--vi);border-radius:12px;background:var(--panel2)}
 .brief>b{display:block;font-size:.875rem;letter-spacing:.02em;margin-bottom:6px;color:var(--ink)}
 .brief p{margin:0;max-width:none!important}
@@ -1773,6 +1790,29 @@ ALTER USER 'jane'@'localhost' IDENTIFIED BY 'janeluvluv';  -- change a password<
 <section class="tab" id="labs"><div class="wrap">
   <h1 data-i18n="labs.001">Labs</h1>
   <p data-i18n="labs.002" class="lede">A setup guide and ten lab sets with worked answers.</p>
+<nav class="lab-index" aria-label="Labs on this page">
+<div class="li-grp li-setup"><div class="li-h"><a href="#/labs/grp-setup">Setup</a><span>1</span></div><ul>
+<li><a href="#/labs/labsetup"><span class="li-k">SETUP</span><span class="li-t">COMPANY database</span><span class="li-tag">full</span></a></li>
+</ul></div>
+<div class="li-grp li-lab"><div class="li-h"><a href="#/labs/grp-lab">Labs</a><span>10</span></div><ul>
+<li><a href="#/labs/lab1"><span class="li-k">LAB 1</span><span class="li-t">Review worksheet</span></a></li>
+<li><a href="#/labs/lab2"><span class="li-k">LAB 2</span><span class="li-t">DDL: school database</span><span class="li-tag">full</span></a></li>
+<li><a href="#/labs/lab3"><span class="li-k">LAB 3</span><span class="li-t">ER: inventory and vote</span></a></li>
+<li><a href="#/labs/lab4"><span class="li-k">LAB 4</span><span class="li-t">Relational algebra</span></a></li>
+<li><a href="#/labs/lab5"><span class="li-k">LAB 5</span><span class="li-t">SQL, part 1</span></a></li>
+<li><a href="#/labs/lab6"><span class="li-k">LAB 6</span><span class="li-t">SQL, part 2</span></a></li>
+<li><a href="#/labs/lab7"><span class="li-k">LAB 7</span><span class="li-t">Index calculation</span></a></li>
+<li><a href="#/labs/lab8"><span class="li-k">LAB 8</span><span class="li-t">Heuristic optimization</span></a></li>
+<li><a href="#/labs/lab9"><span class="li-k">LAB 9</span><span class="li-t">Transactions</span></a></li>
+<li><a href="#/labs/lab10"><span class="li-k">LAB 10</span><span class="li-t">Privileges and roles</span></a></li>
+</ul></div>
+<div class="li-grp li-quiz"><div class="li-h"><a href="#/labs/grp-quiz">Quizzes</a><span>1</span></div><ul>
+<li><a href="#/labs/quiz1"><span class="li-k">QUIZ 1</span><span class="li-t">Retrieval queries</span><span class="li-tag">full</span></a></li>
+</ul></div>
+</nav>
+
+  <h2 class="lab-group" id="grp-setup">Setup <span class="lg-n">1</span></h2>
+  <p class="lab-group-sub">Databases the labs and quizzes run on. Load these first.</p>
 
   <details class="note" id="labsetup" data-short="COMPANY database">
     <summary data-i18n="labsetup.001"><span class="num n1">S</span> Setup: restore the COMPANY database</summary>
@@ -1826,6 +1866,9 @@ CREATE DATABASE company;
 
     </div>
   </details>
+
+  <h2 class="lab-group" id="grp-lab">Labs <span class="lg-n">10</span></h2>
+  <p class="lab-group-sub">Lab sets in course order.</p>
 
   <details class="note" open id="lab1" data-short="Review worksheet">
     <summary data-i18n="lab1.001"><span class="num n1">1</span> Relational model review worksheet</summary>
@@ -2048,7 +2091,75 @@ SELECT * FROM Parents;                                         -- see the 'N/A' 
     </div>
   </details>
 
-  <details class="note" id="quiz1" data-short="Quiz 1: retrieval">
+  <details class="note" id="lab6" data-short="SQL, part 2">
+    <summary data-i18n="lab6.001"><span class="num n1">6</span> Intermediate SQL, part 2</summary>
+    <div class="body">
+      <div class="qa"><span class="qn">1</span><p data-i18n="lab6.002"><code class="kw">SUM</code>, <code class="kw">AVG</code>, <code class="kw">MIN</code>, <code class="kw">MAX</code> of TotalDue for customers not living in London: two accepted forms, <code class="kw">NOT IN</code> subquery or <code>a.City NOT LIKE 'London'</code>.</p></div>
+      <div class="qa"><span class="qn">2</span><p data-i18n="lab6.003">Orders shipped to the main office: join SalesOrderHeader.ShipToAddressID to CustomerAddress.AddressID where AddressType = 'Main Office'.</p></div>
+      <div class="qa"><span class="qn">3</span><p data-i18n="lab6.004">Discontinued products — same query as part 1 question 8. <span class="flag">Duplicate</span></p></div>
+      <div class="qa"><span class="qn">4</span><p data-i18n="lab6.005">Name, colour, list price and category of black and blue products in the Bike parent category, ordered by list price descending: two accepted forms (ParentProductCategoryID IN subquery, or category Name <code class="kw">LIKE</code> '%Bikes%'); 43 rows.</p></div>
+      <div class="qa"><span class="qn">5</span><p data-i18n="lab6.006">Direct sub-categories per parent category: self-join of ProductCategory (Topic 5).</p></div>
+      <div class="qa"><span class="qn">6</span><p data-i18n="lab6.007">Customers and addresses ordered by CountryRegion, LastName, FirstName with a Y/N flag for multiple addresses: CASE over COUNT(…) <code class="kw">OVER</code> (<code class="kw">PARTITION BY</code> CustomerID).</p></div>
+      <div class="qa"><span data-i18n="lab6.008" class="qn">7–9 semantics</span><p data-i18n="lab6.009">Question 9 repeats "retrieve the most expensive price in each product category". Questions 7 and 8 are unreliable in the source (see Topic 5). <span class="flag">Inconsistent</span></p></div>
+    </div>
+  </details>
+
+  <details class="note" id="lab7" data-short="Index calculation">
+    <summary data-i18n="lab7.001"><span class="num n2">7</span> Index calculation</summary>
+    <div class="body">
+      <p data-i18n="lab7.002">Eleven questions on the 30,000-record EMPLOYEE file with B = 512, P = 6, P<sub>R</sub> = 7, R = 115.</p>
+      <div class="tscroll"><table>
+        <tr><th>Q</th><th data-i18n="lab7.003">Asked</th><th data-i18n="lab7.004">Answer</th></tr>
+        <tr><td>1</td><td data-i18n="lab7.005">Record size</td><td data-i18n="lab7.006">115 bytes</td></tr>
+        <tr><td>2</td><td data-i18n="lab7.007">bfr, blocks, left-over</td><td data-i18n="lab7.008">4 records/block; 7,500 blocks; 52 bytes</td></tr>
+        <tr><td>3</td><td data-i18n="lab7.009">Linear search accesses</td><td data-i18n="lab7.010">best 1, worst 7,500, average 3,750</td></tr>
+        <tr><td>4</td><td data-i18n="lab7.011">Binary search on data file</td><td data-i18n="lab7.012">log<sub>2</sub>(7,500) ≈ 13</td></tr>
+        <tr><td>5</td><td data-i18n="lab7.013">Primary index on Ssn, single level</td><td data-i18n="lab7.014">bfr<sub>i</sub> = 34; 7,500 entries; 221 blocks; 8 + 1 = 9 accesses</td></tr>
+        <tr><td>6</td><td data-i18n="lab7.015">File not ordered by Ssn: which index</td><td data-i18n="lab7.016">Secondary index (index on a non-ordering field)</td></tr>
+        <tr><td>7</td><td data-i18n="lab7.017">Secondary single-level on Ssn</td><td data-i18n="lab7.018">883 blocks; 10 + 1 = 11 accesses</td></tr>
+        <tr><td>8</td><td data-i18n="lab7.019">Dense secondary index on Department_code, bfr<sub>i</sub></td><td data-i18n="lab7.020">entry 15 bytes; 34 per block</td></tr>
+        <tr><td>9</td><td data-i18n="lab7.021">Entries, blocks, accesses for Q8</td><td data-i18n="lab7.022">30,000 entries; 883 blocks; 10 + 1 = 11</td></tr>
+        <tr><td>10</td><td data-i18n="lab7.023">Multilevel primary index</td><td data-i18n="lab7.024">221 / 7 / 1 → 3 levels, 229 blocks, 4 accesses</td></tr>
+        <tr><td>11</td><td data-i18n="lab7.025">Multilevel secondary index</td><td data-i18n="lab7.026">883 / 26 / 1 → 3 levels, 910 blocks, 4 accesses</td></tr>
+      </table></div>
+      <p data-i18n="lab7.027" class="sub2">Q8 states 1,000 distinct Department_code values evenly distributed, but the answer treats the index as dense with one entry per record; the distinct-value count is not used.</p>
+    </div>
+  </details>
+
+  <details class="note" id="lab8" data-short="Heuristic optimization">
+    <summary data-i18n="lab8.001"><span class="num n2">8</span> Heuristic optimization</summary>
+    <div class="body">
+      <p data-i18n="lab8.002">Six slides: the initial query tree for <span class="ra-sym">π<sub>Type</sub>(σ<sub>ProdType = 'Widget'</sub>(σ<sub>Date.Month = July</sub>(Customer ⋈ Invoice ⋈ LineItem ⋈ Product)))</span>, then the task "show the steps in converting a query tree during heuristic optimization into an equivalent one", followed by the four transformed trees: cascade selection, move selection down, Cartesian product with select to join, projection. Steps are listed in Topic 8.</p>
+    </div>
+  </details>
+
+  <details class="note" id="lab9" data-short="Transactions">
+    <summary data-i18n="lab9.001"><span class="num n2">9</span> Transactions</summary>
+    <div class="body">
+      <div class="tscroll"><table>
+        <tr><th>Q</th><th data-i18n="lab9.002">Asked</th><th data-i18n="lab9.003">Answer</th></tr>
+        <tr><td>1</td><td data-i18n="lab9.004">Balance Session A sees for 10001 after query 3</td><td data-i18n="lab9.005">Decreased by 100 — a session sees its own uncommitted changes</td></tr>
+        <tr><td>2</td><td data-i18n="lab9.006">Balance Session B sees</td><td data-i18n="lab9.007">Original — uncommitted changes are invisible to other sessions</td></tr>
+        <tr><td>3</td><td data-i18n="lab9.008">Does query 4 withdraw 500 from 10001?</td><td data-i18n="lab9.009">No — connection A holds a lock</td></tr>
+        <tr><td>4</td><td data-i18n="lab9.010">Does query 5 transfer 100 from 10001 to 10002?</td><td data-i18n="lab9.011">No — A's transaction is not committed</td></tr>
+        <tr><td>5</td><td data-i18n="lab9.012">What happens at query 7?</td><td data-i18n="lab9.013">The transfer completes, because <code class="kw">COMMIT</code> made the change permanent</td></tr>
+        <tr><td>6–7</td><td data-i18n="lab9.014">Balance of 10003 after query 10, and why</td><td data-i18n="lab9.015">1000 — connection A rolled back, discarding its changes</td></tr>
+        <tr><td>8</td><td data-i18n="lab9.016">Begin but never commit or rollback</td><td data-i18n="lab9.017">Most DBMSs roll back automatically; until then other sessions do not see the change</td></tr>
+      </table></div>
+    </div>
+  </details>
+
+  <details class="note" id="lab10" data-short="Privileges and roles">
+    <summary data-i18n="lab10.001"><span class="num n2">10</span> Users, privileges and roles</summary>
+    <div class="body">
+      <p data-i18n="lab10.002">Eleven tasks on an HR schema in MySQL: why a host-less <code class="kw">CREATE USER</code> is wrong; four localhost accounts with a shared password; an hr role granted in one statement; <code class="kw">SELECT</code> on hr.* for the role; <code class="kw">ALTER</code> USER to change a password; a salary_app account restricted to a Docker subnet with column-level <code class="kw">SELECT</code>; <code class="kw">UPDATE</code> on hr.employees for a director; revoking a mistaken grant; a VPN-address developer with <code class="kw">INSERT</code>, <code class="kw">UPDATE</code>, <code class="kw">DELETE</code> on hr.*; revoking everything and dropping a resigned user; reading a <code class="kw">GRANT</code> statement. All statements are in Topic 10.</p>
+    </div>
+  </details>
+
+  <h2 class="lab-group" id="grp-quiz">Quizzes <span class="lg-n">1</span></h2>
+  <p class="lab-group-sub">In-class quizzes with model answers and explanations.</p>
+
+  <details class="note" id="quiz1" data-short="Retrieval queries">
     <summary><span class="num n1">Q1</span> Quiz 1: retrieval queries on AdventureWorkSales</summary>
     <div class="body lab-full">
 <p>Seven <code class="kw">SELECT</code> questions on the AdventureWorkSales database: filtering, pattern matching, sorting, <code class="kw">NULL</code> tests, a three-table join and a calculated column. Nothing here changes data, so every query can be run as often as needed.</p>
@@ -2172,70 +2283,7 @@ WHERE Color &lt;&gt; 'Black'
     </div>
   </details>
 
-  <details class="note" id="lab6" data-short="SQL, part 2">
-    <summary data-i18n="lab6.001"><span class="num n1">6</span> Intermediate SQL, part 2</summary>
-    <div class="body">
-      <div class="qa"><span class="qn">1</span><p data-i18n="lab6.002"><code class="kw">SUM</code>, <code class="kw">AVG</code>, <code class="kw">MIN</code>, <code class="kw">MAX</code> of TotalDue for customers not living in London: two accepted forms, <code class="kw">NOT IN</code> subquery or <code>a.City NOT LIKE 'London'</code>.</p></div>
-      <div class="qa"><span class="qn">2</span><p data-i18n="lab6.003">Orders shipped to the main office: join SalesOrderHeader.ShipToAddressID to CustomerAddress.AddressID where AddressType = 'Main Office'.</p></div>
-      <div class="qa"><span class="qn">3</span><p data-i18n="lab6.004">Discontinued products — same query as part 1 question 8. <span class="flag">Duplicate</span></p></div>
-      <div class="qa"><span class="qn">4</span><p data-i18n="lab6.005">Name, colour, list price and category of black and blue products in the Bike parent category, ordered by list price descending: two accepted forms (ParentProductCategoryID IN subquery, or category Name <code class="kw">LIKE</code> '%Bikes%'); 43 rows.</p></div>
-      <div class="qa"><span class="qn">5</span><p data-i18n="lab6.006">Direct sub-categories per parent category: self-join of ProductCategory (Topic 5).</p></div>
-      <div class="qa"><span class="qn">6</span><p data-i18n="lab6.007">Customers and addresses ordered by CountryRegion, LastName, FirstName with a Y/N flag for multiple addresses: CASE over COUNT(…) <code class="kw">OVER</code> (<code class="kw">PARTITION BY</code> CustomerID).</p></div>
-      <div class="qa"><span data-i18n="lab6.008" class="qn">7–9 semantics</span><p data-i18n="lab6.009">Question 9 repeats "retrieve the most expensive price in each product category". Questions 7 and 8 are unreliable in the source (see Topic 5). <span class="flag">Inconsistent</span></p></div>
-    </div>
-  </details>
 
-  <details class="note" id="lab7" data-short="Index calculation">
-    <summary data-i18n="lab7.001"><span class="num n2">7</span> Index calculation</summary>
-    <div class="body">
-      <p data-i18n="lab7.002">Eleven questions on the 30,000-record EMPLOYEE file with B = 512, P = 6, P<sub>R</sub> = 7, R = 115.</p>
-      <div class="tscroll"><table>
-        <tr><th>Q</th><th data-i18n="lab7.003">Asked</th><th data-i18n="lab7.004">Answer</th></tr>
-        <tr><td>1</td><td data-i18n="lab7.005">Record size</td><td data-i18n="lab7.006">115 bytes</td></tr>
-        <tr><td>2</td><td data-i18n="lab7.007">bfr, blocks, left-over</td><td data-i18n="lab7.008">4 records/block; 7,500 blocks; 52 bytes</td></tr>
-        <tr><td>3</td><td data-i18n="lab7.009">Linear search accesses</td><td data-i18n="lab7.010">best 1, worst 7,500, average 3,750</td></tr>
-        <tr><td>4</td><td data-i18n="lab7.011">Binary search on data file</td><td data-i18n="lab7.012">log<sub>2</sub>(7,500) ≈ 13</td></tr>
-        <tr><td>5</td><td data-i18n="lab7.013">Primary index on Ssn, single level</td><td data-i18n="lab7.014">bfr<sub>i</sub> = 34; 7,500 entries; 221 blocks; 8 + 1 = 9 accesses</td></tr>
-        <tr><td>6</td><td data-i18n="lab7.015">File not ordered by Ssn: which index</td><td data-i18n="lab7.016">Secondary index (index on a non-ordering field)</td></tr>
-        <tr><td>7</td><td data-i18n="lab7.017">Secondary single-level on Ssn</td><td data-i18n="lab7.018">883 blocks; 10 + 1 = 11 accesses</td></tr>
-        <tr><td>8</td><td data-i18n="lab7.019">Dense secondary index on Department_code, bfr<sub>i</sub></td><td data-i18n="lab7.020">entry 15 bytes; 34 per block</td></tr>
-        <tr><td>9</td><td data-i18n="lab7.021">Entries, blocks, accesses for Q8</td><td data-i18n="lab7.022">30,000 entries; 883 blocks; 10 + 1 = 11</td></tr>
-        <tr><td>10</td><td data-i18n="lab7.023">Multilevel primary index</td><td data-i18n="lab7.024">221 / 7 / 1 → 3 levels, 229 blocks, 4 accesses</td></tr>
-        <tr><td>11</td><td data-i18n="lab7.025">Multilevel secondary index</td><td data-i18n="lab7.026">883 / 26 / 1 → 3 levels, 910 blocks, 4 accesses</td></tr>
-      </table></div>
-      <p data-i18n="lab7.027" class="sub2">Q8 states 1,000 distinct Department_code values evenly distributed, but the answer treats the index as dense with one entry per record; the distinct-value count is not used.</p>
-    </div>
-  </details>
-
-  <details class="note" id="lab8" data-short="Heuristic optimization">
-    <summary data-i18n="lab8.001"><span class="num n2">8</span> Heuristic optimization</summary>
-    <div class="body">
-      <p data-i18n="lab8.002">Six slides: the initial query tree for <span class="ra-sym">π<sub>Type</sub>(σ<sub>ProdType = 'Widget'</sub>(σ<sub>Date.Month = July</sub>(Customer ⋈ Invoice ⋈ LineItem ⋈ Product)))</span>, then the task "show the steps in converting a query tree during heuristic optimization into an equivalent one", followed by the four transformed trees: cascade selection, move selection down, Cartesian product with select to join, projection. Steps are listed in Topic 8.</p>
-    </div>
-  </details>
-
-  <details class="note" id="lab9" data-short="Transactions">
-    <summary data-i18n="lab9.001"><span class="num n2">9</span> Transactions</summary>
-    <div class="body">
-      <div class="tscroll"><table>
-        <tr><th>Q</th><th data-i18n="lab9.002">Asked</th><th data-i18n="lab9.003">Answer</th></tr>
-        <tr><td>1</td><td data-i18n="lab9.004">Balance Session A sees for 10001 after query 3</td><td data-i18n="lab9.005">Decreased by 100 — a session sees its own uncommitted changes</td></tr>
-        <tr><td>2</td><td data-i18n="lab9.006">Balance Session B sees</td><td data-i18n="lab9.007">Original — uncommitted changes are invisible to other sessions</td></tr>
-        <tr><td>3</td><td data-i18n="lab9.008">Does query 4 withdraw 500 from 10001?</td><td data-i18n="lab9.009">No — connection A holds a lock</td></tr>
-        <tr><td>4</td><td data-i18n="lab9.010">Does query 5 transfer 100 from 10001 to 10002?</td><td data-i18n="lab9.011">No — A's transaction is not committed</td></tr>
-        <tr><td>5</td><td data-i18n="lab9.012">What happens at query 7?</td><td data-i18n="lab9.013">The transfer completes, because <code class="kw">COMMIT</code> made the change permanent</td></tr>
-        <tr><td>6–7</td><td data-i18n="lab9.014">Balance of 10003 after query 10, and why</td><td data-i18n="lab9.015">1000 — connection A rolled back, discarding its changes</td></tr>
-        <tr><td>8</td><td data-i18n="lab9.016">Begin but never commit or rollback</td><td data-i18n="lab9.017">Most DBMSs roll back automatically; until then other sessions do not see the change</td></tr>
-      </table></div>
-    </div>
-  </details>
-
-  <details class="note" id="lab10" data-short="Privileges and roles">
-    <summary data-i18n="lab10.001"><span class="num n2">10</span> Users, privileges and roles</summary>
-    <div class="body">
-      <p data-i18n="lab10.002">Eleven tasks on an HR schema in MySQL: why a host-less <code class="kw">CREATE USER</code> is wrong; four localhost accounts with a shared password; an hr role granted in one statement; <code class="kw">SELECT</code> on hr.* for the role; <code class="kw">ALTER</code> USER to change a password; a salary_app account restricted to a Docker subnet with column-level <code class="kw">SELECT</code>; <code class="kw">UPDATE</code> on hr.employees for a director; revoking a mistaken grant; a VPN-address developer with <code class="kw">INSERT</code>, <code class="kw">UPDATE</code>, <code class="kw">DELETE</code> on hr.*; revoking everything and dropping a resigned user; reading a <code class="kw">GRANT</code> statement. All statements are in Topic 10.</p>
-    </div>
-  </details>
 </div></section>
 
 <!-- ============ DRILL: FLASHCARDS ============ -->
