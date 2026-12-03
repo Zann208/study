@@ -2048,6 +2048,130 @@ SELECT * FROM Parents;                                         -- see the 'N/A' 
     </div>
   </details>
 
+  <details class="note" id="quiz1" data-short="Quiz 1: retrieval">
+    <summary><span class="num n1">Q1</span> Quiz 1: retrieval queries on AdventureWorkSales</summary>
+    <div class="body lab-full">
+<p>Seven <code class="kw">SELECT</code> questions on the AdventureWorkSales database: filtering, pattern matching, sorting, <code class="kw">NULL</code> tests, a three-table join and a calculated column. Nothing here changes data, so every query can be run as often as needed.</p>
+<p><a class="btn" href="./files/AdventureWorkSales.sql" download>Download AdventureWorkSales.sql</a></p>
+<h4>Load the database</h4>
+<p>The script creates and fills the tables but does not create the database, so create it first.</p>
+<ol>
+<li>In any SQL editor run <code>CREATE DATABASE AdventureWorkSales;</code>, then select <b>Databases</b> and press F5.</li>
+<li>Right-click <b>AdventureWorkSales</b> → <b>SQL Editor</b> → <b>New SQL script</b>. The toolbar must show <b>AdventureWorkSales</b> as the active database; otherwise the tables are created somewhere else.</li>
+<li>Paste the whole script (about 1.8 MB, so wait for the editor to finish colouring it) and run it with <b>Execute SQL Script (Alt+X)</b>.</li>
+<li>Close that editor and open a new one on AdventureWorkSales for the answers.</li>
+</ol>
+<pre class="sql">SELECT COUNT(*) FROM Customer;         -- 407
+SELECT COUNT(*) FROM Address;          -- 450
+SELECT COUNT(*) FROM CustomerAddress;  -- 417
+SELECT COUNT(*) FROM Product;          -- 295</pre>
+<h4>Tables used</h4>
+<div class="schema-row"><div class="schema"><div class="sc-name mono">Customer</div><table><tr class="is-pk"><td class="mono sc-col">CustomerID</td><td class="mono sc-type">int</td><td class="sc-flags"><span class="sc-k pk">PK</span><span class="sc-k nn">NOT NULL</span></td></tr><tr><td class="mono sc-col">Title</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">FirstName</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">LastName</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">CompanyName</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">EmailAddress</td><td class="mono sc-type">varchar(100)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">ModifiedDate</td><td class="mono sc-type">varchar(30)</td><td class="sc-flags"></td></tr></table><div class="sc-link mono">407 rows; also MiddleName, Suffix, SalesPerson, Phone and others</div></div><div class="schema"><div class="sc-name mono">CustomerAddress</div><table><tr class="is-pk"><td class="mono sc-col">CustomerID</td><td class="mono sc-type">int</td><td class="sc-flags"><span class="sc-k pk">PK</span><span class="sc-k fk">FK</span><span class="sc-k nn">NOT NULL</span></td></tr><tr class="is-pk"><td class="mono sc-col">AddressID</td><td class="mono sc-type">int</td><td class="sc-flags"><span class="sc-k pk">PK</span><span class="sc-k fk">FK</span><span class="sc-k nn">NOT NULL</span></td></tr><tr><td class="mono sc-col">AddressType</td><td class="mono sc-type">varchar(30)</td><td class="sc-flags"></td></tr></table><div class="sc-link mono">417 rows · CustomerID → Customer · AddressID → Address</div></div><div class="schema"><div class="sc-name mono">Address</div><table><tr class="is-pk"><td class="mono sc-col">AddressID</td><td class="mono sc-type">int</td><td class="sc-flags"><span class="sc-k pk">PK</span><span class="sc-k nn">NOT NULL</span></td></tr><tr><td class="mono sc-col">AddressLine1</td><td class="mono sc-type">varchar(255)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">AddressLine2</td><td class="mono sc-type">varchar(255)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">City</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">StateProvince</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">CountryRegion</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">PostalCode</td><td class="mono sc-type">varchar(25)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">ModifiedDate</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr></table><div class="sc-link mono">450 rows</div></div><div class="schema"><div class="sc-name mono">Product</div><table><tr class="is-pk"><td class="mono sc-col">ProductID</td><td class="mono sc-type">int</td><td class="sc-flags"><span class="sc-k pk">PK</span><span class="sc-k nn">NOT NULL</span></td></tr><tr><td class="mono sc-col">Name</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">Color</td><td class="mono sc-type">varchar(30)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">StandardCost</td><td class="mono sc-type">float</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">ListPrice</td><td class="mono sc-type">float</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">Size</td><td class="mono sc-type">varchar(10)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">SellEndDate</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr><tr><td class="mono sc-col">DiscontinuedDate</td><td class="mono sc-type">varchar(50)</td><td class="sc-flags"></td></tr></table><div class="sc-link mono">295 rows; also ProductNumber, Weight, category and model IDs</div></div></div>
+<h4>Four things about this data</h4>
+<ul class="clean">
+<li><b>Table names start with a capital letter.</b> On MySQL in Docker, <code>customer</code> is a different name from <code>Customer</code> and gives error 1146.</li>
+<li><b>Missing values are real NULLs.</b> 50 products have no Color, 439 of 450 addresses have no AddressLine2, and most products have no SellEndDate. Test them with <code>IS NULL</code> / <code>IS NOT NULL</code>, never <code>= NULL</code>.</li>
+<li><b>Dates are stored as text</b> (<code>'2006-07-01 00:00:00.000'</code>). YEAR(), MONTH() and <code class="kw">LIKE</code> '2006-07%' all still work on them.</li>
+<li><b>Prices are <code class="kw">FLOAT</code>,</b> so arithmetic on them prints long decimals. Wrap calculated prices in <code>ROUND(…, 2)</code>.</li>
+</ul>
+<h4>Q1 · Unique country names</h4>
+<p>List all unique CountryRegion names found in the Address table.</p>
+<details class="deep"><summary>Model answer</summary><div class="deep-body"><pre class="sql">SELECT DISTINCT CountryRegion
+FROM Address;</pre><p><b>Result: 3 rows</b>: United States, Canada, United Kingdom.</p></div></details>
+<details class="deep"><summary>Explanation</summary><div class="deep-body"><ul class="clean">
+<li><b><code class="kw">DISTINCT</code></b> removes repeated rows from the result. Without it the query returns 450 rows, one per address, with each country repeated many times.</li>
+<li><code class="kw">DISTINCT</code> applies to the whole <code class="kw">SELECT</code> list. <code>SELECT DISTINCT CountryRegion, City</code> would return each unique country–city pair instead.</li>
+</ul></div></details>
+<h4>Q2 · US addresses in an ID range</h4>
+<p>Retrieve the AddressID, AddressLine1, City, and StateProvince of all addresses in 'United States' whose AddressID is between 830 and 870.</p>
+<details class="deep"><summary>Model answer</summary><div class="deep-body"><pre class="sql">SELECT AddressID, AddressLine1, City, StateProvince
+FROM Address
+WHERE CountryRegion = 'United States'
+  AND AddressID BETWEEN 830 AND 870;</pre><p><b>Result: 39 rows</b>, AddressID 832 to 870.</p></div></details>
+<details class="deep"><summary>Explanation</summary><div class="deep-body"><ul class="clean">
+<li><b><code class="kw">BETWEEN</code> includes both ends:</b> it means <code>AddressID &gt;= 830 AND AddressID &lt;= 870</code>.</li>
+<li><b>AND</b> joins the two conditions; a row must pass both.</li>
+<li>The range covers 41 numbers but 39 rows come back, because AddressIDs 830 and 831 do not exist. Key values in a table do not have to be consecutive, so <code class="kw">BETWEEN</code> on an ID counts the rows that exist, not the numbers in the range.</li>
+</ul></div></details>
+<h4>Q3 · 'Bicycle' but not 'Bike'</h4>
+<p>Retrieve the FirstName, LastName, and CompanyName of all customers whose CompanyName includes the word 'Bicycle' anywhere in the name, excluding any company whose name contains the word 'Bike'.</p>
+<details class="deep"><summary>Model answer</summary><div class="deep-body"><pre class="sql">SELECT FirstName, LastName, CompanyName
+FROM Customer
+WHERE CompanyName LIKE '%Bicycle%'
+  AND CompanyName NOT LIKE '%Bike%';</pre><p><b>Result: 34 rows</b>, for example Valley Bicycle Specialists and Bicycle Accessories and Kits.</p></div></details>
+<details class="deep"><summary>Explanation</summary><div class="deep-body"><ul class="clean">
+<li><b><code>%</code></b> matches any run of characters, including none, so <code>'%Bicycle%'</code> means "Bicycle appears anywhere".</li>
+<li><b>NOT <code class="kw">LIKE</code></b> removes the rows that match the second pattern. "Includes X, excluding Y" always becomes <code>LIKE '%X%' AND NOT LIKE '%Y%'</code>.</li>
+<li>In this data no Bicycle company also contains Bike, so the NOT <code class="kw">LIKE</code> line removes nothing (34 rows either way). It is still required: the answer must follow the question, not the current data.</li>
+<li>MySQL's default comparison ignores case, so 'bicycle' and 'BICYCLE' match too.</li>
+</ul></div></details>
+<h4>Q4 · Canada, sorted by two columns</h4>
+<p>Retrieve the AddressID, City, and StateProvince of all addresses located in 'Canada', sorted alphabetically by StateProvince ascending, and then by City descending.</p>
+<details class="deep"><summary>Model answer</summary><div class="deep-body"><pre class="sql">SELECT AddressID, City, StateProvince
+FROM Address
+WHERE CountryRegion = 'Canada'
+ORDER BY StateProvince ASC, City DESC;</pre><p><b>Result: 115 rows</b>, starting with Alberta.</p></div></details>
+<details class="deep"><summary>Explanation</summary><div class="deep-body"><ul class="clean">
+<li><b><code class="kw">ORDER BY</code> with two columns</b> sorts by the first; the second only decides the order among rows that share the same first value. Here: provinces A to Z, and inside each province, cities Z to A.</li>
+<li><b>Each column gets its own direction.</b> <code>ORDER BY StateProvince, City DESC</code> is the same answer, because ASC is the default. <code>DESC</code> applies only to the column it follows.</li>
+<li>Clause order is fixed: <code class="kw">SELECT</code>, <code class="kw">FROM</code>, <code class="kw">WHERE</code>, <code class="kw">ORDER BY</code>.</li>
+</ul></div></details>
+<h4>Q5 · Main Office in Ontario with a second address line</h4>
+<p>List the FirstName, LastName, CompanyName, and City for all customers whose 'Main Office' address is located in 'Ontario' and includes a secondary address line.</p>
+<details class="deep"><summary>Model answer</summary><div class="deep-body"><pre class="sql">SELECT C.FirstName, C.LastName, C.CompanyName, A.City
+FROM Customer AS C, CustomerAddress AS CA, Address AS A
+WHERE C.CustomerID = CA.CustomerID
+  AND CA.AddressID = A.AddressID
+  AND CA.AddressType = 'Main Office'
+  AND A.StateProvince = 'Ontario'
+  AND A.AddressLine2 IS NOT NULL;</pre><p><b>Result: 1 row</b>: Tim Kim, Consolidated Messenger, Toronto (AddressLine2 is Floor 7).</p></div></details>
+<details class="deep"><summary>Explanation</summary><div class="deep-body"><ul class="clean">
+<li><b>Three tables are needed.</b> The names are in Customer, City and StateProvince are in Address, and AddressType is in CustomerAddress, the table that links them.</li>
+<li><b>Two join conditions</b> chain them: Customer to CustomerAddress on CustomerID, CustomerAddress to Address on AddressID. With n tables you need n − 1 join conditions; leaving one out pairs every row with every row of the other table.</li>
+<li><b>"Includes a secondary address line"</b> means AddressLine2 has a value, which is <code>IS NOT NULL</code>. <code>AddressLine2 &lt;&gt; NULL</code> returns no rows at all, because any comparison with <code class="kw">NULL</code> is unknown, not true.</li>
+<li><code class="kw">JOIN</code> syntax gives the same result: <code>FROM Customer AS C JOIN CustomerAddress AS CA ON C.CustomerID = CA.CustomerID JOIN Address AS A ON CA.AddressID = A.AddressID WHERE …</code></li>
+</ul></div></details>
+<h4>Q6 · Silver products still on sale, by profit margin</h4>
+<p>Retrieve the Name, StandardCost, and ListPrice of all 'Silver' products that are still currently available for sale (i.e., they have not been discontinued or reached an end-of-sale date), along with a calculated column aliased as ProfitMargin showing the difference between ListPrice and StandardCost. Sort the results from the highest ProfitMargin to the lowest.</p>
+<details class="deep"><summary>Model answer</summary><div class="deep-body"><pre class="sql">SELECT Name, StandardCost, ListPrice,
+       ROUND(ListPrice - StandardCost, 2) AS ProfitMargin
+FROM Product
+WHERE Color = 'Silver'
+  AND SellEndDate IS NULL
+  AND DiscontinuedDate IS NULL
+ORDER BY ProfitMargin DESC;</pre><p><b>Result: 30 rows</b>, from Mountain-200 Silver (1054.37) down to Chain (11.25).</p></div></details>
+<details class="deep"><summary>Explanation</summary><div class="deep-body"><ul class="clean">
+<li><b>"Still available" is two <code class="kw">NULL</code> tests.</b> A product with no SellEndDate and no DiscontinuedDate has not stopped selling. Of the 36 Silver products, 6 have a SellEndDate, which leaves 30.</li>
+<li><b>Calculated column:</b> <code>ListPrice - StandardCost</code> is computed for each row, and <b>AS ProfitMargin</b> names it.</li>
+<li><b><code class="kw">ORDER BY</code> can use the alias</b>, because <code class="kw">ORDER BY</code> runs after <code class="kw">SELECT</code>. <code class="kw">WHERE</code> cannot use it, because <code class="kw">WHERE</code> runs before <code class="kw">SELECT</code>: <code>WHERE ProfitMargin &gt; 100</code> is an error, while <code>WHERE ListPrice - StandardCost &gt; 100</code> works.</li>
+<li><b>DESC</b> gives highest first.</li>
+<li><b>ROUND(…, 2)</b> is optional but tidies <code class="kw">FLOAT</code> results such as 1487.8399999999997.</li>
+</ul></div></details>
+<h4>Q7 · Every product that is not black</h4>
+<p>List the name and color of every product that is not black.</p>
+<details class="deep"><summary>Model answer</summary><div class="deep-body"><pre class="sql">SELECT Name, Color
+FROM Product
+WHERE Color &lt;&gt; 'Black'
+   OR Color IS NULL;</pre><p><b>Result: 206 rows</b>: 156 with a colour other than Black, plus 50 with no colour.</p></div></details>
+<details class="deep"><summary>Explanation</summary><div class="deep-body"><ul class="clean">
+<li><b>The trap is <code class="kw">NULL</code>.</b> For a product with no colour, <code>NULL &lt;&gt; 'Black'</code> is unknown, not true, so <code class="kw">WHERE</code> drops the row. <code>WHERE Color &lt;&gt; 'Black'</code> alone returns only 156 rows.</li>
+<li>A product with no colour is not black, so <code>OR Color IS NULL</code> brings those 50 rows back.</li>
+<li><code>!=</code> means the same as <code>&lt;&gt;</code>; <code>NOT (Color = 'Black')</code> has the same <code class="kw">NULL</code> problem.</li>
+<li>'Silver/Black' products are included: their Color value is not exactly 'Black'.</li>
+</ul></div></details>
+<h4>Common mistakes</h4>
+<div class="tscroll"><table>
+<tr><th>Mistake</th><th>What happens</th><th>Fix</th></tr>
+<tr><td class="mono">= NULL, &lt;&gt; NULL</td><td>No rows, no error</td><td><code>IS NULL</code>, <code>IS NOT NULL</code></td></tr>
+<tr><td class="mono">LIKE 'Bicycle'</td><td>Matches only the exact name Bicycle</td><td>Add <code>%</code> on both sides</td></tr>
+<tr><td class="mono">ORDER BY StateProvince, City</td><td>Both ascending</td><td><code>City DESC</code>; each column takes its own direction</td></tr>
+<tr><td class="mono">WHERE ProfitMargin &gt; …</td><td>Error 1054, unknown column</td><td>Repeat the expression in <code class="kw">WHERE</code>; use the alias only in <code class="kw">ORDER BY</code></td></tr>
+<tr><td class="mono">FROM A, B, C with one join condition</td><td>Thousands of rows</td><td>n tables need n − 1 join conditions</td></tr>
+<tr><td class="mono">customer</td><td>1146 Table doesn't exist</td><td>Write <code>Customer</code></td></tr>
+</table></div>
+    </div>
+  </details>
+
   <details class="note" id="lab6" data-short="SQL, part 2">
     <summary data-i18n="lab6.001"><span class="num n1">6</span> Intermediate SQL, part 2</summary>
     <div class="body">
@@ -2995,6 +3119,7 @@ WHERE  Invoice.CustID = Customer.ID AND
       <tr><td class="mono">T2</td><td><a href="./files/02b-sql-dml-alter-drop-slides.pdf">02b-sql-dml-alter-drop-slides.pdf</a></td><td>INSERT, DELETE, UPDATE, DROP and ALTER slides</td><td class="sz">22</td></tr>
       <tr><td class="mono">T5</td><td><a href="./files/05-sql-basic-retrieval-slides.pdf">05-sql-basic-retrieval-slides.pdf</a></td><td>Basic retrieval queries: SELECT-FROM-WHERE, joins, aliases, DISTINCT, set operations, LIKE, BETWEEN, ORDER BY</td><td class="sz">34</td></tr>
       <tr><td class="mono">Setup</td><td><a href="./files/company_sql_gen_script_with_FK.sql" download>company_sql_gen_script_with_FK.sql</a></td><td>Script that creates and fills the COMPANY database (six tables, foreign keys); steps under Labs → Setup</td><td class="sz">SQL</td></tr>
+      <tr><td class="mono">Quiz 1</td><td><a href="./files/AdventureWorkSales.sql" download>AdventureWorkSales.sql</a></td><td>Script that fills the AdventureWorkSales tables (customers, addresses, products, orders); steps under Labs → Quiz 1</td><td class="sz">SQL</td></tr>
       <tr><td class="mono">T1, T4, T6–8</td><td><a href="./files/01-relational-model-review-worksheet.pdf">01-relational-model-review-worksheet.pdf</a></td><td>Review worksheet with handwritten answers: relational model, DDL, relational algebra, Datalog, heuristic optimization, index calculation</td><td class="sz">15</td></tr>
       <tr><td class="mono">T2</td><td><a href="./files/02-ddl-practice-school-database.pdf">02-ddl-practice-school-database.pdf</a></td><td>DDL practice: six CREATE statements plus the requirements text</td><td class="sz">4</td></tr>
       <tr><td class="mono">T3</td><td><a href="./files/03-er-inventory-worked-answer.pdf">03-er-inventory-worked-answer.pdf</a></td><td>Inventory requirements, ER diagram and cardinality/participation justification</td><td class="sz">5</td></tr>
@@ -3561,7 +3686,7 @@ function anchorsFor(tab){
     document.querySelectorAll('#'+tab+' details.note').forEach(function(d,i){
       if(!d.id) d.id=tab+'_'+i;
       var s=d.querySelector('summary'); var n=s&&s.querySelector('.num');
-      var k=tab==='topics'?'T '+(n?n.textContent.trim():i):(n&&isNaN(+n.textContent.trim())?'SETUP':'LAB '+(n?n.textContent.trim():i+1));
+      var nt=n?n.textContent.trim():''; var k=tab==='topics'?'T '+(n?nt:i):(/^Q\d+$/.test(nt)?'QUIZ '+nt.slice(1):(n&&isNaN(+nt)?'SETUP':'LAB '+(n?nt:i+1)));
       out.push({id:d.id,k:k,t:d.dataset.short||(s?s.textContent.replace(/^\s*\d+\s*/,'').trim():'section')});
     });
   } else if(tab==='exam'){
@@ -4291,12 +4416,12 @@ go(LSget('dbTab','home'),true);
         { id: 'order', title: 'SQL clause order', titles: { my: 'SQL clause အစဉ်' } }
       ] },
       { label: 'Course work', views: [
-        { id: 'labs', title: 'Labs', titles: { my: 'Lab များ' }, badge: '10', children: sections('labs') },
+        { id: 'labs', title: 'Labs', titles: { my: 'Lab များ' }, badge: '11', children: sections('labs') },
         { id: 'exam', title: 'Past paper', titles: { my: 'ယခင်မေးခွန်း' }, badge: '8', children: sections('exam') }
       ] },
       { label: 'Reference', views: [
         { id: 'cheat', title: 'Cheat sheet', titles: { my: 'အနှစ်ချုပ်' }, children: sections('cheat') },
-        { id: 'resources', title: 'Downloads', titles: { my: 'Download များ' }, badge: '18' },
+        { id: 'resources', title: 'Downloads', titles: { my: 'Download များ' }, badge: '19' },
         { id: 'author', title: 'About', titles: { my: 'အကြောင်း' } }
       ] }
     ]
